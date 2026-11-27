@@ -168,7 +168,8 @@ export default async function CityPage({ params }: PageProps) {
             </ul>
             <p className="city-page-map-note">
               Details come from the official pages linked above and can change.
-              Last checked fall 2026.
+              Last checked fall 2026. Compare{" "}
+              <Link href="/community-garden-plot-sign-up">plot sign-ups for 2027 in other cities</Link>.
             </p>
           </section>
         ) : null}

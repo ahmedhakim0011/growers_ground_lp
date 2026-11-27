@@ -6085,3 +6085,45 @@ body.lp-calai {
   border-radius: var(--radius-btn);
   background: #fff;
 }
+
+/* ── City sign-up directory (landing pages) ── */
+.signup-directory-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  margin: 12px 0 24px;
+  font-size: 14px;
+}
+
+.signup-directory-jump a {
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--primary-95);
+  color: var(--primary-30);
+  text-decoration: none;
+}
+
+.signup-directory-country {
+  margin: 28px 0 8px;
+  font-size: 20px;
+}
+
+.signup-directory-item {
+  padding: 16px 0;
+  border-top: 1px solid var(--neutral-90);
+  scroll-margin-top: 96px;
+}
+
+.signup-directory-item h3 {
+  margin: 0 0 6px;
+  font-size: 17px;
+}
+
+.signup-directory-item p {
+  margin: 0 0 6px;
+}
+
+.signup-directory-links {
+  font-size: 14px;
+  font-weight: 600;
+}

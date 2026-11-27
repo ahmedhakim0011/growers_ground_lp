@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { CitySignupDirectory } from "@/components/CitySignupDirectory";
 import { GuideRichText } from "@/components/GuideRichText";
 import { GuideVisual } from "@/components/GuideVisual";
 import { SiteFooter } from "@/components/SiteFooter";
@@ -113,8 +114,11 @@ export default async function LandingRoute({ params }: PageProps) {
           <p className="guide-article-summary">{page.lead}</p>
 
           <div className="landing-cta-row">
-            <Link className="btn btn-accent btn-rect" href="/#waitlist">
-              Join the waitlist
+            <a className="btn btn-accent btn-rect" href={siteConfig.playStoreUrl} target="_blank" rel="noopener noreferrer">
+              Get it on Google Play
+            </a>
+            <Link className="text-link" href="/#waitlist">
+              iPhone: join the waitlist →
             </Link>
             <Link className="text-link" href="/cities">
               Browse community garden maps →
@@ -132,6 +136,8 @@ export default async function LandingRoute({ params }: PageProps) {
                 : null}
             </section>
           ))}
+
+          {page.cityDirectory ? <CitySignupDirectory {...page.cityDirectory} /> : null}
 
           <section className="guide-article-section landing-faq" id="faq">
             <h2>Common questions</h2>
@@ -161,11 +167,14 @@ export default async function LandingRoute({ params }: PageProps) {
 
           <div className="guide-article-cta">
             <p>
-              Growers Ground is launching city by city across the US and Canada.
-              Join the waitlist to hear when your area opens.
+              Growers Ground is on Google Play now, and the iPhone app is coming
+              soon. Join the waitlist to hear when your area opens.
             </p>
-            <Link className="btn btn-accent btn-rect" href="/#waitlist">
-              Join the waitlist
+            <a className="btn btn-accent btn-rect" href={siteConfig.playStoreUrl} target="_blank" rel="noopener noreferrer">
+              Get it on Google Play
+            </a>
+            <Link className="text-link" href="/#waitlist">
+              iPhone: join the waitlist →
             </Link>
             <Link className="guide-article-app-link" href="/guides">
               Read the growing guides →

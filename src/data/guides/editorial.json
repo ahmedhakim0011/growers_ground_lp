@@ -749,9 +749,9 @@
       "slug": "seed-swaps",
       "title": "Seed swaps: how they work, what to bring, and how to find one",
       "summary": "A seed swap is a free way to try new varieties and share the ones you have saved. How a swap runs, what to bring and how to label it, what not to swap, what the rules say, and how to find one near you.",
-      "readMinutes": 7,
+      "readMinutes": 8,
       "publishedAt": "2026-11-01",
-      "updatedAt": "2026-11-01",
+      "updatedAt": "2026-11-27",
       "sections": [
         {
           "title": "What a seed swap is",
@@ -780,6 +780,32 @@
                 "text": "Next year, report back and save seed from what worked."
               }
             ]
+          }
+        },
+        {
+          "title": "Seed swap season 2027: the dates to know",
+          "body": "Winter is seed swap season across the US and Canada, because gardeners plan and order before spring planting. The biggest fixed date is National Seed Swap Day, held on the last Saturday of January, which falls on January 30, 2027. Kathy Jentz of Washington Gardener Magazine started it with a swap in Washington, D.C. in January 2006, and towns across the country now hold their own swaps on or near that weekend.\n\nIn Canada, look for Seedy Saturdays and Seedy Sundays. Local volunteers run more than 170 of them across the country, mostly in late winter, and [Seeds of Diversity](https://seeds.ca/events/) lists them by province.\n\nKnow of a swap that isn't on the map? Growers Ground lets anyone add community spots such as seed swaps to the map, so neighbors can find them. The Android app is [on Google Play](https://play.google.com/store/apps/details?id=com.growersground.app).",
+          "visual": {
+            "type": "timeline",
+            "items": [
+              {
+                "label": "January",
+                "text": "Seed catalogs arrive and swaps start. National Seed Swap Day is Saturday, January 30, 2027."
+              },
+              {
+                "label": "February–March",
+                "text": "Most library, garden club and Seedy Saturday swaps happen now, before spring sowing."
+              },
+              {
+                "label": "April–May",
+                "text": "Seedling swaps take over as gardeners share extra transplants."
+              },
+              {
+                "label": "Fall",
+                "text": "A few swaps run after harvest, when saved seed is fresh."
+              }
+            ],
+            "caption": "Typical timing. Check each event's listing for its date."
           }
         },
         {
@@ -888,6 +914,10 @@
       ],
       "sources": [
         {
+          "label": "National Day Calendar: National Seed Swap Day (last Saturday in January)",
+          "href": "https://www.nationaldaycalendar.com/national-day/national-seed-swap-day-last-saturday-in-january"
+        },
+        {
           "label": "Seed Savers Exchange: How to organize a seed swap",
           "href": "https://seedsavers.org/how-to-organize-a-seed-swap/"
         },
@@ -930,7 +960,9 @@
           "sourceHref": "https://commons.wikimedia.org/wiki/File:Toronto_Seed_Library_at_Riverdale_Hub.jpg"
         }
       },
-      "metaDescription": "A seed swap is a free way to try new varieties. How a swap runs, what to bring and how to label it, what the rules say, and how to find one near you."
+      "metaDescription": "Seed swap season runs January to March. National Seed Swap Day is January 30, 2027. How to find a seed swap near you, what to bring, and how to label seed.",
+      "seoTitle": "Seed Swaps Near Me: How to Find One (Winter 2027)",
+      "season": "winter"
     }
   ]
 }

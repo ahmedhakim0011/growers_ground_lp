@@ -70,8 +70,11 @@ export function metroSeoTitle(metro: MetroSummary): string {
   // Canadian searchers say "allotment gardens" as often as "community gardens" (GSC, Nov 2026).
   const kind = metro.countryCode === "CA" ? "Community & Allotment Gardens" : "Community Gardens";
   const base = `${metro.gardenCount} ${kind} in ${metro.cityLabel}`;
-  const full = `${base}: Map & Garden Plots`;
+  // "How to get a plot" matches plot-availability searches (GSC, Nov 2026); fall back when it runs long.
+  const full = `${base}: Map & How to Get a Plot`;
   if (full.length <= 60) return full;
+  const shorter = `${base}: Map & Garden Plots`;
+  if (shorter.length <= 60) return shorter;
   return base.length <= 60 ? base : `${metro.gardenCount} Community Gardens in ${metro.cityLabel}`;
 }
 
@@ -116,7 +119,7 @@ export function metroSeoDescription(metro: MetroSummary): string {
   const count = metro.gardenCount;
   const n = count === 1 ? "1 mapped garden" : `${count} mapped community gardens`;
   const plots = metro.countryCode === "CA" ? "allotment and garden plots" : "garden plots";
-  return `Browse ${n} in ${metro.cityLabel}, by name and on a free map. Find ${plots} near you, or shared backyard garden space.`;
+  return `Browse ${n} in ${metro.cityLabel} on a free map, and see how to sign up for ${plots} for 2027. Or find shared backyard garden space.`;
 }
 
 export function isMetroIndexable(metro: MetroSummary): boolean {

@@ -3,7 +3,7 @@ import type { GuideSection } from "@/lib/guides";
 /**
  * Keyword landing pages: one page per search intent (see seo/keyword-strategy-2026-11-14.md).
  * Rules: one primary keyword per page, no two pages chasing the same phrase, every claim true of
- * the product today (the app is not in the stores yet; it does not process payments for plots).
+ * the product today (Android is on Google Play, iPhone is coming soon; it does not process payments for plots).
  */
 export type LandingFaq = { q: string; a: string };
 
@@ -28,12 +28,14 @@ export type LandingPage = {
   faqs: LandingFaq[];
   related: string[];
   updatedAt: string;
+  /** Renders a city-by-city list of official sign-up pages (from city-local.json) after the sections. */
+  cityDirectory?: { country?: "US" | "CA"; title: string; intro: string };
 };
 
 const UPDATED = "2026-11-14";
 
 const appStatus =
-  "Growers Ground is not in the App Store or Google Play yet. It is launching city by city across the US and Canada, and the waitlist is open now. Until then, the free [community garden maps](/cities) and [guides](/guides) on this site work without an account.";
+  "Growers Ground is on [Google Play](https://play.google.com/store/apps/details?id=com.growersground.app) for Android now, and the iPhone app is coming soon. Cities are opening one by one across the US and Canada; the waitlist tells you when yours opens. The free [community garden maps](/cities) and [guides](/guides) on this site work without an account.";
 
 export const landingPages: LandingPage[] = [
   {
@@ -693,6 +695,179 @@ export const landingPages: LandingPage[] = [
     ],
     related: ["find-garden-space", "local-gardeners", "garden-space-for-rent", "how-it-works"],
     updatedAt: UPDATED,
+  },
+  {
+    slug: "community-garden-plot-sign-up",
+    navLabel: "Plot sign-ups 2027",
+    primaryKeyword: "community garden plot sign up",
+    secondaryKeywords: [
+      "garden plots for rent near me",
+      "rent a garden plot near me",
+      "community garden plot availability",
+      "when do community garden applications open",
+      "community garden waitlist",
+      "garden plots near me",
+      "community garden plot near me",
+    ],
+    audience: "gardeners",
+    eyebrow: "Plot season 2027",
+    title: "Community garden plot sign-ups for 2027: how to get a plot in your city",
+    seoTitle: "Community Garden Plot Sign-Ups 2027: City-by-City Guide",
+    metaDescription:
+      "How to get a community garden plot for 2027 in 54 US and Canadian cities: official sign-up pages, waitlists, and the dates and rules each program publishes.",
+    answer:
+      "Many community garden programs hand out plots for the coming season in late winter and spring, through an application, a lottery or a waitlist, and popular gardens are often full before planting time. The best move is to sign up early: find your city's program below, join its list now, and line up a backup such as a [shared backyard](/find-garden-space).",
+    lead:
+      "We gathered the official sign-up page for every city we map, plus any dates, fees or waitlist rules the program itself publishes. Programs change their rules from year to year, so use this as a starting point and confirm the details on the official page before you plan your beds.",
+    sections: [
+      {
+        title: "When to sign up for a community garden plot",
+        body:
+          "There is no national calendar: each city, park district or nonprofit sets its own. What most programs share is a rhythm built around the growing season, so winter is when to get ready. Returning gardeners often renew first, and new gardeners fill whatever is left or join a waitlist.\n\nIf a program lists a sign-up window, it is in the city entry below. If it does not, contact the program or the individual garden and ask when plots are assigned for 2027.",
+        visual: {
+          type: "timeline",
+          items: [
+            { label: "December–January", text: "Find your program, read its rules and join any waitlist that is open." },
+            { label: "February–March", text: "Many programs take applications, run lotteries or renew returning gardeners." },
+            { label: "April–May", text: "Plots are assigned, gardens hold orientations and the season starts." },
+            { label: "Summer", text: "Plots open up when people drop out. Ask to be called if one frees up." },
+          ],
+          caption: "A typical pattern, not a rule. Your program's own dates always win.",
+        },
+      },
+      {
+        title: "How to improve your chances of getting a plot",
+        body:
+          "Popular gardens in big cities can have long waitlists, so it pays to be organized.",
+        visual: {
+          type: "checklist",
+          items: [
+            "Apply to more than one garden if your program allows it.",
+            "Sign up as soon as the window opens; some lists are first come, first served.",
+            "Check eligibility rules such as living nearby or in the city.",
+            "Ask about reduced fees, shared plots or half plots.",
+            "Volunteer at the garden: organizers remember helpful people.",
+            "Keep your phone and email current so you hear about mid-season openings.",
+          ],
+        },
+      },
+      {
+        title: "If every garden near you is full",
+        body:
+          "A waitlist does not have to cost you the season. Plenty of homeowners have a sunny corner they are not using, and a [yard share](/guides/how-yard-sharing-works) lets you grow there by agreement: a harvest share, a seasonal fee or help with the rest of the yard. Growers Ground puts hosts with spare yard space and gardeners looking for ground on one map. The Android app is [on Google Play](https://play.google.com/store/apps/details?id=com.growersground.app) and the iPhone app is coming soon.\n\nYou can also [garden without a backyard](/gardening-without-a-backyard) in containers on a balcony or step, or look at [garden space for rent](/garden-space-for-rent) from farms and private landowners.",
+      },
+    ],
+    faqs: [
+      {
+        q: "When do community garden plot applications open?",
+        a: "It depends on the program. Many cities and nonprofits assign plots for the coming season in late winter and spring, and returning gardeners often renew first. Check your city's entry on this page for any published dates, then confirm on the official sign-up page.",
+      },
+      {
+        q: "How much does a community garden plot cost?",
+        a: "Fees vary by city, garden and plot size, and some programs offer reduced fees or free plots. Each program publishes its own fees, so check the official page linked for your city.",
+      },
+      {
+        q: "What can I do if the community garden has a waitlist?",
+        a: "Join the waitlist anyway, apply to more than one garden, and ask to be told about mid-season openings. Meanwhile, look for a yard share with a neighbor who has unused space, or grow in containers.",
+      },
+      {
+        q: "How do I find garden plots for rent near me?",
+        a: "Start with your city's community garden program, listed on this page with its official link, then browse the garden map for your city. For private space, look for a homeowner who will share a yard; Growers Ground maps hosts and gardeners near you.",
+      },
+      {
+        q: "Is an allotment the same as a community garden plot?",
+        a: "Close to it. An allotment is usually an individual plot you rent for the season. The word is common in Canada and the UK, while most US programs say community garden plot.",
+      },
+    ],
+    related: ["find-garden-space", "garden-space-for-rent", "allotment-gardens-canada", "gardening-without-a-backyard"],
+    updatedAt: "2026-11-27",
+    cityDirectory: {
+      title: "Sign-up details by city",
+      intro:
+        "Each entry links to the program's own page, with any timing, fee or waitlist details it publishes. Cities are listed by country, then alphabetically.",
+    },
+  },
+  {
+    slug: "allotment-gardens-canada",
+    navLabel: "Allotment gardens in Canada",
+    primaryKeyword: "allotment gardens Canada",
+    secondaryKeywords: [
+      "allotment near me",
+      "allotment gardens near me",
+      "Toronto allotment gardens",
+      "community gardens Vancouver",
+      "Calgary community gardens",
+      "Edmonton community gardens",
+      "jardins communautaires Montréal",
+      "jardin communautaire Québec",
+    ],
+    audience: "gardeners",
+    eyebrow: "Canada",
+    title: "Allotment and community gardens in Canada: how to get a plot",
+    seoTitle: "Allotment Gardens in Canada: How to Get a Plot (2027)",
+    metaDescription:
+      "How allotment and community garden plots work in Toronto, Vancouver, Montréal, Québec City, Calgary, Edmonton, Ottawa and more, with official sign-up pages. En français aussi.",
+    answer:
+      "In Canada, an allotment garden is usually an individual plot you rent for the season from a city or a local garden group, and a community garden can mean individual plots or a garden a group tends together. In Québec they are jardins communautaires. Most programs have limited space and many keep waitlists, so find your city below and sign up through its official page.",
+    lead:
+      "Canadians search for allotments and community gardens in roughly equal numbers, and each city runs things its own way. Here is how the terms differ, when to sign up, and where each city's official sign-up page is.",
+    sections: [
+      {
+        title: "Allotment, community or collective garden?",
+        body:
+          "The words overlap, and cities use them differently. As a rule of thumb, an allotment is a plot assigned to you for the season, usually for a fee, which you plant and harvest yourself. A community garden is a broader term: some are divided into individual plots, others are tended together by a group.\n\nMontréal draws a clear line. Its [community gardens (jardins communautaires)](https://montreal.ca/en/topics/community-gardens-and-collective-gardens) are divided into individually assigned plots, while collective gardens (jardins collectifs) are worked by a group that shares the work and the harvest. Montréal's boroughs manage the community gardens, so registration and waitlists depend on where you live.",
+        visual: {
+          type: "compare",
+          cornerLabel: "",
+          columns: ["Allotment / community plot", "Collective garden"],
+          rows: [
+            { label: "Who gardens", cells: ["You, on your own plot", "A group, together"] },
+            { label: "Harvest", cells: ["Yours", "Shared among the group"] },
+            { label: "Sign-up", cells: ["Usually registration or a waitlist", "Often joining a group or organization"] },
+          ],
+        },
+      },
+      {
+        title: "When to sign up in Canada",
+        body:
+          "Most Canadian programs assign plots before the short growing season starts, so late winter and early spring are the time to act, and some lists open earlier. Check your city's entry below for any dates it publishes.\n\nLate winter is also seed swap season: [Seeds of Diversity](https://seeds.ca/events/) lists Seedy Saturday and Seedy Sunday swaps across the country, more than 170 of them, most in late winter. See our [seed swap guide](/guides/seed-swaps) for what to bring.",
+      },
+      {
+        title: "En français : les jardins communautaires au Québec",
+        body:
+          "Au Québec, on parle de jardins communautaires : la ville ou l'arrondissement attribue une parcelle individuelle pour la saison, souvent après une inscription ou une liste d'attente. Les jardins collectifs, eux, sont cultivés en groupe, et la récolte est partagée. À Montréal, chaque arrondissement gère ses jardins communautaires ; à Québec, la Ville gère les jardins municipaux. Les liens officiels pour Montréal et Québec se trouvent plus bas. L'application Growers Ground est offerte en anglais.",
+      },
+      {
+        title: "If the waitlist is long",
+        body:
+          "Waitlists in big Canadian cities can run long. A [yard share](/guides/how-yard-sharing-works) with a neighbour who has unused space is a good backup, and so is [gardening without a backyard](/gardening-without-a-backyard) in containers. Growers Ground maps hosts and gardeners near you; the Android app is [on Google Play](https://play.google.com/store/apps/details?id=com.growersground.app) and the iPhone app is coming soon.",
+      },
+    ],
+    faqs: [
+      {
+        q: "What is an allotment garden?",
+        a: "An allotment garden is a plot of land, usually run by a city or a garden association, that you rent for the growing season and plant yourself. In Canada the word is used alongside community garden.",
+      },
+      {
+        q: "How do I get an allotment in Toronto, Vancouver or Calgary?",
+        a: "Each city runs its own program or works with local garden groups. Use the official links for your city on this page, check for waitlists, and sign up as early as the program allows.",
+      },
+      {
+        q: "Qu'est-ce qu'un jardin communautaire?",
+        a: "Un jardin communautaire est un jardin divisé en parcelles individuelles, attribuées pour la saison par la ville ou l'arrondissement. Dans un jardin collectif, un groupe cultive ensemble et partage la récolte.",
+      },
+      {
+        q: "When are Seedy Saturdays in Canada?",
+        a: "Most Seedy Saturday and Seedy Sunday seed swaps happen in late winter, with a few in the fall. Seeds of Diversity lists events across Canada at seeds.ca/events.",
+      },
+    ],
+    related: ["community-garden-plot-sign-up", "find-garden-space", "gardening-without-a-backyard", "local-gardeners"],
+    updatedAt: "2026-11-27",
+    cityDirectory: {
+      country: "CA",
+      title: "Official sign-up pages by city",
+      intro: "Each entry links to the program's own page, with any timing, fee or waitlist details it publishes.",
+    },
   },
 ];
 
