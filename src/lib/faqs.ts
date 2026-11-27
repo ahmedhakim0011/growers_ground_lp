@@ -8,7 +8,7 @@ export type SiteFaq = {
 export const siteFaqs: SiteFaq[] = [
   {
     q: "What is Growers Ground?",
-    a: "Growers Ground is a map-first garden sharing app (also called a yard sharing app) that connects people who want to grow with people who have unused yard or garden space, plus community gardens and other places to grow. The app is not in the app stores yet. The website's garden maps and guides are free now, and you can join the waitlist for the app.",
+    a: "Growers Ground is a map-first garden sharing app (also called a yard sharing app) that connects people who want to grow with people who have unused yard or garden space, plus community gardens and other places to grow. The Android app is on Google Play now and the iPhone app is coming soon. The website's garden maps and guides are free, and the waitlist tells you when the iPhone app and your city open.",
     link: { href: "/about", label: "About Growers Ground" },
   },
   {
@@ -33,7 +33,7 @@ export const siteFaqs: SiteFaq[] = [
   },
   {
     q: "Where can I find available gardening space?",
-    a: "There is no single list of open plots. Ask community gardens directly about openings and waitlists, and ask neighbors or local groups about unused yards. Growers Ground is being built to show gardeners and hosts on one map, and is not in the app stores yet.",
+    a: "There is no single list of open plots. Ask community gardens directly about openings and waitlists, and ask neighbors or local groups about unused yards. Growers Ground shows gardeners and hosts on one map; the Android app is on Google Play now and the iPhone app is coming soon.",
     link: { href: "/find-garden-space", label: "Find garden space near you" },
   },
   {
@@ -43,7 +43,7 @@ export const siteFaqs: SiteFaq[] = [
   },
   {
     q: "Is there an app to find garden space?",
-    a: "Growers Ground is a garden sharing app built for that: it maps hosts with unused yard space and gardeners looking for ground, near you. It is not in the app stores yet; join the waitlist to hear when your city opens.",
+    a: "Growers Ground is a garden sharing app built for that: it maps hosts with unused yard space and gardeners looking for ground, near you. The Android app is on Google Play now and the iPhone app is coming soon; join the waitlist to hear when your city opens.",
     link: { href: "/how-it-works", label: "How garden sharing works" },
   },
   {
@@ -68,7 +68,7 @@ export const siteFaqs: SiteFaq[] = [
   },
   {
     q: "When will the app launch in my city?",
-    a: "The app is not in the app stores yet. We are launching city by city across the US and Canada. Join the waitlist and we will let you know when your area opens.",
+    a: "The Android app is on Google Play now and the iPhone app is coming soon. We are opening city by city across the US and Canada; join the waitlist and we will let you know when your area opens.",
     link: { href: "/#waitlist", label: "Join the waitlist" },
   },
 ];

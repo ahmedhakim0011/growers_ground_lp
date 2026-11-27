@@ -7,11 +7,15 @@ export const siteConfig = {
   /** Canonical origin — must match Vercel primary domain (apex redirects to www). */
   url: "https://www.growersground.com",
   instagram: "https://www.instagram.com/growersgroundapp/",
+  /** Android is live. Set appStoreUrl when the iPhone app is approved; badges and schema pick it up. */
+  playStoreUrl: "https://play.google.com/store/apps/details?id=com.growersground.app",
+  appStoreUrl: null as string | null,
   /** Official profiles for Organization.sameAs — add each new brand profile here (Facebook, LinkedIn, X, TikTok, YouTube, Crunchbase, store listings). */
   sameAs: [
     "https://www.instagram.com/growersgroundapp/",
     "https://www.facebook.com/people/Growers-Ground/61595561339790/",
     "https://www.tiktok.com/@growersground",
+    "https://play.google.com/store/apps/details?id=com.growersground.app",
   ],
   facebook: "https://www.facebook.com/people/Growers-Ground/61595561339790/",
   tiktok: "https://www.tiktok.com/@growersground",

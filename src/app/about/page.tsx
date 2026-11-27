@@ -76,10 +76,14 @@ export default function AboutPage() {
 
       <h2>Where the product is today</h2>
       <p>
-        The app is not in the app stores yet. We are launching city by city
-        across the US and Canada, and you can{" "}
+        The Android app is{" "}
+        <a href={siteConfig.playStoreUrl} target="_blank" rel="noopener noreferrer">
+          on Google Play
+        </a>{" "}
+        now, and the iPhone app is coming soon. We are opening city by city
+        across the US and Canada; you can{" "}
         <Link href="/#waitlist">join the waitlist</Link> to hear when your area
-        opens. The community garden maps and guides on this website are free to
+        opens and when the iPhone app is ready. The community garden maps and guides on this website are free to
         use now, with no account.
       </p>
 

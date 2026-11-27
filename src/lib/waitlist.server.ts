@@ -49,7 +49,11 @@ async function rpc<T>(fn: string, args: Record<string, unknown>): Promise<T> {
   return body as T;
 }
 
-export function joinWaitlist(input: {
+/**
+ * Joins via the waitlist-email Edge Function, which stores the signup and sends the
+ * confirmation email (the Resend key lives only in Supabase).
+ */
+export async function joinWaitlist(input: {
   email: string;
   consentText: string;
   regionCode?: string;
@@ -57,16 +61,37 @@ export function joinWaitlist(input: {
   role?: string;
   referralCode?: string;
   attribution?: Record<string, string>;
-}) {
-  return rpc<JoinResult>("join_waitlist", {
-    p_email: input.email,
-    p_consent_text: input.consentText,
-    p_region_code: input.regionCode ?? null,
-    p_city_other: input.cityOther ?? null,
-    p_role: input.role ?? null,
-    p_referral_code: input.referralCode ?? null,
-    p_attribution: input.attribution ?? {},
+  clientIp?: string;
+}): Promise<JoinResult> {
+  const { url, key } = config();
+  const res = await fetch(`${url}/functions/v1/waitlist-email`, {
+    method: "POST",
+    headers: { apikey: key, "Content-Type": "application/json" },
+    body: JSON.stringify({
+      action: "join",
+      email: input.email,
+      consentText: input.consentText,
+      regionCode: input.regionCode,
+      cityOther: input.cityOther,
+      role: input.role,
+      ref: input.referralCode,
+      attribution: input.attribution ?? {},
+      clientIp: input.clientIp,
+    }),
+    cache: "no-store",
   });
+  const body = (await res.json().catch(() => null)) as (JoinResult & { error?: string; code?: string }) | null;
+  if (!res.ok || !body) {
+    if (body?.code === "invalid_email") throw new WaitlistError("Please enter a valid email address.", "invalid_email");
+    if (body?.code === "consent_required") throw new WaitlistError("Please tick the box to join.", "consent_required");
+    console.error("waitlist-email join failed", res.status, body?.error);
+    throw new WaitlistError(body?.error && res.status === 429 ? body.error : "We couldn't add you right now. Please try again.", "unavailable");
+  }
+  return body;
+}
+
+export function confirmWaitlist(token: string) {
+  return rpc<JoinResult | null>("waitlist_confirm", { p_token: token });
 }
 
 export function unsubscribeFromWaitlist(token: string) {

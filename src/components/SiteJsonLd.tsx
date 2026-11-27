@@ -60,6 +60,20 @@ export function SiteJsonLd() {
         },
         image: logoUrl,
       },
+      {
+        "@type": "MobileApplication",
+        "@id": `${siteConfig.url}/#app`,
+        name: siteConfig.name,
+        url: siteRoot,
+        description: siteConfig.description,
+        operatingSystem: "Android",
+        applicationCategory: "LifestyleApplication",
+        installUrl: siteConfig.playStoreUrl,
+        downloadUrl: siteConfig.playStoreUrl,
+        offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+        publisher: { "@id": `${siteConfig.url}/#organization` },
+        image: logoUrl,
+      },
     ],
   };
 

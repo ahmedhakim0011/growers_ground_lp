@@ -121,8 +121,9 @@ export default async function CityPage({ params }: PageProps) {
             ) : (
               <>We have not mapped any community gardens in {metro.cityLabel} yet.</>
             )}{" "}
-            Growers Ground, our map-first garden-sharing app, is not in the app
-            stores yet, so join the waitlist to hear when it opens here.
+            Growers Ground, our map-first garden-sharing app, is on Google Play
+            now (iPhone coming soon). Join the waitlist to hear when{" "}
+            {metro.cityLabel} opens.
           </p>
           <div className="city-page-cta">
             <StoreBadges prominence="hero" />

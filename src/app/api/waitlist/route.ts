@@ -62,6 +62,7 @@ export async function POST(request: NextRequest) {
       role: str(body.role, 16) || undefined,
       referralCode: str(body.ref, 16) || undefined,
       attribution,
+      clientIp: ip,
     });
     return NextResponse.json({ referralCode: result.referral_code, progress: result.progress });
   } catch (err) {

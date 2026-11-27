@@ -39,7 +39,7 @@ function referralFromUrl(): string | undefined {
   }
 }
 
-function SuccessPanel({ joined }: { joined: Joined }) {
+export function SuccessPanel({ joined, confirmed = false }: { joined: Joined; confirmed?: boolean }) {
   const [copied, setCopied] = useState(false);
   const link = joined.referralCode ? `${siteConfig.url}/?ref=${joined.referralCode}#waitlist` : null;
   const p = joined.progress;
@@ -66,7 +66,13 @@ function SuccessPanel({ joined }: { joined: Joined }) {
 
   return (
     <div className="waitlist-success" role="status" aria-live="polite">
-      <p className="waitlist-success-title">You&apos;re on the list 🌱</p>
+      <p className="waitlist-success-title">{confirmed ? "You're confirmed 🌱" : "Almost there — check your inbox 🌱"}</p>
+      {!confirmed ? (
+        <p className="waitlist-success-text">
+          We sent you a link to confirm your email. Confirm it so we can tell you the moment we open. Not there? Check
+          spam or promotions.
+        </p>
+      ) : null}
       {p ? (
         p.launched ? (
           <p className="waitlist-success-text">Good news: {p.region_name} is already open. Check your email for the app link.</p>

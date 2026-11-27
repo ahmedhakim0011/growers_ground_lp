@@ -122,7 +122,7 @@ export const landingPages: LandingPage[] = [
       },
       {
         q: "Is there an app to find garden space?",
-        a: "Growers Ground is a garden sharing app built for this: it maps hosts with unused yard space and gardeners looking for ground. It is not in the app stores yet; you can join the waitlist to hear when it opens in your city.",
+        a: "Growers Ground is a garden sharing app built for this: it maps hosts with unused yard space and gardeners looking for ground. The Android app is on Google Play now and the iPhone app is coming soon; join the waitlist to hear when it opens in your city.",
       },
       {
         q: "How do I find a yard to garden in, or a place to grow vegetables near me?",

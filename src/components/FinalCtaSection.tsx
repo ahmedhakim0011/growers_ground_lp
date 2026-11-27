@@ -15,10 +15,10 @@ export function FinalCtaSection() {
           height={262}
           aria-hidden
         />
-        <h2 id="final-cta-heading">Growers Ground is coming soon</h2>
+        <h2 id="final-cta-heading">Get Growers Ground</h2>
         <p>
-          The app is not in the app stores yet. Join the waitlist to hear when
-          it opens in your city.
+          Out now on Google Play. The iPhone app is coming soon: join the
+          waitlist to hear when it&apos;s ready and when your city opens.
         </p>
         <StoreBadges prominence="hero" />
         <p className="final-cta-note">
