@@ -5,13 +5,15 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CityPageJsonLd } from "@/components/CityPageJsonLd";
 import { GardenMapPreview } from "@/components/GardenMapPreview";
 import { OsmDataNotice } from "@/components/OsmDataNotice";
+import { PlotProgramsSection } from "@/components/PlotProgramsSection";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { StoreBadges } from "@/components/StoreBadges";
 import cityLocal from "@/data/city-local.json";
 import { loadCityPins } from "@/lib/city-data.server";
 import { getGuideBySlug, getGuidesForCity } from "@/lib/guides";
-import { defaultSocialImage } from "@/lib/seo";
+import { getMetroPlotInfo, plotFaqs } from "@/lib/plot-programs";
+import { absoluteUrl, defaultSocialImage } from "@/lib/seo";
 import {
   getAllMetros,
   isMetroIndexable,
@@ -33,7 +35,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const metro = getMetroBySlug(slug);
   if (!metro) return { title: "City not found" };
   const path = `/cities/${slug}`;
-  const title = metroSeoTitle(metro);
+  const title = metroSeoTitle(metro, Boolean(getMetroPlotInfo(slug)));
   return {
     // Long titles drop the " | Growers Ground" suffix so the words that matter stay visible.
     title: title.length > 47 ? { absolute: title } : title,
@@ -79,6 +81,8 @@ export default async function CityPage({ params }: PageProps) {
     ].flatMap((s) => getGuideBySlug(s) ?? []),
   ];
   const namedGardens = getNamedGardens(pins);
+  const plotInfo = getMetroPlotInfo(slug);
+  const faqs = plotInfo ? plotFaqs(metro.cityLabel, plotInfo, metro.countryCode === "CA") : [];
   const nearbyMetros = getNearbyMetros(metro);
   const local = (
     cityLocal as Record<
@@ -98,6 +102,23 @@ export default async function CityPage({ params }: PageProps) {
   return (
     <>
       <CityPageJsonLd metro={metro} gardens={namedGardens} />
+      {faqs.length > 0 ? (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "FAQPage",
+              url: `${absoluteUrl(`/cities/${slug}`)}#plot-availability`,
+              mainEntity: faqs.map((f) => ({
+                "@type": "Question",
+                name: f.q,
+                acceptedAnswer: { "@type": "Answer", text: f.a },
+              })),
+            }),
+          }}
+        />
+      ) : null}
       <SiteHeader />
       <main id="main" className="city-page">
         <div className="container city-page-header" data-reveal data-motion-y="40">
@@ -151,7 +172,16 @@ export default async function CityPage({ params }: PageProps) {
           </p>
         </div>
 
-        {local ? (
+        {plotInfo ? (
+          <PlotProgramsSection
+            cityLabel={metro.cityLabel}
+            isCanada={metro.countryCode === "CA"}
+            info={plotInfo}
+            faqs={faqs}
+          />
+        ) : null}
+
+        {local && !plotInfo ? (
           <section className="container city-page-local" data-reveal data-motion-y="36">
             <h2>{local.heading}</h2>
             {local.paragraphs.map((p) => (

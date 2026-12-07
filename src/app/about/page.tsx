@@ -31,7 +31,7 @@ export default function AboutPage() {
   return (
     <LegalPageShell
       title={`About ${siteConfig.name}`}
-      lastUpdated="November 5, 2026"
+      lastUpdated="December 7, 2026"
       eyebrow="Company"
     >
       <script
@@ -90,21 +90,30 @@ export default function AboutPage() {
       <h2>What Growers Ground does</h2>
       <ul>
         <li>
-          <strong>Map-first discovery.</strong> Browse hosts, gardeners, and
-          community garden spots on a map instead of scrolling a feed.
+          <strong>A map of shared yards.</strong> Hosts list unused yard space
+          for free, with photos, water, soil, tools, rules and parking.
+          Gardeners filter by distance, size and terms instead of scrolling a
+          feed.
         </li>
         <li>
-          <strong>Privacy by design.</strong> Locations are approximate until
-          you choose to connect with someone.
+          <strong>The host says yes or no.</strong> Gardeners send a request;
+          the host approves every one. Yards show an approximate pin, and the
+          exact address appears only after a yes.
         </li>
         <li>
-          <strong>Your terms.</strong> Hosts and gardeners agree on seasonal
-          rent, harvest share, or barter before anyone gardens. Growers Ground
-          does not handle payments for plots.
+          <strong>The host&apos;s terms.</strong> Each yard is free, shared for
+          part of the harvest, or priced per season. Any payment for a yard
+          goes directly between the two people; Growers Ground does not handle
+          payments for plots.
         </li>
         <li>
-          <strong>Community places.</strong> Seed swaps, community gardens, and
-          other public-good spots sit on their own map layer.
+          <strong>Free seed sharing.</strong> Neighbors offer and request seeds
+          for free. Seeds are never sold in the app.
+        </li>
+        <li>
+          <strong>Community places.</strong> Community gardens, seed swaps,
+          and other public-good spots sit on their own map layer, with groups,
+          events and a garden log you can keep with friends.
         </li>
       </ul>
 

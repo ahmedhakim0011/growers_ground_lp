@@ -71,8 +71,8 @@ export default function GuidesIndexPage() {
         <div className="container guides-index-footer">
           <OsmDataNotice compact />
           <p>
-            <Link href="/#waitlist">Join the waitlist</Link> for journals, messaging,
-            and host discovery beyond community garden pins.
+            <Link href="/#waitlist">Join the waitlist</Link> for shared yards, free
+            seeds and a garden log, beyond community garden pins.
           </p>
         </div>
       </main>

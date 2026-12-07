@@ -1,6 +1,6 @@
 import { siteConfig } from "./site";
 
-export const legalLastUpdated = "September 11, 2026";
+export const legalLastUpdated = "December 7, 2026";
 
 export const privacySections = [
   {
@@ -13,6 +13,9 @@ export const privacySections = [
       "Account: email address, display name, profile photos, and role (gardener or host)",
       "Profile: bio, garden questionnaire answers, phone number (optional), and general location for matching",
       "Usage: likes, messages, community posts, journal entries, and in-app activity",
+      "Yard listings: photos, description, terms, yard details (such as water, soil and tools) and the yard's address",
+      "Seed sharing: the seeds you offer or ask for",
+      "Purchases: subscription and request-credit status from Google Play (we never see your card details)",
       "Device: push notification tokens and basic diagnostic data",
       "Waitlist: email address if you join through our website before launch",
     ],
@@ -20,15 +23,15 @@ export const privacySections = [
   {
     title: "How we use information",
     list: [
-      "Show nearby hosts or gardeners on the map and ranked lists",
-      "Enable messaging, community spots, groups, and events",
+      "Show nearby yards, seed offers and community gardens on the map",
+      "Handle yard requests and request credits, and enable messaging, community spots, groups, and events",
       "Improve matching, safety, and product quality",
       "Send service, security, and launch updates you opt into",
     ],
   },
   {
     title: "Sharing",
-    body: "We do not sell your personal data. Profile information you choose to share is visible to other users as part of the service. We use trusted infrastructure providers (including Supabase for secure storage) to operate the app. Location is used for matching and is shared with other users only as part of your profile when you connect.",
+    body: "We do not sell your personal data. Profile information you choose to share is visible to other users as part of the service. We use trusted infrastructure providers (including Supabase for secure storage and RevenueCat for in-app purchases) to operate the app. Yards appear on the map as an approximate pin; a yard's exact address and access notes are shared only with a gardener whose request the host accepts.",
   },
   {
     title: "Your choices",
@@ -56,7 +59,7 @@ export const termsSections = [
   },
   {
     title: "The Service",
-    body: `${siteConfig.name} connects gardeners with hosts who share private garden space. We provide map-first discovery, messaging, and community features including garden spots, journals, groups, and events. We are a community platform — not a payment processor or landlord. Rent and barter terms are agreed directly between users.`,
+    body: `${siteConfig.name} connects gardeners with hosts who share private yard space. We provide a map of shared yards, yard requests, free seed sharing, messaging, and community features including garden spots, garden logs, groups, and events. Hosts set their own terms (free, a share of the harvest, or a price per season). We are a community platform — not a payment processor or landlord. Any payment for a yard is made directly between users.`,
   },
   {
     title: "Eligibility",
@@ -64,7 +67,7 @@ export const termsSections = [
   },
   {
     title: "Subscriptions",
-    body: "Discover and messaging may require an active subscription purchased through the Apple App Store or Google Play. Billing, renewals, and refunds are handled by the store where you subscribed and follow their policies.",
+    body: "Listing a yard and seed sharing are free. Asking for a yard uses a request credit. Free accounts get one credit; more come with the Growers Ground+ Season Pass or a credit pack bought through Google Play (or the Apple App Store when available). A credit is used only when a host accepts your request and is returned if the host declines or does not answer within 3 days. Billing, renewals, and refunds for purchases are handled by the store you bought from and follow its policies.",
   },
   {
     title: "Your conduct",
@@ -99,14 +102,19 @@ export const supportTopics = [
       "Update your profile, change your role, or manage notification preferences in Settings.",
   },
   {
-    title: "Billing & subscriptions",
+    title: "Credits & subscriptions",
     description:
-      "Subscriptions are managed through the App Store or Google Play. For refund questions, use the store where you subscribed.",
+      "Growers Ground+ and request credits are bought through Google Play. A request credit is used only when a host says yes; if the host says no or doesn't answer within 3 days, it comes back automatically. For refund questions, use the store where you paid.",
   },
   {
     title: "Safety & reporting",
     description:
       "Use Report or Block in the app on any profile or chat. We review every report.",
+  },
+  {
+    title: "Visiting a yard",
+    description:
+      "Chat in the app before the first visit, meet the host in daylight for a walk-through, and tell someone where you are going. Agree on water, access and an end date before you plant.",
   },
   {
     title: "Delete your account",

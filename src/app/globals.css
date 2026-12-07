@@ -6127,3 +6127,123 @@ body.lp-calai {
   font-size: 14px;
   font-weight: 600;
 }
+
+/* Plot availability & how to apply (city pages) */
+.city-plots {
+  margin-top: 48px;
+}
+.city-plots-summary {
+  max-width: 760px;
+  line-height: 1.6;
+  font-size: 1.05rem;
+}
+.city-plots-programs {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  margin-top: 20px;
+}
+.city-plots-card {
+  background: var(--primary-95);
+  border-radius: var(--radius-card);
+  padding: 20px 22px;
+}
+.city-plots-card h3 {
+  margin: 0;
+  font-size: 1.15rem;
+}
+.city-plots-operator {
+  margin: 4px 0 12px;
+  color: var(--neutral-50);
+  font-size: 0.92rem;
+}
+.city-plots-card dl {
+  margin: 0;
+  display: grid;
+  gap: 10px;
+}
+.city-plots-card dt {
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: var(--primary-40);
+}
+.city-plots-card dd {
+  margin: 2px 0 0;
+  line-height: 1.5;
+}
+.city-plots-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 16px;
+}
+.city-plots-sources {
+  margin: 14px 0 0;
+  font-size: 0.82rem;
+  color: var(--neutral-50);
+}
+.city-plots-gardens {
+  margin-top: 28px;
+}
+.city-plots-gardens ul {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+  display: grid;
+  gap: 8px;
+}
+.city-plots-gardens li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px;
+  padding: 10px 12px;
+  background: var(--neutral-95);
+  border-radius: 12px;
+}
+.city-plots-garden-name {
+  font-weight: 600;
+}
+.city-plots-garden-note {
+  color: var(--neutral-50);
+  font-size: 0.9rem;
+}
+.city-plots-gardens li a {
+  margin-left: auto;
+  font-size: 0.82rem;
+}
+.city-plots-status {
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 2px 10px;
+  border-radius: var(--radius-pill);
+}
+.city-plots-status--open {
+  background: var(--primary-80);
+  color: var(--primary-30);
+}
+.city-plots-status--waitlist {
+  background: #f5e9c8;
+  color: #6b5320;
+}
+.city-plots-status--full {
+  background: var(--secondary-80);
+  color: var(--secondary-30);
+}
+.city-plots-faq {
+  margin-top: 28px;
+  max-width: 760px;
+}
+.city-plots-faq details {
+  border-bottom: 1px solid var(--neutral-90);
+  padding: 12px 0;
+}
+.city-plots-faq summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.city-plots-faq p {
+  margin: 8px 0 0;
+  line-height: 1.6;
+}

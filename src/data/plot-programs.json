@@ -1,0 +1,3449 @@
+{
+  "atlanta": {
+    "researchedAt": "2026-11-29",
+    "summary": "Most Atlanta plots go through individual gardens: Fulton County Extension rents plots at two county gardens ($35), the Wylde Center keeps waitlists for its Decatur and Edgewood gardens, and the City lists free resident plots at Gilliam Park. To start a new garden on city land, use AgLanta's Grows-A-Lot program.",
+    "programs": [
+      {
+        "id": "fulton-county-community-gardens",
+        "name": "Fulton County Community Gardens",
+        "operator": "Fulton County Cooperative Extension (UGA Extension)",
+        "coverage": "Fulton County (North Fulton and College Park sites)",
+        "programUrl": "https://fultoncountyga.gov/inside-fulton-county/fulton-county-departments/cooperative-extension/become-a-community-gardener",
+        "applyUrl": null,
+        "contactEmail": "customerservice@fultoncountyga.gov",
+        "contactPhone": null,
+        "waitlist": null,
+        "waitlistNote": null,
+        "registrationNote": "Contact the garden location of your choice; no dates published.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "$35 per plot for new and returning gardeners.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": "Open to individuals and families; no formal requirements stated.",
+        "gardenCount": 2,
+        "sources": [
+          {
+            "url": "https://fultoncountyga.gov/inside-fulton-county/fulton-county-departments/cooperative-extension/become-a-community-gardener",
+            "title": "Become a Community Gardener – Fulton County"
+          }
+        ]
+      },
+      {
+        "id": "wylde-center-gardens",
+        "name": "Wylde Center community garden plots",
+        "operator": "Wylde Center",
+        "coverage": "Decatur and East Atlanta (Oakhurst, Sugar Creek, Edgewood)",
+        "programUrl": "https://docs.google.com/forms/d/e/1FAIpQLSd4xBqigonDAO3Y3fORaADK0YxRghu_h9XDKd3IJF2fmlzS0A/viewform",
+        "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSd4xBqigonDAO3Y3fORaADK0YxRghu_h9XDKd3IJF2fmlzS0A/viewform",
+        "contactEmail": null,
+        "contactPhone": null,
+        "waitlist": "yes",
+        "waitlistNote": "Waitlists for all sites, filled in order received; list is cleared every year on July 1. Oakhurst waitlist closed due to very high demand.",
+        "registrationNote": "Submit the online interest form to join a site's waitlist; you are contacted when a plot opens.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Not stated on the form.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": 3,
+        "sources": [
+          {
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSd4xBqigonDAO3Y3fORaADK0YxRghu_h9XDKd3IJF2fmlzS0A/viewform",
+            "title": "Interested in Renting a Garden Plot? – Wylde Center (Google Form)"
+          }
+        ]
+      },
+      {
+        "id": "atlanta-dprca-garden-plots",
+        "name": "City of Atlanta park community garden plots",
+        "operator": "City of Atlanta Department of Parks, Recreation and Cultural Affairs",
+        "coverage": "City of Atlanta (Gilliam Park garden listing)",
+        "programUrl": "https://www.active.com/atlanta-ga/gardening/gilliam-park-community-garden-plot-1-2025",
+        "applyUrl": null,
+        "contactEmail": null,
+        "contactPhone": null,
+        "waitlist": null,
+        "waitlistNote": null,
+        "registrationNote": "ACTIVE listing for Gilliam Park plots covers Jul 1, 2025–Jun 30, 2027 and shows registration closed.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "$0 for City of Atlanta residents.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": "City of Atlanta residents, 18+. Spaces reserved for up to 1 year.",
+        "gardenCount": null,
+        "sources": [
+          {
+            "url": "https://www.active.com/atlanta-ga/gardening/gilliam-park-community-garden-plot-1-2025",
+            "title": "Gilliam Park Community Garden Plot – ACTIVE.com (City of Atlanta DPRCA)"
+          }
+        ]
+      },
+      {
+        "id": "aglanta-grows-a-lot",
+        "name": "AgLanta Grows-A-Lot",
+        "operator": "City of Atlanta Mayor's Office of Resilience (AgLanta)",
+        "coverage": "City-owned vacant lots on the Grows-A-Lot map",
+        "programUrl": "https://aglanta.atlantaga.gov/about-grows-a-lot-program",
+        "applyUrl": "https://aglanta.atlantaga.gov/about-grows-a-lot-program",
+        "contactEmail": null,
+        "contactPhone": null,
+        "waitlist": "no",
+        "waitlistNote": null,
+        "registrationNote": "5-year renewable license to adopt a vacant city-owned lot for an urban garden or farm. Submit the Site Inquiry form (Step 1); deadlines are in the adoption-process guide.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Costs described in the adoption-process PDF; not stated on the page.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": "Entrepreneurs, nonprofits and residents who pick a property on the Grows-A-Lot map. For starting a garden, not renting a plot.",
+        "gardenCount": null,
+        "sources": [
+          {
+            "url": "https://aglanta.atlantaga.gov/about-grows-a-lot-program",
+            "title": "About Grows-A-Lot Program – AgLanta"
+          }
+        ]
+      }
+    ],
+    "gardens": [
+      {
+        "name": "Oakhurst Garden",
+        "status": "full",
+        "note": "Waitlist closed due to extremely high demand.",
+        "address": "435 Oakview Rd, Decatur, GA 30030",
+        "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSd4xBqigonDAO3Y3fORaADK0YxRghu_h9XDKd3IJF2fmlzS0A/viewform"
+      },
+      {
+        "name": "Sugar Creek Garden",
+        "status": "waitlist",
+        "note": "Ongoing waitlist; cleared annually July 1.",
+        "address": "415 East Lake Dr, Decatur, GA 30030",
+        "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSd4xBqigonDAO3Y3fORaADK0YxRghu_h9XDKd3IJF2fmlzS0A/viewform"
+      },
+      {
+        "name": "Edgewood Garden",
+        "status": "waitlist",
+        "note": "Ongoing waitlist; cleared annually July 1.",
+        "address": "53 Mayson Ave NE, Atlanta, GA 30317",
+        "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSd4xBqigonDAO3Y3fORaADK0YxRghu_h9XDKd3IJF2fmlzS0A/viewform"
+      }
+    ]
+  },
+  "austin": {
+    "researchedAt": "2026-11-29",
+    "summary": "Austin has 33 community gardens on city land. Volunteer-run traditional gardens handle their own plots, fees and waitlists, so contact the garden; senior and intergenerational program gardens are free through recreation centers.",
+    "programs": [
+      {
+        "id": "austin-community-gardens",
+        "name": "City of Austin Community Gardens Program",
+        "operator": "Austin Parks and Recreation Department",
+        "coverage": "City of Austin",
+        "programUrl": "https://www.austintexas.gov/department/community-gardens-program",
+        "applyUrl": null,
+        "contactEmail": "communitygardens@austintexas.gov",
+        "contactPhone": null,
+        "waitlist": "varies",
+        "waitlistNote": "Traditional gardens may have a waitlist; only Adelphi Acre names a plot wait list on the city page.",
+        "registrationNote": "Contact traditional gardens directly. For senior (50+) and intergenerational gardens, register through the recreation or cultural center for free garden program days.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Traditional gardens may charge a plot or membership fee (amounts not listed); senior and intergenerational program days are free.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": 33,
+        "sources": [
+          {
+            "url": "https://www.austintexas.gov/department/community-gardens-program",
+            "title": "Community Gardens Program (Austin Parks and Recreation)"
+          },
+          {
+            "url": "https://www.austintexas.gov/parks/programs/join-community-garden",
+            "title": "Join a Community Garden (Austin Parks and Recreation)"
+          }
+        ]
+      }
+    ],
+    "gardens": [
+      {
+        "name": "Adelphi Acre",
+        "status": "waitlist",
+        "note": "Garden publishes a plot wait list (per city page); contact adelphiacre@gmail.com.",
+        "address": "3701 1/2 Adelphi Ln, Austin, TX 78759",
+        "sourceUrl": "https://www.austintexas.gov/parks/programs/join-community-garden"
+      }
+    ]
+  },
+  "baltimore": {
+    "researchedAt": "2026-11-29",
+    "summary": "Baltimore Recreation and Parks rents plots at 11 City Farms gardens in city parks: apply once, sign the City Farms agreement and pay a small rental fee. Residents can also adopt a city-owned vacant lot to garden.",
+    "programs": [
+      {
+        "id": "baltimore-city-farms",
+        "name": "Baltimore City Farms",
+        "operator": "Baltimore City Department of Recreation and Parks",
+        "coverage": "Garden sites in Baltimore City parks",
+        "programUrl": "https://www.baltimorecity.gov/bcrp/our-work/city-farms",
+        "applyUrl": null,
+        "contactEmail": "cityfarms@baltimorecity.gov",
+        "contactPhone": "410-396-7839",
+        "waitlist": null,
+        "waitlistNote": null,
+        "registrationNote": "Submit a one-time application, sign a City Farms agreement and pay the rental fee. Dates not published on the page.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "One-time non-refundable $10 application fee; rental fee described as small and varies by location and plot size (amount not listed).",
+        "plotSizeNote": "Regular bed 10 x 15 ft or smaller raised bed 9 x 6 ft.",
+        "seasonNote": null,
+        "eligibilityNote": "Open to everyone regardless of gardening experience.",
+        "gardenCount": 11,
+        "sources": [
+          {
+            "url": "https://www.baltimorecity.gov/bcrp/our-work/city-farms",
+            "title": "City Farms (Baltimore City Recreation and Parks)"
+          }
+        ]
+      },
+      {
+        "id": "baltimore-adopt-a-lot",
+        "name": "Adopt-A-Lot",
+        "operator": "Baltimore City Department of Housing and Community Development",
+        "coverage": "City-owned vacant lots in Baltimore",
+        "programUrl": "https://dhcd.baltimorecity.gov/nd/adopt-lot-program",
+        "applyUrl": null,
+        "contactEmail": null,
+        "contactPhone": null,
+        "waitlist": "no",
+        "waitlistNote": null,
+        "registrationNote": null,
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Stewards can request municipal water for $120 per year.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": null,
+        "sources": [
+          {
+            "url": "https://www.baltimoresustainability.org/?p=118",
+            "title": "Baltimore Office of Sustainability: community greening resources"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "birmingham": {
+    "researchedAt": "2026-11-29",
+    "summary": "Birmingham has no city-run plot program found; plots are offered by individual neighborhood, church and nonprofit gardens (e.g. Jones Valley Teaching Farm's 38-bed community garden), so contact the garden directly.",
+    "programs": [
+      {
+        "id": "birmingham-jvtf-community-garden",
+        "name": "Jones Valley Teaching Farm Community Garden",
+        "operator": "Jones Valley Teaching Farm",
+        "coverage": "Central City, Birmingham",
+        "programUrl": "https://bhamnow.com/2019/07/01/10-community-gardens-in-birmingham-bring-fruit-veggies-pollinators-and-joy-photos/",
+        "applyUrl": null,
+        "contactEmail": "communitygarden@jvtf.org",
+        "contactPhone": "(205) 322-0542",
+        "waitlist": null,
+        "waitlistNote": null,
+        "registrationNote": null,
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Members lease one of 38 raised beds for a year on a sliding fee scale (amounts not stated).",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": 1,
+        "sources": [
+          {
+            "url": "https://bhamnow.com/2019/07/01/10-community-gardens-in-birmingham-bring-fruit-veggies-pollinators-and-joy-photos/",
+            "title": "10 community gardens in Birmingham (Bham Now, 2019, updated Dec 2020)"
+          }
+        ]
+      },
+      {
+        "id": "birmingham-highland-park-community-garden",
+        "name": "Highland Park Community Garden",
+        "operator": "Highland Park Community Garden Committee",
+        "coverage": "Highland Park neighborhood residents",
+        "programUrl": "https://bhamnow.com/2020/03/03/gardeners-get-ready-the-highland-park-community-garden-opens-soon/",
+        "applyUrl": null,
+        "contactEmail": null,
+        "contactPhone": null,
+        "waitlist": null,
+        "waitlistNote": null,
+        "registrationNote": "2020 pattern: residents registered until Feb 15; plot drawing in early March.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": 2,
+        "feeNote": null,
+        "plotSizeNote": "21 raised beds, 4x8 ft (2020).",
+        "seasonNote": null,
+        "eligibilityNote": "Highland Park residents only.",
+        "gardenCount": 1,
+        "sources": [
+          {
+            "url": "https://bhamnow.com/2020/03/03/gardeners-get-ready-the-highland-park-community-garden-opens-soon/",
+            "title": "Highland Park Community Garden opens soon (Bham Now, March 2020)"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "boston": {
+    "researchedAt": "2026-11-29",
+    "summary": "Boston's ~110 community gardens are run by many groups (The Trustees runs 56); find a garden in the City's GrowBoston directory and contact or apply to that garden's organizer to get on its waitlist.",
+    "programs": [
+      {
+        "id": "boston-growboston-directory",
+        "name": "GrowBoston Community Garden & Urban Farm Directory",
+        "operator": "City of Boston GrowBoston (Office of Urban Agriculture)",
+        "coverage": "City of Boston",
+        "programUrl": "https://www.boston.gov/departments/growboston/community-garden-and-urban-farm-directory",
+        "applyUrl": null,
+        "contactEmail": "growboston@boston.gov",
+        "contactPhone": "617-635-3880",
+        "waitlist": "varies",
+        "waitlistNote": "Directory lists per-garden waitlist counts with dates (e.g. 4 to 140 people, or 4–5 years); some gardens have no waitlist.",
+        "registrationNote": "Each garden sets its own process (email organizer, Google/Airtable form, online application).",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Per-garden annual fees listed in the directory, mostly about $15–$70; outliers up to $325 (Garden at the Rockies).",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": 113,
+        "sources": [
+          {
+            "url": "https://www.boston.gov/departments/growboston/community-garden-and-urban-farm-directory",
+            "title": "Community Garden and Urban Farm Directory | Boston.gov"
+          }
+        ]
+      },
+      {
+        "id": "boston-trustees-community-gardens",
+        "name": "The Trustees Boston Community Gardens",
+        "operator": "The Trustees of Reservations",
+        "coverage": "56 gardens in Dorchester, East Boston, Fenway, Jamaica Plain, Roxbury, Mattapan, Mission Hill, South End",
+        "programUrl": "https://thetrustees.org/?p=1842",
+        "applyUrl": "https://thetrustees.org/content/garden-plot-request/",
+        "contactEmail": "communitygardens@thetrustees.org",
+        "contactPhone": null,
+        "waitlist": "varies",
+        "waitlistNote": "Waitlist status per garden: ask communitygardens@thetrustees.org (per City directory).",
+        "registrationNote": "Plots allotted annually; 2026 dues to be paid by June 1; plots must show planting by June 1.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Annual plot dues; amount not stated on page.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": "Boston residents.",
+        "gardenCount": 56,
+        "sources": [
+          {
+            "url": "https://thetrustees.org/?p=1842",
+            "title": "Boston Community Gardens - The Trustees"
+          },
+          {
+            "url": "https://www.boston.gov/departments/growboston/community-garden-and-urban-farm-directory",
+            "title": "Community Garden and Urban Farm Directory | Boston.gov"
+          }
+        ]
+      },
+      {
+        "id": "boston-fenway-victory-gardens",
+        "name": "Fenway Victory Gardens",
+        "operator": "The Fenway Garden Society, Inc.",
+        "coverage": "Back Bay Fens, Boston",
+        "programUrl": "https://fenwayvictorygardens.org/waitlist",
+        "applyUrl": "https://fenwayvictorygardens.fillout.com/t/8CxNLocggZus",
+        "contactEmail": "info@fenwayvictorygardens.org",
+        "contactPhone": "(617) 294-9407",
+        "waitlist": "yes",
+        "waitlistNote": "Wait list time is currently over two years.",
+        "registrationNote": null,
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "$40/year regular; $25/year age 65+.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": "City of Boston residents; gardeners under 65 have service requirements.",
+        "gardenCount": 1,
+        "sources": [
+          {
+            "url": "https://fenwayvictorygardens.org/waitlist",
+            "title": "Become a Gardener / Waitlist - Fenway Victory Gardens"
+          }
+        ]
+      }
+    ],
+    "gardens": [
+      {
+        "name": "Fenway Victory Gardens",
+        "status": "waitlist",
+        "note": "Waitlist over two years (per garden's waitlist page).",
+        "address": "Boston Fens, Boston, MA",
+        "sourceUrl": "https://fenwayvictorygardens.org/waitlist"
+      },
+      {
+        "name": "Chestnut Hill Reservoir Community Garden",
+        "status": "waitlist",
+        "note": "Waitlist over 45 people (as of June 2025, per directory). Fee $65–$175 by plot size.",
+        "address": null,
+        "sourceUrl": "https://www.boston.gov/departments/growboston/community-garden-and-urban-farm-directory"
+      },
+      {
+        "name": "Charlestown Sprouts",
+        "status": "waitlist",
+        "note": "Waitlist 36 people (date not given, per directory).",
+        "address": null,
+        "sourceUrl": "https://www.boston.gov/departments/growboston/community-garden-and-urban-farm-directory"
+      },
+      {
+        "name": "Gardens for Charlestown",
+        "status": "waitlist",
+        "note": "Waitlist 140 people (June 2025, per directory).",
+        "address": null,
+        "sourceUrl": "https://www.boston.gov/departments/growboston/community-garden-and-urban-farm-directory"
+      },
+      {
+        "name": "Penniman Road Community Garden",
+        "status": "waitlist",
+        "note": "Waitlist 35 people (July 2025, per directory). Fee $15.",
+        "address": null,
+        "sourceUrl": "https://www.boston.gov/departments/growboston/community-garden-and-urban-farm-directory"
+      },
+      {
+        "name": "Lamartine/Hubbard Community Garden (Southwest Corridor)",
+        "status": "waitlist",
+        "note": "Waitlist 4–5 years (September 2025, per directory).",
+        "address": null,
+        "sourceUrl": "https://www.boston.gov/departments/growboston/community-garden-and-urban-farm-directory"
+      },
+      {
+        "name": "South Street Community Garden",
+        "status": "waitlist",
+        "note": "Waitlist 4 people (January 2026, per directory).",
+        "address": null,
+        "sourceUrl": "https://www.boston.gov/departments/growboston/community-garden-and-urban-farm-directory"
+      },
+      {
+        "name": "Greenwood Community Garden",
+        "status": "full",
+        "note": "Closed for the 2026 season (per directory).",
+        "address": null,
+        "sourceUrl": "https://www.boston.gov/departments/growboston/community-garden-and-urban-farm-directory"
+      }
+    ]
+  },
+  "buffalo": {
+    "researchedAt": "2026-11-29",
+    "summary": "Buffalo's community gardens are supported by Grassroots Gardens WNY. Joining an existing network garden is free: browse the Garden Finder and contact Grassroots Gardens to be connected.",
+    "programs": [
+      {
+        "id": "buffalo-grassroots-gardens",
+        "name": "Grassroots Gardens WNY network",
+        "operator": "Grassroots Gardens of Western New York",
+        "coverage": "Buffalo and Western New York",
+        "programUrl": "https://www.grassrootsgardens.org/start-a-garden",
+        "applyUrl": "https://grassrootsgardens.org/contact-us/",
+        "contactEmail": null,
+        "contactPhone": "(716) 783-9653",
+        "waitlist": null,
+        "waitlistNote": null,
+        "registrationNote": null,
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Joining a pre-existing network garden is free of charge.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": 98,
+        "sources": [
+          {
+            "url": "https://www.grassrootsgardens.org/start-a-garden",
+            "title": "Start a Garden - Grassroots Gardens WNY"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "calgary": {
+    "researchedAt": "2026-11-29",
+    "summary": "Calgary's 200+ community gardens are run by community associations and garden groups, each setting its own plot rates; find one through the Calgary Horticultural Society's Community Garden Resource Network and contact that garden.",
+    "programs": [
+      {
+        "id": "calgary-community-garden-resource-network",
+        "name": "Community Garden Resource Network",
+        "operator": "Calgary Horticultural Society",
+        "coverage": "Calgary",
+        "programUrl": "https://www.calhort.org/community-gardens",
+        "applyUrl": null,
+        "contactEmail": "communitygardens@calhort.org",
+        "contactPhone": "403-287-3469 ext. 0",
+        "waitlist": null,
+        "waitlistNote": "Not stated; contact individual gardens.",
+        "registrationNote": null,
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Set by each garden group; not published centrally.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": 200,
+        "sources": [
+          {
+            "url": "https://www.calhort.org/community-gardens",
+            "title": "Community Gardens - Calgary Horticultural Society"
+          }
+        ]
+      },
+      {
+        "id": "calgary-parks-community-gardens",
+        "name": "City of Calgary Community Gardens",
+        "operator": "City of Calgary Parks",
+        "coverage": "City of Calgary public land",
+        "programUrl": "https://www.calgary.ca/communities/community-gardens",
+        "applyUrl": null,
+        "contactEmail": null,
+        "contactPhone": "311",
+        "waitlist": null,
+        "waitlistNote": null,
+        "registrationNote": null,
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Garden groups set their own plot rates (City expects them to be financially accessible).",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": null,
+        "sources": [
+          {
+            "url": "https://www.calgary.ca/communities/community-gardens",
+            "title": "Community gardens in Calgary"
+          },
+          {
+            "url": "https://www.calgary.ca/csps/parks/programs/community-gardens-faq.html",
+            "title": "Community gardens FAQ - City of Calgary"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "charlotte": {
+    "researchedAt": "2026-11-29",
+    "summary": "Mecklenburg County Park and Recreation runs free community garden plots at parks across the county; submit the online plot request form (choose up to three gardens) and the program manager emails you when a plot opens. Demand is high.",
+    "programs": [
+      {
+        "id": "mecklenburg-county-community-gardens",
+        "name": "Mecklenburg County Park and Recreation Community Gardens",
+        "operator": "Mecklenburg County Park and Recreation",
+        "coverage": "Mecklenburg County (incl. Charlotte)",
+        "programUrl": "https://parkandrec.mecknc.gov/Places-to-Visit/Parks/community-gardens",
+        "applyUrl": "https://forms.mecknc.gov/262104624396961",
+        "contactEmail": null,
+        "contactPhone": null,
+        "waitlist": "yes",
+        "waitlistNote": "You may apply for gardens with no open plots and are contacted when one opens; must reply within five business days to a plot availability email or it goes to the next applicant.",
+        "registrationNote": "Submit the plot request form; pick up to three gardens, ideally within a 15-minute drive. Transfers require reapplying during an open period.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "The County does not charge for plots; some gardens collect a small voluntary fee for shared tools and supplies.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": "Mecklenburg County residents only; one plot per household at one garden.",
+        "gardenCount": 18,
+        "sources": [
+          {
+            "url": "https://forms.mecknc.gov/262104624396961",
+            "title": "Mecklenburg County Park and Recreation Community Garden Plot Request Form"
+          },
+          {
+            "url": "https://blog.mecknc.gov/everything-you-need-to-plan-and-plant-your-garden",
+            "title": "Everything you need to plan and plant your garden – Mecklenburg County blog (Apr 4, 2024)"
+          },
+          {
+            "url": "https://www.charlotteonthecheap.com/?p=1074012",
+            "title": "Charlotte On The Cheap – county community garden plots (Dec 28, 2023)"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "chicago": {
+    "researchedAt": "2026-11-29",
+    "summary": "Chicago's community gardens are run by local garden groups, many on Chicago Park District land (90+ gardens) or NeighborSpace-protected lots (125+). Allotment plots are assigned each season by each garden, so find a garden near you and contact its group; the Park District's community gardens email can help.",
+    "programs": [
+      {
+        "id": "chicago-park-district-community-gardens",
+        "name": "Chicago Park District Community Gardens",
+        "operator": "Chicago Park District",
+        "coverage": "Chicago Park District parks, City of Chicago",
+        "programUrl": "https://www.chicagoparkdistrict.com/facilities/community-gardens",
+        "applyUrl": null,
+        "contactEmail": "communitygardens@chicagoparkdistrict.com",
+        "contactPhone": null,
+        "waitlist": null,
+        "waitlistNote": "Not stated on the program page.",
+        "registrationNote": "Vegetable gardens are often divided into allotment plots assigned each season to gardeners by the garden group. Application forms on the page are for starting a new garden group, not joining one.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Not stated.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": 90,
+        "sources": [
+          {
+            "url": "https://www.chicagoparkdistrict.com/facilities/community-gardens",
+            "title": "Community Gardens | Chicago Park District"
+          }
+        ]
+      },
+      {
+        "id": "chicago-neighborspace",
+        "name": "NeighborSpace Gardens",
+        "operator": "NeighborSpace",
+        "coverage": "City of Chicago",
+        "programUrl": "http://www.neighbor-space.org/gardens",
+        "applyUrl": null,
+        "contactEmail": null,
+        "contactPhone": null,
+        "waitlist": "varies",
+        "waitlistNote": "NeighborSpace protects the land; each garden is run by its own community group, which decides on new gardeners.",
+        "registrationNote": "Visit or contact the NeighborSpace garden near you; the site provides an address list by ward and a Google map.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Not stated; set by each garden group.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": 125,
+        "sources": [
+          {
+            "url": "http://www.neighbor-space.org/gardens",
+            "title": "NeighborSpace Gardens – NeighborSpace"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "cincinnati": {
+    "researchedAt": "2026-11-29",
+    "summary": "Cincinnati community gardens are supported by the Civic Garden Center's Community Gardens Network; find an 'Allotment' garden on its map and contact that garden's coordinator for a plot.",
+    "programs": [
+      {
+        "id": "cincinnati-civic-garden-center-network",
+        "name": "Civic Garden Center Community Gardens Network",
+        "operator": "Civic Garden Center of Greater Cincinnati",
+        "coverage": "Greater Cincinnati",
+        "programUrl": "https://www.civicgardencenter.org/community-gardens-map",
+        "applyUrl": null,
+        "contactEmail": null,
+        "contactPhone": "513-221-0981",
+        "waitlist": null,
+        "waitlistNote": "Not stated; set by each garden.",
+        "registrationNote": null,
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Set by each garden (e.g. Westwood: $25/year).",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": null,
+        "sources": [
+          {
+            "url": "https://www.civicgardencenter.org/community-gardens-map",
+            "title": "Community Gardens Map - Civic Garden Center"
+          },
+          {
+            "url": "https://westwoodcivic.org/?p=514",
+            "title": "About Westwood Community Gardens - Westwood Civic Association"
+          }
+        ]
+      }
+    ],
+    "gardens": [
+      {
+        "name": "Westwood Community Gardens",
+        "status": "open",
+        "note": "Accepting applications for 4'x8' raised beds and 17' farm rows, $25 per calendar year (2025 season, per garden page); 12 service hours/plot.",
+        "address": "2163 Harrison Ave, Cincinnati, OH",
+        "sourceUrl": "https://westwoodcivic.org/?p=514"
+      }
+    ]
+  },
+  "cleveland": {
+    "researchedAt": "2026-11-29",
+    "summary": "In Cleveland, community gardens supported by the city-funded Summer Sprout program (run with OSU Extension) are led by garden leaders; find one on the 'Join a Garden' map and contact it. Suburban Cuyahoga gardens are supported by OSU Extension's suburban program.",
+    "programs": [
+      {
+        "id": "cleveland-summer-sprout",
+        "name": "Summer Sprout",
+        "operator": "OSU Extension Cuyahoga County, funded by City of Cleveland Dept. of Community Development",
+        "coverage": "City of Cleveland",
+        "programUrl": "https://u.osu.edu/summersprout/",
+        "applyUrl": "https://u.osu.edu/summersprout/join/",
+        "contactEmail": null,
+        "contactPhone": "(330) 599-7736",
+        "waitlist": null,
+        "waitlistNote": "Not stated.",
+        "registrationNote": "Individuals use the Join a Garden map to find and contact a garden. Garden-leader renewal and new-leader applications for the 2027 season were due Sunday, October 4 (2026).",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Summer Sprout page lists $158.66 (regular season May 1–Oct 31) and $199.99 (extended season Mar 1–Nov 30) for Cleveland city gardens; context suggests these are garden-level (hydrant/season) charges, not individual plot fees. Individual plot fees not stated.",
+        "plotSizeNote": null,
+        "seasonNote": "Regular season May 1–October 31; extended season March 1–November 30.",
+        "eligibilityNote": "Program resources go to qualifying community gardens in the City of Cleveland; new gardens require the Dig In! training.",
+        "gardenCount": null,
+        "sources": [
+          {
+            "url": "https://u.osu.edu/summersprout/",
+            "title": "Summer Sprout – OSU"
+          },
+          {
+            "url": "https://u.osu.edu/summersprout/join/",
+            "title": "Join a Garden – Summer Sprout"
+          },
+          {
+            "url": "https://cuyahoga.osu.edu/program-areas/agriculture-and-natural-resources/community-gardening",
+            "title": "Community Gardening – OSU Extension Cuyahoga County"
+          }
+        ]
+      },
+      {
+        "id": "cuyahoga-suburban-community-gardening",
+        "name": "Suburban Community Gardening Program",
+        "operator": "OSU Extension Cuyahoga County",
+        "coverage": "Suburban Cuyahoga County",
+        "programUrl": "https://cuyahoga.osu.edu/program-areas/agriculture-and-natural-resources/community-gardening/community-gardening-program-1",
+        "applyUrl": null,
+        "contactEmail": null,
+        "contactPhone": "216-429-8200",
+        "waitlist": null,
+        "waitlistNote": null,
+        "registrationNote": null,
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Not stated; suburban rates vary by location.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": null,
+        "sources": [
+          {
+            "url": "https://cuyahoga.osu.edu/program-areas/agriculture-and-natural-resources/community-gardening",
+            "title": "Community Gardening – OSU Extension Cuyahoga County"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "columbus": {
+    "researchedAt": "2026-11-29",
+    "summary": "In Columbus, join the waitlist for one of 40 plots at Franklin Park Conservatory's Community Garden Campus, or email Growing to Green to find another garden. To garden a City Land Bank lot, email the Land Redevelopment Office ($50 license per parcel).",
+    "programs": [
+      {
+        "id": "fpc-growing-to-green",
+        "name": "Growing to Green / Community Garden Campus",
+        "operator": "Franklin Park Conservatory and Botanical Gardens",
+        "coverage": "Columbus / Central Ohio",
+        "programUrl": "https://www.fpconservatory.org/discover/gardens-collections/community-garden-campus/",
+        "applyUrl": "https://www.fpconservatory.org/discover/gardens-collections/community-garden-campus/",
+        "contactEmail": "growingtogreen@fpconservatory.org",
+        "contactPhone": "614-715-8000",
+        "waitlist": "yes",
+        "waitlistNote": "Register on the Plotholder Wait List for a plot at the Conservatory's Community Garden.",
+        "registrationNote": "Join the waitlist online; email Growing to Green to find another community garden to join.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Participants rent plots; price not listed.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": null,
+        "sources": [
+          {
+            "url": "https://www.fpconservatory.org/discover/gardens-collections/community-garden-campus/",
+            "title": "Community Garden Campus – Franklin Park Conservatory"
+          }
+        ]
+      },
+      {
+        "id": "columbus-land-bank-gardens",
+        "name": "City of Columbus Land Bank Community Garden Program",
+        "operator": "City of Columbus – Land Redevelopment Division (Land Bank)",
+        "coverage": "City of Columbus Land Bank lots",
+        "programUrl": "https://www.columbus.gov/Community/Department-of-Neighborhoods/Community-Gardens",
+        "applyUrl": null,
+        "contactEmail": "landredevelopmentoffice@columbus.gov",
+        "contactPhone": "(614) 645-5263",
+        "waitlist": "no",
+        "waitlistNote": null,
+        "registrationNote": "Applications accepted year-round on a rolling basis. Email the area you want; you get an application if a site is available. Licenses expire March 31 and renew annually.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "$50 license per parcel; $10 renewal per parcel (check or money order).",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": "Groups, nonprofits, companies and individuals; liability waiver from all participants and a site plan required.",
+        "gardenCount": null,
+        "sources": [
+          {
+            "url": "https://www.columbus.gov/Community/Department-of-Neighborhoods/Community-Gardens",
+            "title": "Community Gardens – City of Columbus"
+          }
+        ]
+      }
+    ],
+    "gardens": [
+      {
+        "name": "Franklin Park Conservatory Community Garden Campus",
+        "status": "waitlist",
+        "note": "40 plots; join Plotholder Wait List.",
+        "address": "Franklin Park Conservatory, Columbus, OH",
+        "sourceUrl": "https://www.fpconservatory.org/discover/gardens-collections/community-garden-campus/"
+      }
+    ]
+  },
+  "dallas-fort-worth": {
+    "researchedAt": "2026-11-29",
+    "summary": "Neither Dallas nor Fort Worth has a city-run plot program on record; plots are rented garden by garden. In Dallas, Lake Highlands Community Garden takes plot requests online (waitlists likely). In Fort Worth, Tarrant Area Food Bank's network has 37 partner gardens to contact.",
+    "programs": [
+      {
+        "id": "lake-highlands-community-garden",
+        "name": "Lake Highlands Community Garden",
+        "operator": "Dallas is Gardening Inc.",
+        "coverage": "Dallas (Lake Highlands)",
+        "programUrl": "https://lhgarden.org/",
+        "applyUrl": "https://lhgarden.org/request-a-plot",
+        "contactEmail": null,
+        "contactPhone": null,
+        "waitlist": "varies",
+        "waitlistNote": "Plots are in high demand; you may be placed on a waitlist and notified when a plot opens.",
+        "registrationNote": "Review garden rules, submit the sign-up form, then tour and choose a plot when one opens.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Not listed on the site.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": null,
+        "sources": [
+          {
+            "url": "https://lhgarden.org/",
+            "title": "Lake Highlands Community Garden"
+          },
+          {
+            "url": "https://lhgarden.org/request-a-plot",
+            "title": "Request a Plot – Lake Highlands Community Garden"
+          }
+        ]
+      },
+      {
+        "id": "tafb-community-garden-network",
+        "name": "Tarrant Area Food Bank Community Garden Network",
+        "operator": "Tarrant Area Food Bank",
+        "coverage": "Fort Worth / Tarrant County and surrounding counties",
+        "programUrl": "https://tafb.org/community-garden/",
+        "applyUrl": null,
+        "contactEmail": "communitygarden@tafb.org",
+        "contactPhone": null,
+        "waitlist": null,
+        "waitlistNote": null,
+        "registrationNote": "TAFB page offers weekly volunteer workdays and partner-garden membership for existing gardens; it describes no individual plot rental.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Not listed.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": 37,
+        "sources": [
+          {
+            "url": "https://tafb.org/community-garden/",
+            "title": "Community Garden – Tarrant Area Food Bank"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "denver": {
+    "researchedAt": "2026-11-29",
+    "summary": "In Denver, pick a Denver Urban Gardens garden from its directory and contact that garden's leader, who hands out applications in spring; fees average about $40 a year. In Aurora, contact one of 22 public community gardens directly (about $45 a season).",
+    "programs": [
+      {
+        "id": "denver-urban-gardens",
+        "name": "Denver Urban Gardens Community Gardens",
+        "operator": "Denver Urban Gardens (DUG)",
+        "coverage": "Denver metro",
+        "programUrl": "https://dug.org/about/faq/",
+        "applyUrl": null,
+        "contactEmail": null,
+        "contactPhone": "303.292.9900",
+        "waitlist": null,
+        "waitlistNote": null,
+        "registrationNote": "Applications come from garden leaders in the spring (not online); leaders send applications and fees to DUG in late spring.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Varies by garden; average about $40/year. Can be waived or paid through work exchange. Grow a Garden program serves low- to moderate-income residents.",
+        "plotSizeNote": "Most plots about 150 sq ft (10' x 15'); some half plots, raised beds or accessible beds.",
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": null,
+        "sources": [
+          {
+            "url": "https://dug.org/about/faq/",
+            "title": "FAQ – Denver Urban Gardens"
+          }
+        ]
+      },
+      {
+        "id": "aurora-community-gardens",
+        "name": "Aurora Community Gardens",
+        "operator": "City of Aurora (gardens run by volunteers)",
+        "coverage": "City of Aurora",
+        "programUrl": "https://auroragov.org/residents/neighborhood_resources/community_gardens",
+        "applyUrl": null,
+        "contactEmail": null,
+        "contactPhone": null,
+        "waitlist": null,
+        "waitlistNote": "Page says plots fill up quickly.",
+        "registrationNote": "Contact a garden listed on the City page to learn more and apply; no dates given.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "About $45 per growing season; varies by location and ability to pay is often considered.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": 22,
+        "sources": [
+          {
+            "url": "https://auroragov.org/residents/neighborhood_resources/community_gardens",
+            "title": "Community Gardens – City of Aurora"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "detroit": {
+    "researchedAt": "2026-11-29",
+    "summary": "Detroit has no city plot-allocation office; gardens are run by residents and supported by Keep Growing Detroit's Garden Resource Program (GRP), which members join each calendar year for seeds, transplants and support. To get space in an existing community garden, contact that garden; to start or register a garden, apply to the GRP when the 2027 application opens by mid-January.",
+    "programs": [
+      {
+        "id": "detroit-garden-resource-program",
+        "name": "Garden Resource Program (GRP)",
+        "operator": "Keep Growing Detroit",
+        "coverage": "Detroit, Highland Park and Hamtramck",
+        "programUrl": "https://www.detroitagriculture.net/grow",
+        "applyUrl": null,
+        "contactEmail": "info@keepgrowingdetroit.org",
+        "contactPhone": "313-656-4769",
+        "waitlist": null,
+        "waitlistNote": "The GRP page does not describe individual plots or waitlists; it is a membership/resource program for family, community, school and market gardens.",
+        "registrationNote": "2026 applications are closed; the page says the 2027 application will be available by mid-January. Memberships run January–December and past members must reapply every year.",
+        "registrationOpensMonth": 1,
+        "registrationClosesMonth": null,
+        "feeNote": "$15 per year for family gardens; $30 per year for community, school or market gardens. Fee waiver or reduced payment available on an honor system.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": "Gardens must be located in Detroit, Highland Park or Hamtramck. Community gardens need two or more people and must be accessible to the community.",
+        "gardenCount": null,
+        "sources": [
+          {
+            "url": "https://www.detroitagriculture.net/grow",
+            "title": "Garden Resource Program – Keep Growing Detroit"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "edmonton": {
+    "researchedAt": "2026-11-29",
+    "summary": "In Edmonton, use the City's Community Garden Map to find gardens with public membership and contact the garden group directly. Waitlists and plot availability vary by garden.",
+    "programs": [
+      {
+        "id": "edmonton-community-gardens",
+        "name": "City of Edmonton Community Gardens",
+        "operator": "City of Edmonton – Community Greening Coordinator",
+        "coverage": "City of Edmonton",
+        "programUrl": "https://www.edmonton.ca/residential_neighbourhoods/gardens_lawns_trees/community-gardens",
+        "applyUrl": null,
+        "contactEmail": "communitygardens@edmonton.ca",
+        "contactPhone": "311 (outside Edmonton 780-442-5311)",
+        "waitlist": "varies",
+        "waitlistNote": "Waitlists and plot availability vary by garden.",
+        "registrationNote": "Join an existing garden by contacting its group via the Community Garden Map; no central registration.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Not published; set by each garden.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": 80,
+        "sources": [
+          {
+            "url": "https://www.edmonton.ca/residential_neighbourhoods/gardens_lawns_trees/community-gardens",
+            "title": "Community Gardens – City of Edmonton"
+          }
+        ]
+      },
+      {
+        "id": "sustainable-food-edmonton",
+        "name": "Sustainable Food Edmonton Community Gardens Network",
+        "operator": "Sustainable Food Edmonton",
+        "coverage": "Edmonton Capital Region",
+        "programUrl": "https://sustainablefoodedmonton.squarespace.com/communitygardens",
+        "applyUrl": null,
+        "contactEmail": "cgfacilitator@sustainablefoodedmonton.org",
+        "contactPhone": null,
+        "waitlist": null,
+        "waitlistNote": null,
+        "registrationNote": null,
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": null,
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": 98,
+        "sources": [
+          {
+            "url": "https://sustainablefoodedmonton.squarespace.com/communitygardens",
+            "title": "Community Gardens – Sustainable Food Edmonton"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "hamilton": {
+    "researchedAt": "2026-11-29",
+    "summary": "Hamilton's community gardens are run by resident or nonprofit Garden Collectives, which manage their own waitlists. Find one on the Hamilton Community Garden Directory map and contact its coordinator.",
+    "programs": [
+      {
+        "id": "hamilton-city-community-gardens",
+        "name": "City of Hamilton Community Gardens",
+        "operator": "City of Hamilton, Office of Climate Change Initiatives",
+        "coverage": "Community gardens on City-owned land in Hamilton",
+        "programUrl": "https://www.hamilton.ca/home-neighbourhood/environmental-stewardship/environmental-plans-strategies/hamiltons-climate-9",
+        "applyUrl": null,
+        "contactEmail": null,
+        "contactPhone": null,
+        "waitlist": "varies",
+        "waitlistNote": "Many gardens have waitlists, managed by each Garden Collective (not the City or HCGN).",
+        "registrationNote": "Contact the coordinator of the garden you're interested in.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": null,
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": 22,
+        "sources": [
+          {
+            "url": "https://www.hamilton.ca/home-neighbourhood/environmental-stewardship/environmental-plans-strategies/hamiltons-climate-9",
+            "title": "Community Gardens (City of Hamilton)"
+          }
+        ]
+      },
+      {
+        "id": "hamilton-community-garden-network",
+        "name": "Hamilton Community Garden Network",
+        "operator": "Neighbour to Neighbour Centre",
+        "coverage": "City of Hamilton",
+        "programUrl": "https://n2ncentre.com/?p=84",
+        "applyUrl": null,
+        "contactEmail": null,
+        "contactPhone": null,
+        "waitlist": null,
+        "waitlistNote": null,
+        "registrationNote": "Use the Garden Directory map to find a garden and its contact.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": null,
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": null,
+        "sources": [
+          {
+            "url": "https://n2ncentre.com/?p=84",
+            "title": "Community Garden Network (Neighbour to Neighbour Centre)"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "hartford": {
+    "researchedAt": "2026-11-29",
+    "summary": "KNOX runs 21 community gardens across Hartford; new gardeners apply online when the form opens in January and pay a small seasonal fee, and returning gardeners get renewal applications by mail.",
+    "programs": [
+      {
+        "id": "hartford-knox-community-gardens",
+        "name": "KNOX Community Gardens",
+        "operator": "KNOX, Inc.",
+        "coverage": "City of Hartford",
+        "programUrl": "https://knoxhartford.org/community-gardens/",
+        "applyUrl": "https://interland3.donorperfect.net/weblink/weblink.aspx?name=E351653&id=77",
+        "contactEmail": "info@knoxhartford.org",
+        "contactPhone": "(860) 951-7694",
+        "waitlist": null,
+        "waitlistNote": "Not stated; KNOX contacts applicants about plot availability.",
+        "registrationNote": "New gardener application opens in January each year; returning gardeners receive renewal applications by mail at the start of the year.",
+        "registrationOpensMonth": 1,
+        "registrationClosesMonth": null,
+        "feeNote": "A 'small fee' per season; amount not stated.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": 21,
+        "sources": [
+          {
+            "url": "https://knoxhartford.org/community-gardens/",
+            "title": "Community Gardens – KNOX"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "houston": {
+    "researchedAt": "2026-11-29",
+    "summary": "Houston has no citywide plot rental; the Parks Department's Urban Garden Program lets community groups run gardens at select parks, and individuals get plots by contacting a specific garden. Email the Urban Garden Manager for help.",
+    "programs": [
+      {
+        "id": "houston-urban-garden-program",
+        "name": "Urban Garden Program",
+        "operator": "Houston Parks and Recreation Department",
+        "coverage": "Select City of Houston parks",
+        "programUrl": "http://www.houstontx.gov/parks/urbangarden",
+        "applyUrl": null,
+        "contactEmail": "theurbangardener@houstontx.gov",
+        "contactPhone": null,
+        "waitlist": null,
+        "waitlistNote": "Not stated.",
+        "registrationNote": "Interested community groups work with the Urban Garden Manager to register and plan a garden at an eligible park; not all parks are eligible.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Not stated.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": "Gardeners handle all garden resources and day-to-day maintenance; lots must be used for gardens or farming only.",
+        "gardenCount": 10,
+        "sources": [
+          {
+            "url": "http://www.houstontx.gov/parks/urbangarden",
+            "title": "Urban Garden Program – Houston Parks and Recreation Department"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "indianapolis": {
+    "researchedAt": "2026-11-29",
+    "summary": "Indy Parks rents garden plots at two sites: Eagle Creek Park Gardens (70 plots; 2026 fees $110–$160) and Mayor's Garden Plots on Tibbs Ave (100 plots). Reserve by phone; 2026 first-time registration opened in mid-March.",
+    "programs": [
+      {
+        "id": "indy-parks-garden-plots",
+        "name": "Indy Parks Garden Plots",
+        "operator": "Indianapolis Parks & Recreation (Indy Parks)",
+        "coverage": "Indianapolis (two sites)",
+        "programUrl": "https://parks.indy.gov/?p=30",
+        "applyUrl": "https://www.active.com/indianapolis-in/gardening/classes/ec-mayor-s-garden-plots-2026",
+        "contactEmail": null,
+        "contactPhone": "317-327-7275",
+        "waitlist": null,
+        "waitlistNote": null,
+        "registrationNote": "2026 pattern: first-time gardener registration at Eagle Creek began March 18, 2026; 2026 listing now closed. Reserve Eagle Creek at 317.327.7110, Tibbs Ave via Customer Service 317.327.PARK (7275).",
+        "registrationOpensMonth": 3,
+        "registrationClosesMonth": null,
+        "feeNote": "Eagle Creek 2026: 25x25 $110, 50x50 $160. Tibbs Ave fee not published ('small fee').",
+        "plotSizeNote": "25' x 25' or 50' x 50' (Eagle Creek).",
+        "seasonNote": "May 2 – November 1 (2026).",
+        "eligibilityNote": null,
+        "gardenCount": 2,
+        "sources": [
+          {
+            "url": "https://parks.indy.gov/?p=30",
+            "title": "Garden plots – Indy Parks"
+          },
+          {
+            "url": "https://www.active.com/indianapolis-in/gardening/classes/ec-mayor-s-garden-plots-2026",
+            "title": "EC Mayor's Garden Plots 2026 – ACTIVE.com (Indy Parks)"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "jacksonville": {
+    "researchedAt": "2026-11-29",
+    "summary": "Jacksonville has few rentable plot gardens: UF/IFAS Duval County's Urban Gardening Program rents plots first come, first served at its demonstration garden on city land, and the Riverside Community Garden in Willow Branch Park ($150/yr full, $75 half) is full with a waitlist.",
+    "programs": [
+      {
+        "id": "duval-urban-gardening-program",
+        "name": "Duval County Urban Gardening Program – Community Gardens",
+        "operator": "UF/IFAS Extension Duval County",
+        "coverage": "Duval County",
+        "programUrl": "https://sfyl.ifas.ufl.edu/duval/lawns-gardens-and-trees/duval-county-urban-gardening-program/duval-community-gardens/",
+        "applyUrl": null,
+        "contactEmail": "duval@ifas.ufl.edu",
+        "contactPhone": "(904) 255-7450",
+        "waitlist": null,
+        "waitlistNote": "Plots rented first come, first served; contact the program for availability.",
+        "registrationNote": "Contact the program, then sign a rental agreement.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Not stated.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": "All Duval County residents; vegetables, herbs and edible flowers for family (non-commercial) use.",
+        "gardenCount": 1,
+        "sources": [
+          {
+            "url": "https://sfyl.ifas.ufl.edu/duval/lawns-gardens-and-trees/duval-county-urban-gardening-program/duval-community-gardens/",
+            "title": "Duval Community Gardens – UF/IFAS Extension Duval County"
+          }
+        ]
+      },
+      {
+        "id": "jacksonville-riverside-community-garden",
+        "name": "Riverside Community Garden",
+        "operator": "Riverside Avondale Preservation with City of Jacksonville Parks and Recreation",
+        "coverage": "Riverside/Avondale, Jacksonville",
+        "programUrl": "https://riversideavondale.org/community-garden/",
+        "applyUrl": "https://riversideavondale.dm.networkforgood.com/forms/join-the-community-garden-waitlist",
+        "contactEmail": null,
+        "contactPhone": null,
+        "waitlist": "yes",
+        "waitlistNote": "At capacity; waitlist served first come, first served; waits often several months to a year. First-time gardeners get half plots only.",
+        "registrationNote": null,
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "$150 per year full plot; $75 per year half plot.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": "Six hours of volunteer service per quarter required.",
+        "gardenCount": 1,
+        "sources": [
+          {
+            "url": "https://riversideavondale.org/community-garden/",
+            "title": "Community Garden – Riverside Avondale Preservation"
+          }
+        ]
+      }
+    ],
+    "gardens": [
+      {
+        "name": "Riverside Community Garden",
+        "status": "waitlist",
+        "note": "Currently at capacity; waitlist (waits several months to a year).",
+        "address": "Willow Branch Park, Azalea Pl & Park St, Jacksonville, FL",
+        "sourceUrl": "https://riversideavondale.org/community-garden/"
+      }
+    ]
+  },
+  "kansas-city": {
+    "researchedAt": "2026-11-29",
+    "summary": "Kansas City Community Gardens rents ground plots and raised beds at its sites across the metro to members (membership $2–$45 by income). Plots were sold out for 2026 and often have waiting lists, so contact KCCG staff early for 2027.",
+    "programs": [
+      {
+        "id": "kccg-rent-a-plot",
+        "name": "KC Community Gardens – Rent a Plot",
+        "operator": "Kansas City Community Gardens",
+        "coverage": "Kansas City metro (MO and KS)",
+        "programUrl": "https://kccg.org/rent-a-plot/",
+        "applyUrl": null,
+        "contactEmail": null,
+        "contactPhone": "816.931.3877",
+        "waitlist": "yes",
+        "waitlistNote": "Plots fill up fast and often have waiting lists. Page says 'We are currently out of plots for the 2026 gardening season.'",
+        "registrationNote": "Contact KCCG staff to request a plot; KCCG membership required. No 2027 opening date published.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Annual: raised bed $10/$20/$30, ground plot $20/$30/$40 depending on membership card (Green / Yellow & Orange / Blue). Membership itself $2, $15, $30 or $45 by household income.",
+        "plotSizeNote": "Ground plots 20' x 25'; raised beds 4' x 12' (some wheelchair-accessible).",
+        "seasonNote": null,
+        "eligibilityNote": "Must be a KCCG member.",
+        "gardenCount": 8,
+        "sources": [
+          {
+            "url": "https://kccg.org/rent-a-plot/",
+            "title": "Rent A Plot – Kansas City Community Gardens"
+          },
+          {
+            "url": "https://kccg.org/individual-family-gardening/",
+            "title": "Individual & Family Gardening – Kansas City Community Gardens"
+          }
+        ]
+      }
+    ],
+    "gardens": [
+      {
+        "name": "Eastwood Hills Community Garden",
+        "status": "full",
+        "note": "Program-wide: out of plots for the 2026 season. 80 ground plots, 44 raised beds.",
+        "address": "8100 Ozark Road, Kansas City, MO 64129",
+        "sourceUrl": "https://kccg.org/rent-a-plot/"
+      },
+      {
+        "name": "Ivanhoe/Richardson Community Garden",
+        "status": "full",
+        "note": "Program-wide: out of plots for the 2026 season. 42 ground plots, 20 raised beds.",
+        "address": "3515 Park Avenue, Kansas City, MO 64109",
+        "sourceUrl": "https://kccg.org/rent-a-plot/"
+      },
+      {
+        "name": "Kauffman Legacy Park Community Garden and Orchard",
+        "status": "full",
+        "note": "Program-wide: out of plots for the 2026 season. 63 raised beds.",
+        "address": "4750 Troost Ave., Kansas City, MO 64110",
+        "sourceUrl": "https://kccg.org/rent-a-plot/"
+      },
+      {
+        "name": "Northrup Park Community Garden",
+        "status": "full",
+        "note": "Program-wide: out of plots for the 2026 season. 25 ground plots, 24 raised beds.",
+        "address": "10th and Grandview Blvd., Kansas City, KS 66101",
+        "sourceUrl": "https://kccg.org/rent-a-plot/"
+      },
+      {
+        "name": "Prospect Community Garden",
+        "status": "full",
+        "note": "Program-wide: out of plots for the 2026 season. 61 raised beds.",
+        "address": "5008 Prospect, Kansas City, MO 64130",
+        "sourceUrl": "https://kccg.org/rent-a-plot/"
+      },
+      {
+        "name": "Jersey Creek Community Garden",
+        "status": "full",
+        "note": "Program-wide: out of plots for the 2026 season. 14 ground plots, 10 raised beds.",
+        "address": "11th Street and Parallel Parkway (adjacent to Heathwood Park), Kansas City, KS 66104",
+        "sourceUrl": "https://kccg.org/rent-a-plot/"
+      },
+      {
+        "name": "Swope Park Community Garden",
+        "status": "full",
+        "note": "Program-wide: out of plots for the 2026 season. 62 ground plots, 55 raised beds.",
+        "address": "6917 Kensington, Kansas City, MO 64132",
+        "sourceUrl": "https://kccg.org/rent-a-plot/"
+      }
+    ]
+  },
+  "kitchener-cambridge-waterloo": {
+    "researchedAt": "2026-11-29",
+    "summary": "Across Waterloo Region, find a garden in the Waterloo Region Community Garden Network directory and contact its coordinator; if it's full, ask to be put on its waiting list. Waterloo's nine City-listed gardens and Kitchener's gardens both point plot seekers to the network.",
+    "programs": [
+      {
+        "id": "waterloo-region-community-garden-network",
+        "name": "Waterloo Region Community Garden Network",
+        "operator": "Waterloo Region Community Garden Network (Community Garden Council of Waterloo Region)",
+        "coverage": "Waterloo Region (Kitchener, Waterloo, Cambridge and townships)",
+        "programUrl": "https://wrcgardennetwork.ca/how-to-join-a-garden/",
+        "applyUrl": null,
+        "contactEmail": "waterloo.region.community.gardens@gmail.com",
+        "contactPhone": null,
+        "waitlist": "varies",
+        "waitlistNote": "If a garden is full, ask the coordinator to add you to its waiting list; people are contacted in the order listed.",
+        "registrationNote": "Each garden is run locally; contact the garden coordinator to check availability.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Each garden sets its own agreements and fees (see Directory).",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": 100,
+        "sources": [
+          {
+            "url": "https://wrcgardennetwork.ca/how-to-join-a-garden/",
+            "title": "How to Join a Garden – WRCGN"
+          },
+          {
+            "url": "https://wrcgardennetwork.ca/",
+            "title": "Waterloo Region Community Garden Network"
+          }
+        ]
+      },
+      {
+        "id": "city-of-waterloo-community-gardens",
+        "name": "City of Waterloo Community Gardens",
+        "operator": "City of Waterloo (volunteer garden teams)",
+        "coverage": "City of Waterloo",
+        "programUrl": "https://www.waterloo.ca/gardens",
+        "applyUrl": null,
+        "contactEmail": "gardens@waterloo.ca",
+        "contactPhone": null,
+        "waitlist": null,
+        "waitlistNote": null,
+        "registrationNote": "Garden teams organize forms each season; plot requests go through the Waterloo Region Community Garden Network.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": null,
+        "plotSizeNote": null,
+        "seasonNote": "May to October.",
+        "eligibilityNote": null,
+        "gardenCount": 9,
+        "sources": [
+          {
+            "url": "https://www.waterloo.ca/gardens",
+            "title": "Community gardens – City of Waterloo"
+          }
+        ]
+      },
+      {
+        "id": "kitchener-community-gardens",
+        "name": "City of Kitchener Community Gardens",
+        "operator": "City of Kitchener – Neighbourhood Development Office",
+        "coverage": "City of Kitchener",
+        "programUrl": "https://kitchener-ca.govstack.com/media/fwinarbm/csd_ndo_community-gardens-guide_final.pdf",
+        "applyUrl": null,
+        "contactEmail": "lovemyhood@kitchener.ca",
+        "contactPhone": "519-741-2200 ext. 7083",
+        "waitlist": null,
+        "waitlistNote": null,
+        "registrationNote": "Individuals looking for a plot are referred to the Community Garden Council of Waterloo Region. Groups starting a garden: Community Gardens Grant applications due June 1 each year for installation the following spring.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Plot fees not stated. Start-up grant up to $1,000 cash (plus in-kind services on City land).",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": null,
+        "sources": [
+          {
+            "url": "https://kitchener-ca.govstack.com/media/fwinarbm/csd_ndo_community-gardens-guide_final.pdf",
+            "title": "Your guide to Community Gardens – City of Kitchener (PDF)"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "los-angeles": {
+    "researchedAt": "2026-11-29",
+    "summary": "In Los Angeles, find a garden through the Los Angeles Community Garden Council and contact that garden's manager; plots are handled garden by garden. Santa Monica runs its own city waitlist, which is open year-round but takes 10+ years.",
+    "programs": [
+      {
+        "id": "la-community-garden-council",
+        "name": "Los Angeles Community Garden Council – Find a Garden",
+        "operator": "Los Angeles Community Garden Council",
+        "coverage": "Los Angeles County",
+        "programUrl": "https://www.lagardencouncil.org/",
+        "applyUrl": null,
+        "contactEmail": null,
+        "contactPhone": null,
+        "waitlist": null,
+        "waitlistNote": null,
+        "registrationNote": null,
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Not verified; set by each garden.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": null,
+        "sources": [
+          {
+            "url": "https://ucanr.edu/county/los-angeles-county/community-gardens",
+            "title": "Community Gardens – UC ANR Los Angeles County"
+          }
+        ]
+      },
+      {
+        "id": "santa-monica-community-gardens",
+        "name": "Santa Monica Community Gardens",
+        "operator": "City of Santa Monica",
+        "coverage": "City of Santa Monica",
+        "programUrl": "https://santamonica.gov/process-explainers/how-to-apply-for-a-community-garden-plot",
+        "applyUrl": "https://santamonica.gov/process-explainers/how-to-apply-for-a-community-garden-plot",
+        "contactEmail": "gardens@santamonica.gov",
+        "contactPhone": "(310) 458-2213",
+        "waitlist": "yes",
+        "waitlistNote": "Expect to wait 10 years or more. Plots assigned in the order applications were received; the city may check you still live in Santa Monica.",
+        "registrationNote": "Waitlist applications accepted year-round (online, phone or email). New gardeners attend an orientation.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Annual by plot size: small $100, medium $150, large $200; fee year Jul 1–Jun 30, prorated quarterly for new gardeners.",
+        "plotSizeNote": "Small, medium and large plots.",
+        "seasonNote": null,
+        "eligibilityNote": "Santa Monica residents only; photo ID and proof of residence required when a plot is offered.",
+        "gardenCount": 3,
+        "sources": [
+          {
+            "url": "https://santamonica.gov/process-explainers/how-to-apply-for-a-community-garden-plot",
+            "title": "How to Apply For A Community Gardens Plot – City of Santa Monica"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "louisville": {
+    "researchedAt": "2026-11-29",
+    "summary": "Louisville plots are rented garden by garden: Jefferson County Cooperative Extension runs about 10 gardens with annual renewals, and Louisville Grows and neighborhood gardens rent plots too. Contact the Extension office or the garden directly.",
+    "programs": [
+      {
+        "id": "louisville-extension-community-gardens",
+        "name": "Jefferson County Extension community gardens",
+        "operator": "UK Jefferson County Cooperative Extension Service",
+        "coverage": "Louisville Metro",
+        "programUrl": "https://jefferson.ca.uky.edu/",
+        "applyUrl": null,
+        "contactEmail": null,
+        "contactPhone": "502-569-2344",
+        "waitlist": null,
+        "waitlistNote": null,
+        "registrationNote": "Plots renewed annually.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "$10–$20 per year (LEO Weekly guide, updated 2025).",
+        "plotSizeNote": "8 x 10 ft to 30 x 30 ft.",
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": 10,
+        "sources": [
+          {
+            "url": "https://www.leoweekly.com/?p=49823",
+            "title": "Louisville community gardens guide (LEO Weekly, 2018, updated 2025)"
+          }
+        ]
+      },
+      {
+        "id": "louisville-grows",
+        "name": "Louisville Grows community gardens",
+        "operator": "Louisville Grows",
+        "coverage": "Louisville",
+        "programUrl": null,
+        "applyUrl": null,
+        "contactEmail": null,
+        "contactPhone": null,
+        "waitlist": null,
+        "waitlistNote": null,
+        "registrationNote": null,
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Average about $20 (LEO Weekly).",
+        "plotSizeNote": "4 x 8 ft to 20 x 20 ft.",
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": null,
+        "sources": [
+          {
+            "url": "https://www.leoweekly.com/?p=49823",
+            "title": "Louisville community gardens guide (LEO Weekly, 2018, updated 2025)"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "memphis": {
+    "researchedAt": "2026-11-29",
+    "summary": "Shelby County Community Gardens offers free plots at 6265 Gardener Road to any Shelby County resident. Apply each season on the program website; returning gardeners must reapply too.",
+    "programs": [
+      {
+        "id": "shelby-county-community-gardens",
+        "name": "Shelby County Community Gardens",
+        "operator": "Shelby County Government",
+        "coverage": "Shelby County (incl. Memphis)",
+        "programUrl": "https://communitygardens.shelbycountytn.gov/",
+        "applyUrl": "https://communitygardens.shelbycountytn.gov/",
+        "contactEmail": "community.gardens@shelbycountytn.gov",
+        "contactPhone": null,
+        "waitlist": null,
+        "waitlistNote": null,
+        "registrationNote": "2026 pattern: applications for the 2026 season were being accepted as of March 16, 2026. No deadline stated.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Free.",
+        "plotSizeNote": "100' x 25' or smaller 25' x 25' (2026).",
+        "seasonNote": null,
+        "eligibilityNote": "All Shelby County residents.",
+        "gardenCount": 1,
+        "sources": [
+          {
+            "url": "https://tri-statedefender.com/shelby-county-residents-encouraged-to-apply-for-community-gardens-plots/03/16/",
+            "title": "Shelby County residents encouraged to apply for Community Gardens plots – Tri-State Defender (2026-03-16)"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "miami": {
+    "researchedAt": "2026-11-29",
+    "summary": "Miami-Dade has no county or city plot program; gardens are run independently or by cities like Miami Beach. Contact a garden early (before fall), since many South Florida gardens run late fall through spring and some have waitlists.",
+    "programs": [
+      {
+        "id": "miami-community-gardens",
+        "name": "Miami-Dade community gardens (independently run)",
+        "operator": "Individual garden groups and municipalities (e.g. City of Miami Beach)",
+        "coverage": "Miami-Dade County",
+        "programUrl": "https://ediblesouthflorida.ediblecommunities.com/things-do/community-gardens",
+        "applyUrl": null,
+        "contactEmail": null,
+        "contactPhone": null,
+        "waitlist": "varies",
+        "waitlistNote": "Some gardens have waitlists; ask early, not in the fall.",
+        "registrationNote": "Contact the garden for its joining rules; if no waitlist, ask about plot rental fees and sign up.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": null,
+        "plotSizeNote": null,
+        "seasonNote": "Most South Florida gardens are seasonal, late fall through spring; some run year-round.",
+        "eligibilityNote": null,
+        "gardenCount": null,
+        "sources": [
+          {
+            "url": "https://ediblesouthflorida.ediblecommunities.com/things-do/community-gardens",
+            "title": "Community Gardens (Edible South Florida, Oct 2024)"
+          },
+          {
+            "url": "https://ediblesouthflorida.ediblecommunities.com/things-do/no-yard-no-problem-join-community-garden",
+            "title": "No Yard? No Problem! Join a Community Garden (Edible South Florida, Jul 2017)"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "milwaukee": {
+    "researchedAt": "2026-11-29",
+    "summary": "UW-Madison Extension Milwaukee County rents seasonal and year-round plots at eight gardens across the county; register online (or by mailed/emailed form) each year, with returning-gardener renewals due in February. Year-round plots have long waitlists.",
+    "programs": [
+      {
+        "id": "milwaukee-extension-garden-rental",
+        "name": "Community Garden Rental Program",
+        "operator": "UW-Madison Division of Extension, Extension Milwaukee County",
+        "coverage": "Milwaukee County",
+        "programUrl": "https://milwaukee.extension.wisc.edu/urban-agriculture/community-garden-rental-new/",
+        "applyUrl": "https://uwmadison.co1.qualtrics.com/jfe/form/SV_dfZYUuAdtdbaL9I",
+        "contactEmail": "Milwaukee.Garden.Rentals@Extension.Wisc.edu",
+        "contactPhone": null,
+        "waitlist": "varies",
+        "waitlistNote": "Page mentions long waitlists for year-round (perennial) plots; Cupertino Park garden notes a waitlist applies.",
+        "registrationNote": "2026 season: new and returning gardeners register online; renewals were due February 13. Paper plot request forms can be emailed or mailed (6737 W Washington St, STE 2250, West Allis, WI 53214). Checks/money orders only (no credit cards). 2027 dates not yet posted.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Price list shows 'Updating Soon' for most plots; seasonal plots cost slightly more than year-round plots. Kohl Farm MicroFarms listed at $0.03 per sq ft.",
+        "plotSizeNote": "Plot sizes range from 4x8 ft raised beds and 10x10 ft to 20x20, 20x25 and 30x30 ft plots; 120x90 ft MicroFarms at some sites.",
+        "seasonNote": "Seasonal plots: May (weather dependent) through the last weekend of October. Year-round plots usable all year.",
+        "eligibilityNote": null,
+        "gardenCount": 8,
+        "sources": [
+          {
+            "url": "https://milwaukee.extension.wisc.edu/urban-agriculture/community-garden-rental-new/",
+            "title": "Community Garden Rental – Extension Milwaukee County"
+          },
+          {
+            "url": "https://milwaukee.extension.wisc.edu/urban-agriculture/community-garden-rental-new/community-garden-price-list",
+            "title": "Community Garden Price List – Extension Milwaukee County"
+          }
+        ]
+      }
+    ],
+    "gardens": [
+      {
+        "name": "Cupertino Park Garden",
+        "status": "waitlist",
+        "note": "Price list notes a waitlist applies (raised beds, incl. ADA beds).",
+        "address": "2000 E. Iron Street, Milwaukee, WI 53207",
+        "sourceUrl": "https://milwaukee.extension.wisc.edu/urban-agriculture/community-garden-rental-new/community-garden-price-list"
+      }
+    ]
+  },
+  "minneapolis-st-paul": {
+    "researchedAt": "2026-11-29",
+    "summary": "Minneapolis Park Board plots are free but you apply online every year by mid-February. In Saint Paul, gardens are run by district councils and garden groups; sign up January–March and contact the garden directly.",
+    "programs": [
+      {
+        "id": "minneapolis-mprb-community-gardens",
+        "name": "MPRB Community Gardens",
+        "operator": "Minneapolis Park & Recreation Board",
+        "coverage": "City of Minneapolis parks",
+        "programUrl": "https://www.minneapolisparks.org/communitygardens",
+        "applyUrl": "https://form.jotform.com/90916575115157",
+        "contactEmail": "CommunityGarden@minneapolisparks.org",
+        "contactPhone": "612-704-7948",
+        "waitlist": "yes",
+        "waitlistNote": "Waitlisted applicants can garden in shared space, wait for a plot to open, apply next season or contact nearby gardens. Waitlists clear September 1.",
+        "registrationNote": "Apply every year online (forms also in Hmong, Spanish, Somali). Page says applications due February 15 (FAQ says February 1). Plots assigned by a review group of MPRB staff and community members.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": 2,
+        "feeNote": "Plots are free; donations accepted.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": "One plot per household; preference to Minneapolis residents without other land to garden and to food growers.",
+        "gardenCount": 12,
+        "sources": [
+          {
+            "url": "https://www.minneapolisparks.org/communitygardens",
+            "title": "Community Gardens (Minneapolis Park & Recreation Board)"
+          }
+        ]
+      },
+      {
+        "id": "saint-paul-community-gardens",
+        "name": "Saint Paul community gardens (district councils and garden groups)",
+        "operator": "Saint Paul district councils and independent garden groups",
+        "coverage": "Saint Paul and Ramsey County",
+        "programUrl": "https://www.ramseycountymn.gov/your-government/projects-initiatives/urban-ag-community-gardening",
+        "applyUrl": null,
+        "contactEmail": null,
+        "contactPhone": null,
+        "waitlist": "varies",
+        "waitlistNote": "Most gardens assign plots first come, first served.",
+        "registrationNote": "Registration usually runs January through March for the following summer (Ramsey County guidance).",
+        "registrationOpensMonth": 1,
+        "registrationClosesMonth": 3,
+        "feeNote": null,
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": 80,
+        "sources": [
+          {
+            "url": "https://www.ramseycountymn.gov/your-government/projects-initiatives/urban-ag-community-gardening",
+            "title": "Urban Ag & Community Gardening (Ramsey County)"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "montreal": {
+    "researchedAt": "2026-11-29",
+    "summary": "Montreal's jardins communautaires are run borough by borough. Join your borough's waitlist (often more than a year) with photo ID and proof of address; plots usually go in order of registration, with priority to borough residents.",
+    "programs": [
+      {
+        "id": "montreal-jardins-communautaires",
+        "name": "Montreal community gardens (jardins communautaires)",
+        "operator": "Ville de Montréal boroughs (arrondissements) and partner organizations",
+        "coverage": "City of Montreal, by borough",
+        "programUrl": "https://montreal.ca/demarches/obtenir-un-espace-dans-un-jardin-communautaire",
+        "applyUrl": "https://montreal.ca/demarches/obtenir-un-espace-dans-un-jardin-communautaire",
+        "contactEmail": null,
+        "contactPhone": null,
+        "waitlist": "yes",
+        "waitlistNote": "Waits can exceed one year. Plots generally go to people on the list in order of registration, with priority to borough residents.",
+        "registrationNote": "Varies by borough (2026 pattern): Anjou registered new gardeners until March 7, 2026; Saint-Léonard assigns available plots from April 1 in order of arrival; Le Sud-Ouest assigns remaining plots after renewals; Saint-Laurent usually runs mid-March to mid-May with a lottery for vacant plots.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Free to about $45 CAD per year for a full plot, varying by borough; many boroughs add an annual garden-committee membership fee of about $5–$30. Some boroughs offer free or reduced fees for low-income residents.",
+        "plotSizeNote": "Full plots usually about 3 m x 6 m (10 x 20 ft); half plots about 3 m x 3 m; raised beds in some gardens.",
+        "seasonNote": "Roughly May to late October (e.g. Montréal-Nord May 1 to last Saturday of October; Anjou gardens close November 1).",
+        "eligibilityNote": "Photo ID and current-year proof of address usually required; one plot per address; some boroughs require a library, Accès Montréal or citizen card.",
+        "gardenCount": null,
+        "sources": [
+          {
+            "url": "https://montreal.ca/demarches/obtenir-un-espace-dans-un-jardin-communautaire",
+            "title": "Obtenir un espace dans un jardin communautaire (Ville de Montréal)"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "nashville": {
+    "researchedAt": "2026-11-29",
+    "summary": "The Nashville Food Project's Community Agriculture Network offers garden plots at about ten partner gardens around Nashville; sign up through its 'Rent a Garden Plot' form or contact the organization.",
+    "programs": [
+      {
+        "id": "nashville-community-agriculture-network",
+        "name": "Community Agriculture Network",
+        "operator": "The Nashville Food Project",
+        "coverage": "Nashville / Davidson County",
+        "programUrl": "https://www.thenashvillefoodproject.org/community-agriculture-network",
+        "applyUrl": null,
+        "contactEmail": "info@thenashvillefoodproject.org",
+        "contactPhone": "615-460-0172",
+        "waitlist": null,
+        "waitlistNote": "Not stated.",
+        "registrationNote": "Use the 'Rent a Garden Plot' sign-up form on the page; timing not stated.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Not stated.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": 10,
+        "sources": [
+          {
+            "url": "https://www.thenashvillefoodproject.org/community-agriculture-network",
+            "title": "Community Agriculture Network – The Nashville Food Project"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "new-orleans": {
+    "researchedAt": "2026-11-29",
+    "summary": "New Orleans has no central community garden plot program. Use the City's Urban Agriculture resources (including a Community Resource Map) to find a garden and contact it directly, or email the City's urban agriculture liaison for help.",
+    "programs": [
+      {
+        "id": "nola-urban-agriculture",
+        "name": "City of New Orleans Urban Agriculture Program",
+        "operator": "City of New Orleans – Urban Agriculture Liaison",
+        "coverage": "City of New Orleans",
+        "programUrl": "https://nola.gov/next/resilience-sustainability/urban-agriculture/",
+        "applyUrl": null,
+        "contactEmail": "urbanag@nola.gov",
+        "contactPhone": "311 / (504) 539-3266",
+        "waitlist": null,
+        "waitlistNote": null,
+        "registrationNote": "No plot registration. For land: NORA's annual Non-Housing Development auction offers lots for farms and gardens (Sept 29–30, 2026 auction: 40 properties, 15 sold).",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Not applicable / not published.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": null,
+        "sources": [
+          {
+            "url": "https://nola.gov/next/resilience-sustainability/urban-agriculture/",
+            "title": "Urban Agriculture – City of New Orleans"
+          },
+          {
+            "url": "https://nola.gov/next/resilience-sustainability/resources/urban-agriculture-resources/",
+            "title": "Urban Agriculture Resources – City of New Orleans"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "new-york": {
+    "researchedAt": "2026-11-29",
+    "summary": "NYC community gardens are supported by NYC Parks GreenThumb, but each garden runs its own membership and plot list. Find a garden near you, visit during open hours, and ask that garden about membership and its plot waitlist.",
+    "programs": [
+      {
+        "id": "nyc-greenthumb",
+        "name": "GreenThumb Community Gardens",
+        "operator": "NYC Parks GreenThumb",
+        "coverage": "Five boroughs of New York City",
+        "programUrl": "https://www.nycgovparks.org/greenthumb",
+        "applyUrl": null,
+        "contactEmail": null,
+        "contactPhone": null,
+        "waitlist": "varies",
+        "waitlistNote": "Each garden sets its own membership and plot distribution process. Not every garden has individual plots; some plot waitlists run up to five years or more (Brick Underground, 2019).",
+        "registrationNote": "No citywide application. Visit a garden during open hours or at an event; some gardens require an orientation, meeting attendance, committee work, dues or volunteering before you can request a plot.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Some gardens charge member dues; amounts are set per garden and were not published on the sources read.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": 550,
+        "sources": [
+          {
+            "url": "https://data.cityofnewyork.us/d/p78i-pat6",
+            "title": "GreenThumb Garden Info (NYC Open Data)"
+          },
+          {
+            "url": "https://www.bbg.org/news/tips_for_how_to_join_a_community_garden",
+            "title": "So, You Want to Join a Community Garden? (Brooklyn Botanic Garden, Feb 2024)"
+          },
+          {
+            "url": "https://www.brickunderground.com///node/39140",
+            "title": "How to join a NYC community garden (Brick Underground, updated Jul 2019)"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "oklahoma-city": {
+    "researchedAt": "2026-11-29",
+    "summary": "Oklahoma City has no city-run plot program found; the main public option is the OCCHD Community Garden at the health department's Northeast campus, which rents plots first-come, first-served via a membership/rental form.",
+    "programs": [
+      {
+        "id": "okc-occhd-community-garden",
+        "name": "OCCHD Community Garden (Northeast Regional Health and Wellness Campus)",
+        "operator": "Oklahoma City-County Health Department",
+        "coverage": "Oklahoma City / Oklahoma County residents",
+        "programUrl": "https://occhd.org/wp-content/uploads/2023/01/Membership-Form.pdf",
+        "applyUrl": "https://occhd.org/wp-content/uploads/2023/01/Membership-Form.pdf",
+        "contactEmail": null,
+        "contactPhone": null,
+        "waitlist": null,
+        "waitlistNote": "Plots are first-come, first-served.",
+        "registrationNote": "Membership form plus rental form (new or renewing gardener); timing not stated (form dated 2023).",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": null,
+        "plotSizeNote": "Standard raised beds or ADA-approved plots (limited).",
+        "seasonNote": null,
+        "eligibilityNote": "Live in Oklahoma City or Oklahoma County.",
+        "gardenCount": 1,
+        "sources": [
+          {
+            "url": "https://occhd.org/wp-content/uploads/2023/01/Membership-Form.pdf",
+            "title": "OCCHD Community Garden Membership Form (2023)"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "orlando": {
+    "researchedAt": "2026-11-29",
+    "summary": "Orlando's community gardens are self-managed, each with its own waiting list and bylaws; the City's Green Works page lists gardens with contact emails, so contact the garden you want to join.",
+    "programs": [
+      {
+        "id": "orlando-community-gardens",
+        "name": "Orlando Community Gardens",
+        "operator": "City of Orlando Green Works (gardens self-managed)",
+        "coverage": "City of Orlando",
+        "programUrl": "https://orlando.gov/Our-Government/Departments-Offices/Executive-Offices/CAO/Sustainability-Resilience/Green-Works-Focus-Areas/Local-Food-Systems/Community-Gardens",
+        "applyUrl": null,
+        "contactEmail": "greenworks@orlando.gov",
+        "contactPhone": null,
+        "waitlist": "varies",
+        "waitlistNote": "Each garden keeps its own waiting list.",
+        "registrationNote": null,
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Not stated; set by each garden.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": 8,
+        "sources": [
+          {
+            "url": "https://orlando.gov/Our-Government/Departments-Offices/Executive-Offices/CAO/Sustainability-Resilience/Green-Works-Focus-Areas/Local-Food-Systems/Community-Gardens",
+            "title": "Community Gardens – City of Orlando"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "ottawa-gatineau": {
+    "researchedAt": "2026-11-29",
+    "summary": "In Ottawa you get a plot by contacting an individual community garden directly (find one on Just Food's Community Gardening Network map); many keep their own waiting lists. In Gatineau, find a garden on the City's map and contact the community group that manages it; each garden committee runs its own waitlist.",
+    "programs": [
+      {
+        "id": "ottawa-just-food-cgn",
+        "name": "Just Food Community Gardening Network",
+        "operator": "Just Food",
+        "coverage": "City of Ottawa",
+        "programUrl": "https://justfood.ca/community-gardening-network/find-a-community-garden/",
+        "applyUrl": null,
+        "contactEmail": "communitygardening@justfood.ca",
+        "contactPhone": "613-824-7771",
+        "waitlist": "varies",
+        "waitlistNote": "Some gardens maintain a waiting list; Just Food advises contacting gardens early and contacting several.",
+        "registrationNote": "No central registration; each garden sets its own membership process. Reach out early because demand is high.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Plot fees set by each garden; not published centrally.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": "Some gardens have residency requirements (must live within specific limits).",
+        "gardenCount": 140,
+        "sources": [
+          {
+            "url": "https://justfood.ca/community-gardening-network/find-a-community-garden/",
+            "title": "Find A Community Garden – Just Food"
+          },
+          {
+            "url": "https://engage.ottawa.ca/community-gardens-and-community-led-green-initiatives/faqs",
+            "title": "Community gardens and community-led green initiatives FAQs – Engage Ottawa"
+          }
+        ]
+      },
+      {
+        "id": "ottawa-community-led-greening-program",
+        "name": "Community-led Greening Initiatives and Gardening Program",
+        "operator": "City of Ottawa – Recreation, Cultural and Facility Services",
+        "coverage": "City-owned land in Ottawa",
+        "programUrl": "https://ottawa.ca/en/recreation-and-parks/parks-and-green-space/community-gardens",
+        "applyUrl": "https://ottawa.ca/en/recreation-and-parks/parks-and-green-space/community-gardens",
+        "contactEmail": "communitygardens@ottawa.ca",
+        "contactPhone": "3-1-1 / 613-580-2400",
+        "waitlist": null,
+        "waitlistNote": null,
+        "registrationNote": "For groups starting or expanding a garden on City land, not for individual plot requests. 2026 had three intakes (third: Jul 31–Aug 31, 2026). Next submission window opens February 2027 (dates TBA); future years will have spring and fall intakes.",
+        "registrationOpensMonth": 2,
+        "registrationClosesMonth": null,
+        "feeNote": "No application fee listed; approved groups pay all development and maintenance costs.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": "Incorporated or unincorporated not-for-profit community groups only; not individuals or 1–2 person groups.",
+        "gardenCount": 30,
+        "sources": [
+          {
+            "url": "https://ottawa.ca/en/recreation-and-parks/parks-and-green-space/community-gardens",
+            "title": "Apply to start or expand a community-led greening initiative or gardening project – City of Ottawa"
+          },
+          {
+            "url": "https://engage.ottawa.ca/community-gardens-and-community-led-green-initiatives/faqs",
+            "title": "Community gardens and community-led green initiatives FAQs – Engage Ottawa"
+          }
+        ]
+      },
+      {
+        "id": "gatineau-jardins-communautaires",
+        "name": "Jardins communautaires et collectifs de Gatineau",
+        "operator": "Ville de Gatineau (gardens managed by local community groups)",
+        "coverage": "Ville de Gatineau",
+        "programUrl": "https://www.gatineau.ca/portail/default.aspx?p=guichet_municipal/agriculture_urbaine/jardins_communautaires_collectifs",
+        "applyUrl": null,
+        "contactEmail": null,
+        "contactPhone": null,
+        "waitlist": "yes",
+        "waitlistNote": "Plots are popular; you may be put on a waitlist managed by each community or collective garden committee until a plot opens.",
+        "registrationNote": "Find a garden on the City's garden map, then contact the responsible organization. No central dates published.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Not published on the City page.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": 20,
+        "sources": [
+          {
+            "url": "https://www.gatineau.ca/portail/default.aspx?p=guichet_municipal/agriculture_urbaine/jardins_communautaires_collectifs",
+            "title": "Jardins communautaires et collectifs – Ville de Gatineau"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "philadelphia": {
+    "researchedAt": "2026-11-29",
+    "summary": "Philadelphia has no single plot sign-up. Find a garden on the Neighborhood Gardens Trust map or the Parks & Rec Farm Philly map and contact that garden; many have waitlists.",
+    "programs": [
+      {
+        "id": "philadelphia-farm-philly",
+        "name": "Farm Philly Community Gardens",
+        "operator": "Philadelphia Parks & Recreation (Farm Philly)",
+        "coverage": "Community gardens on Philadelphia park land",
+        "programUrl": "https://www.phila.gov/programs/farmphilly/gardening/",
+        "applyUrl": null,
+        "contactEmail": "farmphilly@phila.gov",
+        "contactPhone": null,
+        "waitlist": null,
+        "waitlistNote": null,
+        "registrationNote": "Find a garden on the Parks & Rec map and contact it directly, or email Farm Philly to be connected.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": null,
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": 19,
+        "sources": [
+          {
+            "url": "https://www.phila.gov/programs/farmphilly/gardening/",
+            "title": "Farm Philly: Gardening (City of Philadelphia)"
+          }
+        ]
+      },
+      {
+        "id": "philadelphia-ngt",
+        "name": "Neighborhood Gardens Trust gardens",
+        "operator": "Neighborhood Gardens Trust (Pennsylvania Horticultural Society affiliate)",
+        "coverage": "Preserved community gardens across Philadelphia",
+        "programUrl": "https://ngtrust.org/gardens/",
+        "applyUrl": null,
+        "contactEmail": "ngt@pennhort.org",
+        "contactPhone": "215-988-1630",
+        "waitlist": "yes",
+        "waitlistNote": "Per NGT: demand for plots is high and many NGT gardens have wait lists.",
+        "registrationNote": "Use the garden map, open a garden's 'More Info' and contact the listed garden contact.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": null,
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": 63,
+        "sources": [
+          {
+            "url": "https://ngtrust.org/gardens/",
+            "title": "Preserved Gardens - Neighborhood Gardens Trust"
+          },
+          {
+            "url": "https://www.ngtrust.org/",
+            "title": "Neighborhood Gardens Trust home"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "phoenix": {
+    "researchedAt": "2026-11-29",
+    "summary": "Phoenix has no city plot-rental program; plots are rented through individual gardens such as Spaces of Opportunity in South Phoenix ($5/month per 5x50 ft bed, online application, waitlist up to a year). The City's GardenPHX program instead gives free home garden kits.",
+    "programs": [
+      {
+        "id": "phoenix-spaces-of-opportunity",
+        "name": "Spaces of Opportunity Community Garden",
+        "operator": "Spaces of Opportunity (with Desert Botanical Garden)",
+        "coverage": "South Phoenix",
+        "programUrl": "https://spacesofopportunity.org",
+        "applyUrl": null,
+        "contactEmail": null,
+        "contactPhone": null,
+        "waitlist": "yes",
+        "waitlistNote": "Some applicants wait up to a year (May 2024 article); applicants can volunteer and train while waiting.",
+        "registrationNote": "Apply online via spacesofopportunity.org.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "$5 per month per bed, covering water, bed prep, compost and shared facilities (May 2024).",
+        "plotSizeNote": "Beds are 5 x 50 ft; gardeners may rent one or more.",
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": 1,
+        "sources": [
+          {
+            "url": "https://ediblephoenix.ediblecommunities.com/food-thought/walkthrough-spaces-opportunity",
+            "title": "Walkthrough: Spaces of Opportunity – Edible Phoenix (May 31, 2024)"
+          },
+          {
+            "url": "https://dbg.org/community/space-of-opportunity/",
+            "title": "Spaces of Opportunity – Desert Botanical Garden"
+          }
+        ]
+      },
+      {
+        "id": "phoenix-gardenphx",
+        "name": "GardenPHX",
+        "operator": "City of Phoenix Office of Environmental Programs",
+        "coverage": "City of Phoenix",
+        "programUrl": "https://www.phoenix.gov/administration/departments/oep/oep-programs/food/gpp.html",
+        "applyUrl": null,
+        "contactEmail": "phxfood@phoenix.gov",
+        "contactPhone": null,
+        "waitlist": null,
+        "waitlistNote": null,
+        "registrationNote": "Page says applications are closed and will reopen in spring 2027 (outdoor section inconsistently says 'now open').",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Free.",
+        "plotSizeNote": "Home kits: 3x8 ft elevated outdoor garden or 4x4 ft indoor hydroponic unit.",
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": null,
+        "sources": [
+          {
+            "url": "https://www.phoenix.gov/administration/departments/oep/oep-programs/food/gpp.html",
+            "title": "GardenPHX – City of Phoenix"
+          }
+        ]
+      },
+      {
+        "id": "maricopa-community-garden-map",
+        "name": "Maricopa County School and Community Garden Map",
+        "operator": "University of Arizona Cooperative Extension, Maricopa County Master Gardeners",
+        "coverage": "Maricopa County",
+        "programUrl": "https://extension.arizona.edu/programs/master-gardener/maricopa-county-master-gardeners/maricopa-county-seed-library-school-and",
+        "applyUrl": null,
+        "contactEmail": "maricopa-co-gardens@arizona.edu",
+        "contactPhone": null,
+        "waitlist": null,
+        "waitlistNote": null,
+        "registrationNote": null,
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": null,
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": null,
+        "sources": [
+          {
+            "url": "https://extension.arizona.edu/programs/master-gardener/maricopa-county-master-gardeners/maricopa-county-seed-library-school-and",
+            "title": "Maricopa County Seed Library, School and Community Garden Map – UA Extension"
+          }
+        ]
+      }
+    ],
+    "gardens": [
+      {
+        "name": "Spaces of Opportunity",
+        "status": "waitlist",
+        "note": "Waitlist; some wait up to a year (Edible Phoenix, May 2024).",
+        "address": "1200 W. Vineyard Rd, Phoenix, AZ",
+        "sourceUrl": "https://ediblephoenix.ediblecommunities.com/food-thought/walkthrough-spaces-opportunity"
+      }
+    ]
+  },
+  "pittsburgh": {
+    "researchedAt": "2026-11-29",
+    "summary": "The City of Pittsburgh rents plots at four city community gardens to city residents through an online form; many other neighborhood allotment gardens are listed on Grow Pittsburgh's community garden map, which shows whether each has open plots.",
+    "programs": [
+      {
+        "id": "pittsburgh-city-community-garden-plots",
+        "name": "City of Pittsburgh Community Garden Plots",
+        "operator": "City of Pittsburgh (Department of Public Works / Parks)",
+        "coverage": "City of Pittsburgh",
+        "programUrl": "https://www.pittsburghpa.gov/Recreation-Events/Stewardship-Gardening/Community-Garden-Plots",
+        "applyUrl": "https://www.pittsburghpa.gov/Recreation-Events/Stewardship-Gardening/Community-Garden-Plots/Community-Garden-Plots-Form",
+        "contactEmail": "communitygardens@pittsburghpa.gov",
+        "contactPhone": "412-255-2621",
+        "waitlist": "varies",
+        "waitlistNote": "Beechview has 'many vacancies'; other sites' availability not stated.",
+        "registrationNote": "Apply anytime (per Grow Pittsburgh listing for Bandi Schaum); 3-year lease cycle, next cycle starts in December.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "$20 per plot for a 3-year lease (per Grow Pittsburgh listing for Bandi Schaum, Sept 2024); city page does not state fees.",
+        "plotSizeNote": "Varies by site; Highland Park plots average 20x20 ft; Beechview has large raised beds.",
+        "seasonNote": null,
+        "eligibilityNote": "City of Pittsburgh residents only; one plot per household.",
+        "gardenCount": 4,
+        "sources": [
+          {
+            "url": "https://www.pittsburghpa.gov/Recreation-Events/Stewardship-Gardening/Community-Garden-Plots",
+            "title": "Community Garden Plots | City of Pittsburgh (updated 07/02/2026)"
+          },
+          {
+            "url": "https://www.growpittsburgh.org/directory/garden/bandi-schaum-community-garden",
+            "title": "Bandi Schaum Community Garden - Grow Pittsburgh directory"
+          }
+        ]
+      },
+      {
+        "id": "pittsburgh-grow-pittsburgh-network",
+        "name": "Grow Pittsburgh Community Garden Network",
+        "operator": "Grow Pittsburgh",
+        "coverage": "Pittsburgh region / Allegheny County",
+        "programUrl": "https://www.growpittsburgh.org/community-gardens/",
+        "applyUrl": null,
+        "contactEmail": "info@growpittsburgh.org",
+        "contactPhone": "412-362-4769",
+        "waitlist": "varies",
+        "waitlistNote": "Community Garden Map shows contact info and whether a garden has open plots.",
+        "registrationNote": null,
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": null,
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": 77,
+        "sources": [
+          {
+            "url": "https://www.growpittsburgh.org/community-gardens/",
+            "title": "Community Gardens - Grow Pittsburgh"
+          },
+          {
+            "url": "https://www.growpittsburgh.org/pittsburgh-community-garden-map/",
+            "title": "Pittsburgh Community Garden Map - Grow Pittsburgh"
+          }
+        ]
+      }
+    ],
+    "gardens": [
+      {
+        "name": "Beechview Community Garden",
+        "status": "open",
+        "note": "'There are many vacancies' (city page, 2026). About 50 large raised-bed plots.",
+        "address": "Near Vanucci Playground, between Westfield St and Rockland Ave, Beechview, Pittsburgh, PA",
+        "sourceUrl": "https://www.pittsburghpa.gov/Recreation-Events/Stewardship-Gardening/Community-Garden-Plots"
+      }
+    ]
+  },
+  "portland": {
+    "researchedAt": "2026-11-29",
+    "summary": "Portland Parks & Recreation runs the Portland Community Gardens; submit the online Garden Plot Request Form to join the waitlist for up to two gardens, and plots are offered February–June as space opens.",
+    "programs": [
+      {
+        "id": "portland-community-gardens",
+        "name": "Portland Community Gardens",
+        "operator": "Portland Parks & Recreation",
+        "coverage": "City of Portland",
+        "programUrl": "https://www.portland.gov/parks/community-gardens",
+        "applyUrl": "https://app.smartsheet.com/b/form/2f41c463135b48c78615ea42d6c2036e",
+        "contactEmail": "pkcomgard@portlandoregon.gov",
+        "contactPhone": "503-823-1612",
+        "waitlist": "yes",
+        "waitlistNote": "Request form adds you to the waitlist of your selected garden(s), max two waitlists. 14 gardens have at least a 2-year wait; most others at least 1 year. No real-time availability published. Each January waitlisted people must confirm interest.",
+        "registrationNote": "Requests via online form; plots assigned each year February–June as space is available; unfilled requests roll over to next season. Existing gardeners renew each November.",
+        "registrationOpensMonth": 2,
+        "registrationClosesMonth": 6,
+        "feeNote": "Per season, by plot type, with Access Discount range: ADA raised bed / starter plot $2.50–$25; single ~100 sq ft $4.50–$45; standard ~200 sq ft $8–$80; double ~400 sq ft $15–$150; quad ~800 sq ft $26.50–$265. Scholarships available.",
+        "plotSizeNote": "ADA raised bed 4x8x2 ft, starter ~50 sq ft, single ~100, standard ~200, double ~400, quad ~800 sq ft.",
+        "seasonNote": "Garden season runs November 1 – October 31.",
+        "eligibilityNote": "One plot per household; Access Discount for Portland residents (non-residents can get scholarship help).",
+        "gardenCount": null,
+        "sources": [
+          {
+            "url": "https://www.portland.gov/parks/community-gardens/request",
+            "title": "Community Garden Plot Requests | Portland.gov"
+          },
+          {
+            "url": "https://www.portland.gov/parks/community-gardens/registration",
+            "title": "Community Garden Registration and Plot Information | Portland.gov"
+          }
+        ]
+      }
+    ],
+    "gardens": [
+      {
+        "name": "Blair Community Garden",
+        "status": "waitlist",
+        "note": "At least a 2-year wait (per program request page).",
+        "address": null,
+        "sourceUrl": "https://www.portland.gov/parks/community-gardens/request"
+      },
+      {
+        "name": "Buckman Community Garden",
+        "status": "waitlist",
+        "note": "At least a 2-year wait (per program request page).",
+        "address": null,
+        "sourceUrl": "https://www.portland.gov/parks/community-gardens/request"
+      },
+      {
+        "name": "Clinton Community Garden",
+        "status": "waitlist",
+        "note": "At least a 2-year wait (per program request page).",
+        "address": null,
+        "sourceUrl": "https://www.portland.gov/parks/community-gardens/request"
+      },
+      {
+        "name": "Colonel Summers Community Garden",
+        "status": "waitlist",
+        "note": "At least a 2-year wait (per program request page).",
+        "address": null,
+        "sourceUrl": "https://www.portland.gov/parks/community-gardens/request"
+      },
+      {
+        "name": "Everett Community Garden",
+        "status": "waitlist",
+        "note": "At least a 2-year wait (per program request page).",
+        "address": null,
+        "sourceUrl": "https://www.portland.gov/parks/community-gardens/request"
+      },
+      {
+        "name": "Grant Community Garden",
+        "status": "waitlist",
+        "note": "At least a 2-year wait (per program request page).",
+        "address": null,
+        "sourceUrl": "https://www.portland.gov/parks/community-gardens/request"
+      },
+      {
+        "name": "Ivon Community Garden",
+        "status": "waitlist",
+        "note": "At least a 2-year wait (per program request page).",
+        "address": null,
+        "sourceUrl": "https://www.portland.gov/parks/community-gardens/request"
+      },
+      {
+        "name": "Kennedy Community Garden",
+        "status": "waitlist",
+        "note": "At least a 2-year wait (per program request page).",
+        "address": null,
+        "sourceUrl": "https://www.portland.gov/parks/community-gardens/request"
+      },
+      {
+        "name": "Mt. Tabor Community Garden",
+        "status": "waitlist",
+        "note": "At least a 2-year wait (per program request page).",
+        "address": null,
+        "sourceUrl": "https://www.portland.gov/parks/community-gardens/request"
+      },
+      {
+        "name": "Rigler Community Garden",
+        "status": "waitlist",
+        "note": "At least a 2-year wait (per program request page).",
+        "address": null,
+        "sourceUrl": "https://www.portland.gov/parks/community-gardens/request"
+      },
+      {
+        "name": "Sabin Community Garden",
+        "status": "waitlist",
+        "note": "At least a 2-year wait (per program request page).",
+        "address": null,
+        "sourceUrl": "https://www.portland.gov/parks/community-gardens/request"
+      },
+      {
+        "name": "Sellwood Community Garden",
+        "status": "waitlist",
+        "note": "At least a 2-year wait (per program request page).",
+        "address": null,
+        "sourceUrl": "https://www.portland.gov/parks/community-gardens/request"
+      },
+      {
+        "name": "Sewallcrest Community Garden",
+        "status": "waitlist",
+        "note": "At least a 2-year wait (per program request page).",
+        "address": null,
+        "sourceUrl": "https://www.portland.gov/parks/community-gardens/request"
+      },
+      {
+        "name": "Woodlawn Community Garden",
+        "status": "waitlist",
+        "note": "At least a 2-year wait (per program request page).",
+        "address": null,
+        "sourceUrl": "https://www.portland.gov/parks/community-gardens/request"
+      }
+    ]
+  },
+  "providence": {
+    "researchedAt": "2026-11-29",
+    "summary": "In Providence, Southside Community Land Trust runs a waitlist for its ~60 supported gardens (priority to people within a mile), and the city Parks Department supports 15 park gardens you can join by emailing its community gardens address. Many gardens have waitlists.",
+    "programs": [
+      {
+        "id": "providence-sclt-community-gardens",
+        "name": "SCLT Community Gardens",
+        "operator": "Southside Community Land Trust",
+        "coverage": "Providence, Pawtucket and Central Falls, RI",
+        "programUrl": "https://www.southsideclt.org/community-gardens/",
+        "applyUrl": "https://goo.gl/forms/V2VGlyV0K0iUyPRt2",
+        "contactEmail": "sclt@southsideclt.org",
+        "contactPhone": "(401) 273-9419",
+        "waitlist": "yes",
+        "waitlistNote": "Many community gardens have waitlists; each garden's waitlist is handled by its own contacts. SCLT prioritizes people living within 1 mile of a garden.",
+        "registrationNote": null,
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Not stated.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": 60,
+        "sources": [
+          {
+            "url": "https://www.southsideclt.org/community-gardens/",
+            "title": "Community Gardens – Southside Community Land Trust"
+          }
+        ]
+      },
+      {
+        "id": "providence-parks-community-gardens",
+        "name": "Providence Parks Community Gardens",
+        "operator": "Providence Parks Department",
+        "coverage": "City of Providence park land",
+        "programUrl": "https://www.providenceri.gov/botanical/community-gardens/",
+        "applyUrl": null,
+        "contactEmail": "parkscginfo@providenceri.gov",
+        "contactPhone": null,
+        "waitlist": null,
+        "waitlistNote": "Not stated.",
+        "registrationNote": "Email the Parks Department Community Gardener in Residence to join or form a garden.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Not stated.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": "Gardens are open to anyone in the surrounding community.",
+        "gardenCount": 15,
+        "sources": [
+          {
+            "url": "https://www.providenceri.gov/botanical/community-gardens/",
+            "title": "Community Gardens – Providence Parks"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "quebec-city": {
+    "researchedAt": "2026-11-29",
+    "summary": "Quebec City uses a single city-wide waiting list for its municipal community gardens (jardins communautaires); residents sign up once online and stay on the list until a plot opens. Plots cost $10–$35 per year depending on the garden, and waits at some gardens exceed a year.",
+    "programs": [
+      {
+        "id": "quebec-city-jardins-municipaux",
+        "name": "Jardins municipaux (community gardens)",
+        "operator": "Ville de Québec (gardens run by volunteer boards / recognized non-profits)",
+        "coverage": "City of Quebec",
+        "programUrl": "https://www.ville.quebec.qc.ca/citoyens/environnement/agriculture-urbaine/jardins-municipaux/index.aspx",
+        "applyUrl": "https://forms.office.com/Pages/ResponsePage.aspx?id=3PzNPopvlkCZOwyI3zAtZ612KVd7g0pKoQeFt4v_JD9UQTUxR1pOUjlQSjVDNERFMVFVUTlBVVFSQSQlQCN0PWcu",
+        "contactEmail": null,
+        "contactPhone": "311",
+        "waitlist": "yes",
+        "waitlistNote": "Single city-wide waiting list that never expires (no annual re-registration). Waits at some gardens can exceed one year. Update or withdraw via 311.",
+        "registrationNote": "Register on the waiting list online at any time.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "$10–$35 per plot (lot), depending on the site.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": "Quebec City residents only; one garden per civic address; plot holders must take part in the garden's community work. Jardin Lebourgneuf gives priority to people with reduced mobility.",
+        "gardenCount": 38,
+        "sources": [
+          {
+            "url": "https://www.ville.quebec.qc.ca/citoyens/environnement/agriculture-urbaine/jardins-municipaux/index.aspx",
+            "title": "Jardins municipaux – Ville de Québec"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "raleigh": {
+    "researchedAt": "2026-11-29",
+    "summary": "Raleigh Parks runs community gardens at Barwell Road and Eastgate parks plus raised beds at six community centers. Email or call the program to ask about plots.",
+    "programs": [
+      {
+        "id": "raleigh-parks-community-gardens",
+        "name": "Raleigh Parks Community Garden Program",
+        "operator": "City of Raleigh Parks, Recreation and Cultural Resources",
+        "coverage": "City of Raleigh",
+        "programUrl": "https://raleighnc.gov/parks-and-recreation/services/gardens-and-urban-agriculture/raleigh-parks-community-garden-program",
+        "applyUrl": null,
+        "contactEmail": "CommunityGardens@raleighnc.gov",
+        "contactPhone": "919-996-2767",
+        "waitlist": null,
+        "waitlistNote": null,
+        "registrationNote": null,
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": null,
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": 8,
+        "sources": [
+          {
+            "url": "https://raleighnc.gov/parks-and-recreation/services/gardens-and-urban-agriculture/raleigh-parks-community-garden-program",
+            "title": "Raleigh Parks Community Garden Program"
+          },
+          {
+            "url": "https://raleighnc.gov/projects/barwell-road-park-community-garden",
+            "title": "Barwell Road Park Community Garden project"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "richmond": {
+    "researchedAt": "2026-11-29",
+    "summary": "Richmond's 25 community gardens run under the city's Richmond Grows Gardens program, and many are looking for gardeners. Pick a garden on the Our Gardens page and contact it, or ask the program coordinator.",
+    "programs": [
+      {
+        "id": "richmond-grows-gardens",
+        "name": "Richmond Grows Gardens",
+        "operator": "City of Richmond Parks, Recreation and Community Facilities",
+        "coverage": "City of Richmond",
+        "programUrl": "https://www.rva.gov/parks-recreation/community-gardens",
+        "applyUrl": null,
+        "contactEmail": null,
+        "contactPhone": null,
+        "waitlist": "varies",
+        "waitlistNote": "Many sites are seeking gardeners; if a garden has a waitlist, ask the coordinator about other gardens.",
+        "registrationNote": "Each gardener signs an individual waiver; garden groups renew site permits annually. New garden permits currently closed.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": null,
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": 25,
+        "sources": [
+          {
+            "url": "https://www.rva.gov/parks-recreation/community-gardens",
+            "title": "Community Gardens (City of Richmond)"
+          },
+          {
+            "url": "https://www.richmondgrowsgardens.org/ourgardens",
+            "title": "Our Gardens - Richmond Grows Gardens"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "riverside-san-bernardino": {
+    "researchedAt": "2026-11-29",
+    "summary": "There is no region-wide plot program. In San Bernardino, the city's C.I.D. Community Garden rents 30x60 or 60x60 ft plots for a year, first come first served by contacting the C.I.D. Community Center; in Riverside, UC Riverside's R'Garden offers free 10x10 plots to the public when its application is open.",
+    "programs": [
+      {
+        "id": "san-bernardino-cid-community-garden",
+        "name": "C.I.D. Community Gardens",
+        "operator": "City of San Bernardino Parks, Recreation and Community Services",
+        "coverage": "City of San Bernardino",
+        "programUrl": "https://www.active.com/san-bernardino-ca/gardening/classes/c-i-d-community-gardens-30x60-2026",
+        "applyUrl": null,
+        "contactEmail": "Recreation@SBCity.org",
+        "contactPhone": "(909) 998-2810",
+        "waitlist": null,
+        "waitlistNote": "Space is limited; first come, first served.",
+        "registrationNote": "Current rental term February 18, 2026 – February 10, 2027. Online registration not allowed; contact the C.I.D. Community Center.",
+        "registrationOpensMonth": 2,
+        "registrationClosesMonth": null,
+        "feeNote": "Not listed on the registration page; contact the office.",
+        "plotSizeNote": "30 x 60 ft or 60 x 60 ft, rented for a full year.",
+        "seasonNote": "Year-long rental.",
+        "eligibilityNote": null,
+        "gardenCount": 1,
+        "sources": [
+          {
+            "url": "https://www.active.com/san-bernardino-ca/gardening/classes/c-i-d-community-gardens-30x60-2026",
+            "title": "C.I.D. Community Gardens 30x60 (2026) – ACTIVE / City of San Bernardino"
+          }
+        ]
+      },
+      {
+        "id": "ucr-rgarden-community-plots",
+        "name": "R'Garden Community Garden Plots",
+        "operator": "University of California, Riverside",
+        "coverage": "Riverside (UCR campus)",
+        "programUrl": "https://rgarden.ucr.edu/community-garden-plots",
+        "applyUrl": null,
+        "contactEmail": "rgarden@ucr.edu",
+        "contactPhone": "(951) 827-4271",
+        "waitlist": null,
+        "waitlistNote": null,
+        "registrationNote": "Application form currently closed to new submissions; opening dates not stated.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Free; space, water and some tools provided.",
+        "plotSizeNote": "Standard plots 10 x 10 ft; some larger options.",
+        "seasonNote": null,
+        "eligibilityNote": "Open to students, staff, faculty and the general public.",
+        "gardenCount": 1,
+        "sources": [
+          {
+            "url": "https://rgarden.ucr.edu/community-garden-plots",
+            "title": "Community Garden Plots – R'Garden, UC Riverside"
+          }
+        ]
+      },
+      {
+        "id": "san-bernardino-master-gardener-helpline",
+        "name": "UCCE Master Gardeners garden-finder helpline",
+        "operator": "UC Cooperative Extension San Bernardino County",
+        "coverage": "San Bernardino County",
+        "programUrl": "https://ucanr.edu/site/ucce-master-gardeners-san-bernardino-county/community-gardens",
+        "applyUrl": null,
+        "contactEmail": "mgsanbern@ucanr.edu",
+        "contactPhone": "(909) 387-2182",
+        "waitlist": null,
+        "waitlistNote": null,
+        "registrationNote": null,
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": null,
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": null,
+        "sources": [
+          {
+            "url": "https://ucanr.edu/site/ucce-master-gardeners-san-bernardino-county/community-gardens",
+            "title": "Community Gardens – UCCE Master Gardeners of San Bernardino County"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "rochester": {
+    "researchedAt": "2026-11-29",
+    "summary": "In Rochester, find a community garden in Cornell Cooperative Extension Monroe County's directory (49 gardens) and contact the garden or its host directly. To garden a City-owned vacant lot, apply for a free annual City garden permit.",
+    "programs": [
+      {
+        "id": "cce-monroe-community-gardens",
+        "name": "Community Gardens in Monroe County directory",
+        "operator": "Cornell Cooperative Extension Monroe County",
+        "coverage": "Rochester and Monroe County",
+        "programUrl": "https://monroe.cce.cornell.edu/horticulture/community-gardens-in-monroe-county",
+        "applyUrl": null,
+        "contactEmail": "Monroe@cornell.edu",
+        "contactPhone": "585-753-2550",
+        "waitlist": null,
+        "waitlistNote": null,
+        "registrationNote": "CCE doesn't manage the gardens; contact each garden or host organization.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Not listed.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": 49,
+        "sources": [
+          {
+            "url": "https://monroe.cce.cornell.edu/horticulture/community-gardens-in-monroe-county",
+            "title": "Community Gardens in Monroe County – CCE Monroe"
+          }
+        ]
+      },
+      {
+        "id": "rochester-garden-permits",
+        "name": "City of Rochester Garden Permits (city-owned vacant lots)",
+        "operator": "City of Rochester",
+        "coverage": "City-owned vacant lots, Rochester",
+        "programUrl": "https://www.cityofrochester.gov/gardenpermits",
+        "applyUrl": null,
+        "contactEmail": null,
+        "contactPhone": "585-428-6951",
+        "waitlist": "no",
+        "waitlistNote": null,
+        "registrationNote": "Permits issued annually; five-year permits for community organizations with 3 consecutive seasons without complaint or citation.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "No charge for a Garden Permit.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": "Individuals or groups, 18+.",
+        "gardenCount": null,
+        "sources": [
+          {
+            "url": "https://rocgardencentral.digitalscholar.rochester.edu/?p=34",
+            "title": "Obtaining a Garden Permit – Rochester Garden Central (University of Rochester)"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "sacramento": {
+    "researchedAt": "2026-11-29",
+    "summary": "Sacramento's Department of Youth, Parks & Community Enrichment runs about 21 permanent community gardens; plots cost $25 a year. Contact the Community Gardens Program coordinator listed on the City page to rent one.",
+    "programs": [
+      {
+        "id": "sacramento-community-gardens",
+        "name": "City of Sacramento Community Gardens Program",
+        "operator": "City of Sacramento – Department of Youth, Parks, & Community Enrichment",
+        "coverage": "City of Sacramento",
+        "programUrl": "https://www.cityofsacramento.gov/ypce/parks/specialty-parks/community-gardens",
+        "applyUrl": null,
+        "contactEmail": null,
+        "contactPhone": null,
+        "waitlist": null,
+        "waitlistNote": null,
+        "registrationNote": "Contact the Community Gardens Program coordinator (email/phone on the City page) about renting a plot; no dates published.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "$25 per plot per year.",
+        "plotSizeNote": "Mostly 10' x 10'; some 15' x 15'; ADA plots at many sites.",
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": 21,
+        "sources": [
+          {
+            "url": "https://www.cityofsacramento.gov/ypce/parks/specialty-parks/community-gardens",
+            "title": "Community Gardens – City of Sacramento"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "salt-lake-city": {
+    "researchedAt": "2026-11-29",
+    "summary": "Most Salt Lake City community gardens are run by Wasatch Community Gardens in partnership with the City; apply online to join the waitlist, and plots are assigned in order of application date.",
+    "programs": [
+      {
+        "id": "slc-wasatch-community-gardens",
+        "name": "Wasatch Community Gardens - Community Garden Program",
+        "operator": "Wasatch Community Gardens",
+        "coverage": "Salt Lake City and nearby Salt Lake County cities",
+        "programUrl": "https://wasatchgardens.org/programs/community-gardens/join-a-community-garden",
+        "applyUrl": "https://wasatchgardens.org/component/civicrm/?task=civicrm/contribute/transact&reset=1&id=57",
+        "contactEmail": null,
+        "contactPhone": null,
+        "waitlist": "yes",
+        "waitlistNote": "Applying places you on the waitlist; garden plots are assigned in order of application date.",
+        "registrationNote": null,
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Annual plot fee (amount not stated on page); fee reductions of 50% may be available based on need and funding.",
+        "plotSizeNote": null,
+        "seasonNote": "Plot tending runs over six months of the year; spring orientation required.",
+        "eligibilityNote": "Gardeners average 4–8 hours/week including service roles; organic only.",
+        "gardenCount": 19,
+        "sources": [
+          {
+            "url": "https://wasatchgardens.org/programs/community-gardens/join-a-community-garden",
+            "title": "Join a Community Garden - Wasatch Community Gardens"
+          },
+          {
+            "url": "https://wasatchgardens.org/community-gardens/find-a-community-garden",
+            "title": "Find a Community Garden - Wasatch Community Gardens"
+          },
+          {
+            "url": "https://www.slc.gov/parks/wasatch-community-gardens/",
+            "title": "Wasatch Community Gardens - Salt Lake City Public Lands"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "san-antonio": {
+    "researchedAt": "2026-11-29",
+    "summary": "San Antonio has no city plot-rental program found; community gardens are run by neighborhood groups and nonprofits in the Green Spaces Alliance network, so contact the individual garden or the Alliance.",
+    "programs": [
+      {
+        "id": "san-antonio-green-spaces-alliance",
+        "name": "Community Gardens Network (Urban Land and Water Program)",
+        "operator": "Green Spaces Alliance of South Texas",
+        "coverage": "City of San Antonio",
+        "programUrl": "https://greensatx.org/our-programs/urban-land-and-water-program/",
+        "applyUrl": null,
+        "contactEmail": null,
+        "contactPhone": "(210) 222-8430",
+        "waitlist": null,
+        "waitlistNote": "Not published; each garden manages its own plots.",
+        "registrationNote": null,
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": null,
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": null,
+        "sources": [
+          {
+            "url": "https://greensatx.org/our-programs/urban-land-and-water-program/",
+            "title": "Urban Land and Water Program - Green Spaces Alliance"
+          },
+          {
+            "url": "https://greensatx.org/",
+            "title": "Green Spaces Alliance of South Texas"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "san-diego": {
+    "researchedAt": "2026-11-29",
+    "summary": "San Diego has no city plot program: most of the county's 80+ community gardens are run by nonprofits, churches or volunteer groups, so find one on the Master Gardener map and contact it. The county's Sweetwater Community Garden in Bonita takes applications year-round.",
+    "programs": [
+      {
+        "id": "san-diego-community-gardens",
+        "name": "San Diego community gardens (independently run)",
+        "operator": "Nonprofits, churches and volunteer groups; some cities and the County",
+        "coverage": "San Diego County",
+        "programUrl": "https://www.sandiego.gov/parks-and-recreation/design-development/communitygarden",
+        "applyUrl": null,
+        "contactEmail": null,
+        "contactPhone": null,
+        "waitlist": "varies",
+        "waitlistNote": null,
+        "registrationNote": "Contact or volunteer at a nearby garden; many gardens rent beds to members. In the City of San Diego, nonprofit groups can apply to use park land for a garden.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": null,
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": 80,
+        "sources": [
+          {
+            "url": "https://inewsource.org/2026/05/17/san-diego-community-gardens-guide/",
+            "title": "San Diego community gardens guide (inewsource, May 2026)"
+          },
+          {
+            "url": "https://www.sandiego.gov/parks-and-recreation/design-development/communitygarden",
+            "title": "Community Gardens (City of San Diego Parks & Recreation)"
+          }
+        ]
+      },
+      {
+        "id": "sweetwater-community-garden",
+        "name": "Sweetwater Community Garden",
+        "operator": "Resource Conservation District of Greater San Diego County",
+        "coverage": "Bonita and nearby communities (zip-code catchment)",
+        "programUrl": "https://rcdsd.specialdistrict.org/sweetwater-community-garden",
+        "applyUrl": "https://rcdsd.specialdistrict.org/sweetwater-community-garden",
+        "contactEmail": null,
+        "contactPhone": "619-562-0096",
+        "waitlist": null,
+        "waitlistNote": null,
+        "registrationNote": "Applications accepted year-round; invoice sent within a couple of weeks. Lease year July–June, prorated for new members.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "$390 full plot, $195 half plot per year (effective July 1, 2026), plus $100 refundable cleaning deposit.",
+        "plotSizeNote": "Full 20 x 20 ft; half 10 x 20 ft; two ADA raised-bed plots.",
+        "seasonNote": null,
+        "eligibilityNote": "Catchment area by zip code; others can call to discuss.",
+        "gardenCount": 1,
+        "sources": [
+          {
+            "url": "https://rcdsd.specialdistrict.org/sweetwater-community-garden",
+            "title": "Sweetwater Community Garden (RCD of Greater San Diego County)"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "san-francisco": {
+    "researchedAt": "2026-11-29",
+    "summary": "In San Francisco, join the Rec and Park waitlist for a specific garden; waits are often 2 to 10 years, and six communal gardens take drop-in volunteers with no wait. In Oakland, email the city's Community Gardening team; plots are about $60 a year and assigned as they open.",
+    "programs": [
+      {
+        "id": "sf-recpark-community-gardens",
+        "name": "SF Rec and Park Community Gardens",
+        "operator": "San Francisco Recreation and Park Department",
+        "coverage": "City and County of San Francisco",
+        "programUrl": "https://sfrecpark.org/1403/Community-Gardens",
+        "applyUrl": null,
+        "contactEmail": null,
+        "contactPhone": null,
+        "waitlist": "yes",
+        "waitlistNote": "Waits of 2 to 10 years in some cases; Fort Mason Community Garden (128 plots) recently had an 8 to 9 year wait (KTVU, Aug 2025). Six communal gardens have no wait list.",
+        "registrationNote": "Sign up for a specific garden's wait list on the Rec and Park form; the volunteer garden coordinator contacts the next person when a plot opens.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Garden dues set per garden (e.g. Potrero Hill $25/yr).",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": "San Francisco households; one garden membership per household (per Potrero Hill garden).",
+        "gardenCount": 41,
+        "sources": [
+          {
+            "url": "https://ktvu.com/news/san-francisco-senior-gardening-group",
+            "title": "Senior gardening group in San Francisco (KTVU, Aug 2025)"
+          },
+          {
+            "url": "https://sites.google.com/view/phcg/join",
+            "title": "Join - Potrero Hill Community Garden"
+          }
+        ]
+      },
+      {
+        "id": "oakland-community-gardening",
+        "name": "Oakland Community Gardening Program",
+        "operator": "Oakland Parks, Recreation & Youth Development",
+        "coverage": "City of Oakland",
+        "programUrl": "https://www.oaklandca.gov/Community/Recreation-Programs/Community-Gardening",
+        "applyUrl": null,
+        "contactEmail": "CommunityGardens@oaklandca.gov",
+        "contactPhone": null,
+        "waitlist": "varies",
+        "waitlistNote": "Plots assigned on a rolling basis as they open; full gardens keep a waiting list with preference to Oakland residents.",
+        "registrationNote": "Renewals due December 31; $10 late fee from January 1; unrenewed plots reassigned after January 15.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Program page: $60 per year for a rental plot. Rules page: $30 non-refundable annual membership plus $10 for non-residents. Confirm current amount.",
+        "plotSizeNote": null,
+        "seasonNote": "Year-round; plots must be cover-cropped, amended or mulched by November 15.",
+        "eligibilityNote": "Preference to Oakland residents; at least 30 volunteer hours per year.",
+        "gardenCount": 10,
+        "sources": [
+          {
+            "url": "https://www.oaklandca.gov/Community/Recreation-Programs/Community-Gardening",
+            "title": "Community Gardening (City of Oakland)"
+          },
+          {
+            "url": "https://www.oaklandca.gov/Community/Recreation-Programs/Community-Gardening/Community-Gardening-Rules",
+            "title": "Community Gardening Rules (City of Oakland)"
+          }
+        ]
+      }
+    ],
+    "gardens": [
+      {
+        "name": "Fort Mason Community Garden",
+        "status": "waitlist",
+        "note": "128 plots; recent wait list 8–9 years (KTVU, Aug 2025).",
+        "address": "Fort Mason, San Francisco, CA",
+        "sourceUrl": "https://ktvu.com/news/san-francisco-senior-gardening-group"
+      },
+      {
+        "name": "Potrero Hill Community Garden",
+        "status": "waitlist",
+        "note": "Wait of at least several years; $25 annual dues.",
+        "address": "780 San Bruno Avenue, San Francisco, CA 94107",
+        "sourceUrl": "https://sites.google.com/view/phcg/join"
+      }
+    ]
+  },
+  "san-jose": {
+    "researchedAt": "2026-11-29",
+    "summary": "The City of San José runs 21 community gardens. Residents 18+ can rent one plot a year (January–December, about $150 a year); when a garden is full, call or email the Community Gardens Program to join its waiting list.",
+    "programs": [
+      {
+        "id": "san-jose-community-gardening",
+        "name": "San José Community Gardening Program",
+        "operator": "City of San José Parks, Recreation & Neighborhood Services",
+        "coverage": "City of San José",
+        "programUrl": "https://www.sanjoseca.gov/your-government/departments-offices/parks-recreation-neighborhood-services/programs-activities/community-gardening",
+        "applyUrl": null,
+        "contactEmail": "community.gardens@sanjoseca.gov",
+        "contactPhone": "408-793-4165",
+        "waitlist": "varies",
+        "waitlistNote": "Gardens that are full keep a waiting list; contact the program to be added.",
+        "registrationNote": "Plots are issued year to year, January 1 to December 31. One plot per resident.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Average annual registration about $150 ($12.50/month), including water and admin fees; some gardens add a materials fee.",
+        "plotSizeNote": "100 to 600 sq ft.",
+        "seasonNote": "Year-round plots, January 1–December 31. Organic gardening only.",
+        "eligibilityNote": "San José residents 18 and older. ADA-accessible plots available on request.",
+        "gardenCount": 21,
+        "sources": [
+          {
+            "url": "https://www.sanjoseca.gov/your-government/departments-offices/parks-recreation-neighborhood-services/programs-activities/community-gardening",
+            "title": "Community Gardening | City of San José"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "seattle": {
+    "researchedAt": "2026-11-29",
+    "summary": "Seattle's 91 community gardens are the City's P-Patch program. Every P-Patch has a wait: join the interest list for up to two gardens online or by phone, and you'll be contacted when a plot opens, usually between January and June. Seattle residents only.",
+    "programs": [
+      {
+        "id": "seattle-p-patch",
+        "name": "P-Patch Community Gardening Program",
+        "operator": "Seattle Department of Neighborhoods",
+        "coverage": "City of Seattle",
+        "programUrl": "https://www.seattle.gov/neighborhoods/p-patch-gardening/how-to-sign-up",
+        "applyUrl": "https://web7.seattle.gov/DON/PPatch/Account/Login",
+        "contactEmail": "p-patch.don@seattle.gov",
+        "contactPhone": "(206) 684-0264 (press 1)",
+        "waitlist": "yes",
+        "waitlistNote": "All P-Patches have a wait time. You can be on two garden interest lists at a time; you must confirm continued interest when asked or you are removed (one-year grace period to reinstate at your original date).",
+        "registrationNote": "Join the interest list any time. Plot openings typically occur January–June, but you may be contacted in summer or fall.",
+        "registrationOpensMonth": 1,
+        "registrationClosesMonth": 6,
+        "feeNote": null,
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": "Seattle residents only (limited exceptions). Priority groups include low-income residents (plot fee assistance available), immigrants and refugees, people needing accessible raised beds, and organizations serving seniors or youth.",
+        "gardenCount": 91,
+        "sources": [
+          {
+            "url": "https://www.seattle.gov/neighborhoods/p-patch-gardening/how-to-sign-up",
+            "title": "How to Sign Up - P-Patch (seattle.gov)"
+          },
+          {
+            "url": "https://www.seattle.gov/neighborhoods/p-patch-gardening",
+            "title": "P-Patch Gardening - Seattle Department of Neighborhoods"
+          },
+          {
+            "url": "https://www.seattle.gov/neighborhoods/p-patch-gardening/garden-list",
+            "title": "P-Patch Garden List (seattle.gov)"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "st-louis": {
+    "researchedAt": "2026-11-29",
+    "summary": "In St. Louis, find a nearby garden on Seed St. Louis's map, then ask Seed St. Louis for that garden's contact to request a plot or volunteer. Each garden handles its own members.",
+    "programs": [
+      {
+        "id": "seed-st-louis",
+        "name": "Seed St. Louis Community Garden Network",
+        "operator": "Seed St. Louis (formerly Gateway Greening)",
+        "coverage": "St. Louis City and County; Madison and St. Clair Counties, IL",
+        "programUrl": "https://seedstl.org/how-to-start-join-or-expand-a-garden-or-orchard/",
+        "applyUrl": null,
+        "contactEmail": null,
+        "contactPhone": "314.588.9600",
+        "waitlist": null,
+        "waitlistNote": null,
+        "registrationNote": "Joining an existing garden: no window; browse the map and contact Seed St. Louis for garden contacts. New-garden cohort: fall 2026 info classes, then a May–Sep cohort (max 5 projects/yr). Spring expansion applications for network gardens due January 17, 2027.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Not published; set by each garden.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": 250,
+        "sources": [
+          {
+            "url": "https://seedstl.org/how-to-start-join-or-expand-a-garden-or-orchard/",
+            "title": "How to Start, Join, or Expand a Garden or Orchard – Seed St. Louis"
+          },
+          {
+            "url": "https://seedstl.org/community-gardens/",
+            "title": "Community Gardens – Seed St. Louis"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "tampa-st-petersburg": {
+    "researchedAt": "2026-11-29",
+    "summary": "In Tampa, the City's free Parking Community Garden assigns raised beds by random lottery after a two-week fall application window; other gardens are community-run. St. Petersburg plot programs could not be verified.",
+    "programs": [
+      {
+        "id": "tampa-parking-community-garden",
+        "name": "Parking Community Garden (PCG)",
+        "operator": "City of Tampa Parking Division",
+        "coverage": "City of Tampa (Whiting Street Garage, downtown)",
+        "programUrl": "https://www.tampa.gov/parking/parking-community-garden-pcg",
+        "applyUrl": "https://forms.gle/zzM3d5JSE9osiHuo7",
+        "contactEmail": null,
+        "contactPhone": "(813) 274-8211",
+        "waitlist": "no",
+        "waitlistNote": "Plots chosen by random lottery from applicants (separate draws for residents, ADA, City staff); applications for Spring 2026 are closed.",
+        "registrationNote": "Spring 2026 season: applications open Oct 22 and closed Nov 5 (2025), online or paper at Parking Offices, Ft. Brooke Garage 3rd floor.",
+        "registrationOpensMonth": 10,
+        "registrationClosesMonth": 11,
+        "feeNote": "No membership fee.",
+        "plotSizeNote": "Raised beds 2 ft high x 4 ft long x 2 ft wide; 51 beds (9 ADA-priority, 32 residents, 8 City employees, 2 pollinator).",
+        "seasonNote": null,
+        "eligibilityNote": "Age 18+, living within Tampa city limits or a current City of Tampa employee; one application per person; proof of residency and age required.",
+        "gardenCount": 1,
+        "sources": [
+          {
+            "url": "https://www.tampa.gov/parking/parking-community-garden-pcg",
+            "title": "Parking Community Garden (PCG) | City of Tampa"
+          }
+        ]
+      },
+      {
+        "id": "tampa-community-gardens",
+        "name": "City of Tampa Community Gardens (Green Tampa)",
+        "operator": "City of Tampa Sustainability & Resilience",
+        "coverage": "City of Tampa",
+        "programUrl": "https://www.tampa.gov/green-tampa/community-gardens",
+        "applyUrl": null,
+        "contactEmail": "sustainability@tampagov.net",
+        "contactPhone": "(813) 274-8211",
+        "waitlist": null,
+        "waitlistNote": null,
+        "registrationNote": null,
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": null,
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": null,
+        "sources": [
+          {
+            "url": "https://www.tampa.gov/green-tampa/community-gardens",
+            "title": "Community Gardens | City of Tampa"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "toronto": {
+    "researchedAt": "2026-11-29",
+    "summary": "For a personal plot, join the City of Toronto allotment garden waitlist online (opens the first business day of March for outdoor plots); shared community gardens in parks are joined by contacting the garden.",
+    "programs": [
+      {
+        "id": "toronto-allotment-gardens",
+        "name": "City of Toronto Allotment Plots & Gardens",
+        "operator": "City of Toronto Parks, Forestry & Recreation",
+        "coverage": "City of Toronto",
+        "programUrl": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/beaches-gardens-attractions/gardens-and-horticulture/allotment-plots-gardens/",
+        "applyUrl": "https://anc.ca.apm.activecommunities.com/toronto/home?onlineSiteId=0&from_original_cui=true",
+        "contactEmail": "pfrcustomerservice@toronto.ca",
+        "contactPhone": "416-396-7378",
+        "waitlist": "yes",
+        "waitlistNote": "Allotment plots are 'in high demand'; a new waitlist is created each year. You may join several locations' waitlists but hold one outdoor plot per household. Available plots are offered to the waitlist.",
+        "registrationNote": "2026 pattern: outdoor waitlist opened first business day of March (March 2, 2026); indoor Riverlea Greenhouse bench waitlist first business day of August. 2027 dates not yet published. Join online (activity number, '+ Waitlist') or by phone.",
+        "registrationOpensMonth": 3,
+        "registrationClosesMonth": null,
+        "feeNote": "2026, before tax: outdoor allotment $101.30; Riverlea Greenhouse full bench $420.27, half bench $210.16.",
+        "plotSizeNote": null,
+        "seasonNote": "Outdoor: early March to mid-November (cleanup by Nov 13). Indoor greenhouse: early October to mid-May.",
+        "eligibilityNote": "City of Toronto residents only; proof of residency may be requested. One outdoor plot per household.",
+        "gardenCount": 13,
+        "sources": [
+          {
+            "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/beaches-gardens-attractions/gardens-and-horticulture/allotment-plots-gardens/",
+            "title": "Allotment Plots & Gardens - City of Toronto"
+          },
+          {
+            "url": "https://www.toronto.ca/services-payments/venues-facilities-bookings/booking-park-recreation-facilities/seasonal-league-permit-booking/?accordion=allotment-garden-plots",
+            "title": "Seasonal & League Permit Booking - Allotment Garden Plots - City of Toronto"
+          }
+        ]
+      },
+      {
+        "id": "toronto-community-gardens",
+        "name": "City of Toronto Community Gardens",
+        "operator": "City of Toronto Parks, Forestry & Recreation (Community Gardens Program)",
+        "coverage": "City of Toronto parks",
+        "programUrl": "https://www.toronto.ca/community-people/get-involved/community-gardens",
+        "applyUrl": null,
+        "contactEmail": null,
+        "contactPhone": null,
+        "waitlist": "varies",
+        "waitlistNote": "'Some community gardens may have a waiting list.' No per-garden details.",
+        "registrationNote": null,
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": null,
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": 69,
+        "sources": [
+          {
+            "url": "https://www.toronto.ca/community-people/get-involved/community-gardens",
+            "title": "Community Gardens - City of Toronto"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "vancouver": {
+    "researchedAt": "2026-11-29",
+    "summary": "Vancouver's community gardens are mostly run by independent garden societies on Park Board, City and private land; you get a plot by contacting the individual garden and joining its waitlist. The City's open-data list shows each garden's managing organization and contact email where available.",
+    "programs": [
+      {
+        "id": "vancouver-community-gardens",
+        "name": "City of Vancouver Community Gardens",
+        "operator": "City of Vancouver / Vancouver Park Board (gardens run by garden societies)",
+        "coverage": "City of Vancouver",
+        "programUrl": "https://vancouver.ca/people-programs/community-gardens.aspx",
+        "applyUrl": null,
+        "contactEmail": null,
+        "contactPhone": null,
+        "waitlist": "varies",
+        "waitlistNote": "Not verified from the City page (blocked). The open data notes that the vast majority of gardens are not administered by the City, so plots and any waitlists are handled by each garden.",
+        "registrationNote": null,
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Not found; set by each garden society.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": 133,
+        "sources": [
+          {
+            "url": "https://opendata.vancouver.ca/explore/dataset/community-gardens-and-food-trees/",
+            "title": "Community gardens and food trees – City of Vancouver Open Data Portal (dataset metadata and API records)"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "virginia-beach-norfolk": {
+    "researchedAt": "2026-11-29",
+    "summary": "Norfolk's city urban-agriculture program is Grow Norfolk (details unverified; site was down), and individual gardens such as the Downtown Norfolk Community Garden rent raised beds; no Virginia Beach city plot program was found.",
+    "programs": [
+      {
+        "id": "norfolk-grow-norfolk",
+        "name": "Grow Norfolk",
+        "operator": "City of Norfolk (Office of Resilience)",
+        "coverage": "City of Norfolk",
+        "programUrl": "https://www.norfolk.gov/6010/Grow-Norfolk",
+        "applyUrl": "https://www.norfolk.gov/FormCenter/Resilience-74/Grow-Norfolk-Application-750",
+        "contactEmail": null,
+        "contactPhone": null,
+        "waitlist": null,
+        "waitlistNote": null,
+        "registrationNote": null,
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": null,
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": null,
+        "sources": [
+          {
+            "url": "https://www.norfolk.gov/FormCenter/Resilience-74/Grow-Norfolk-Application-750",
+            "title": "Grow Norfolk Application (norfolk.gov; connection refused)"
+          }
+        ]
+      },
+      {
+        "id": "norfolk-downtown-community-garden",
+        "name": "Downtown Norfolk Community Garden",
+        "operator": "Freemason Street Baptist Church (with Downtown Norfolk Civic League)",
+        "coverage": "Downtown Norfolk",
+        "programUrl": "https://www.wtkr.com/news/were-100-living-in-a-food-desert-demand-high-at-downtown-norfolk-community-garden-as-food-costs-rise",
+        "applyUrl": null,
+        "contactEmail": null,
+        "contactPhone": null,
+        "waitlist": null,
+        "waitlistNote": "Article reports high demand; no waitlist figure.",
+        "registrationNote": null,
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "$70 per 4x8 ft raised bed, partly subsidized by the church; low/no-cost plots for low-income residents.",
+        "plotSizeNote": "4x8 ft raised beds; started with 30 beds, may double.",
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": 1,
+        "sources": [
+          {
+            "url": "https://www.wtkr.com/news/were-100-living-in-a-food-desert-demand-high-at-downtown-norfolk-community-garden-as-food-costs-rise",
+            "title": "Demand high at Downtown Norfolk community garden (WTKR News 3, 2026)"
+          }
+        ]
+      }
+    ],
+    "gardens": []
+  },
+  "washington": {
+    "researchedAt": "2026-11-29",
+    "summary": "DC Department of Parks and Recreation runs 34 community gardens; find one on the DPR map and email that garden's manager to be put on its waiting list (DC residents only).",
+    "programs": [
+      {
+        "id": "dc-dpr-community-gardens",
+        "name": "DPR Community Gardens",
+        "operator": "DC Department of Parks and Recreation",
+        "coverage": "District of Columbia (all 8 wards)",
+        "programUrl": "https://dpr.dc.gov/page/community-gardens",
+        "applyUrl": null,
+        "contactEmail": "dpr@dc.gov",
+        "contactPhone": "(202) 673-7647",
+        "waitlist": "yes",
+        "waitlistNote": "Email the garden manager (contacts on DPR garden map) to be placed on the waiting list for the next available plot; follow up after a week, copying a DPR Community Garden Specialist.",
+        "registrationNote": null,
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "Annual plot dues if the garden has them; amounts not published. Each garden must reserve at least one free plot for a low-income gardener.",
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": "DC residents; one plot per household; sign DPR Garden Waiver and Code of Conduct; meet volunteer requirements.",
+        "gardenCount": 34,
+        "sources": [
+          {
+            "url": "https://dpr.dc.gov/page/community-gardens-frequently-asked-questions",
+            "title": "Community Gardens Frequently Asked Questions | dpr"
+          },
+          {
+            "url": "https://dpr.dc.gov/page/community-gardens",
+            "title": "Community Gardens | dpr"
+          }
+        ]
+      }
+    ],
+    "gardens": [
+      {
+        "name": "Kenilworth Garden",
+        "status": "full",
+        "note": "Offline due to construction (per DPR page).",
+        "address": "4321 Ord St NE, Washington, DC",
+        "sourceUrl": "https://dpr.dc.gov/page/community-gardens"
+      },
+      {
+        "name": "Douglass Garden",
+        "status": "full",
+        "note": "Offline due to construction (per DPR page).",
+        "address": "1898 Stanton Terrace SE, Washington, DC",
+        "sourceUrl": "https://dpr.dc.gov/page/community-gardens"
+      },
+      {
+        "name": "Fort Greble Garden",
+        "status": "full",
+        "note": "Offline due to construction (per DPR page).",
+        "address": "MLK Jr. Ave & Elmira St SW, Washington, DC",
+        "sourceUrl": "https://dpr.dc.gov/page/community-gardens"
+      }
+    ]
+  },
+  "winnipeg": {
+    "researchedAt": "2026-11-29",
+    "summary": "The City of Winnipeg rents allotment plots at five sites, all full for 2026; email or phone the city to join the waitlist. Community gardens are run by community groups under a lease with the City, so contact the group directly.",
+    "programs": [
+      {
+        "id": "winnipeg-allotment-gardens",
+        "name": "City of Winnipeg Allotment Gardens",
+        "operator": "City of Winnipeg Public Works (Parks and Open Space)",
+        "coverage": "City of Winnipeg",
+        "programUrl": "https://legacy.winnipeg.ca/publicworks/parksopenspace/CommunityGardens/default.stm",
+        "applyUrl": null,
+        "contactEmail": "communitygardens@winnipeg.ca",
+        "contactPhone": "204-832-5865",
+        "waitlist": "yes",
+        "waitlistNote": "All City allotment plots full for 2026 (page updated April 13, 2026); join the waitlist by email or phone.",
+        "registrationNote": "Dates not published on the page; plots are annual rentals.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": "$29.93 (half plot) to $59.85 CAD per year (2026).",
+        "plotSizeNote": "Serviced plots tilled once a year by the City; unserviced plots offered as-is. Grant plots are half-sized.",
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": 5,
+        "sources": [
+          {
+            "url": "https://legacy.winnipeg.ca/publicworks/parksopenspace/CommunityGardens/default.stm",
+            "title": "Community Gardens and Allotments (City of Winnipeg)"
+          }
+        ]
+      },
+      {
+        "id": "winnipeg-community-gardens",
+        "name": "Winnipeg community gardens (community-run)",
+        "operator": "Community groups leasing City land",
+        "coverage": "City of Winnipeg",
+        "programUrl": "https://legacy.winnipeg.ca/publicworks/parksopenspace/CommunityGardens/default.stm",
+        "applyUrl": null,
+        "contactEmail": null,
+        "contactPhone": null,
+        "waitlist": null,
+        "waitlistNote": null,
+        "registrationNote": "Groups handle membership; contact the garden group or use the City's Community Garden Information Centre contact form.",
+        "registrationOpensMonth": null,
+        "registrationClosesMonth": null,
+        "feeNote": null,
+        "plotSizeNote": null,
+        "seasonNote": null,
+        "eligibilityNote": null,
+        "gardenCount": null,
+        "sources": [
+          {
+            "url": "https://legacy.winnipeg.ca/publicworks/parksopenspace/CommunityGardens/default.stm",
+            "title": "Community Gardens and Allotments (City of Winnipeg)"
+          }
+        ]
+      }
+    ],
+    "gardens": [
+      {
+        "name": "Alex Bridge Allotments",
+        "status": "full",
+        "note": "All plots rented for 2026; serviced; $59.85/yr.",
+        "address": "685 Dalhousie Cres (next to Margaret Grant Pool), Winnipeg, MB",
+        "sourceUrl": "https://legacy.winnipeg.ca/publicworks/parksopenspace/CommunityGardens/default.stm"
+      },
+      {
+        "name": "Grant Allotments (half-sized plots)",
+        "status": "full",
+        "note": "All plots rented for 2026; serviced; $29.93/yr.",
+        "address": "Grant Ave between Stafford St and Lilac St, Winnipeg, MB",
+        "sourceUrl": "https://legacy.winnipeg.ca/publicworks/parksopenspace/CommunityGardens/default.stm"
+      },
+      {
+        "name": "Parker Block 40",
+        "status": "full",
+        "note": "All plots rented for 2026; unserviced; $39.90/yr.",
+        "address": "Heatherdale Ave between Derek St and Daniel St, Winnipeg, MB",
+        "sourceUrl": "https://legacy.winnipeg.ca/publicworks/parksopenspace/CommunityGardens/default.stm"
+      },
+      {
+        "name": "Parker Tot Lot",
+        "status": "full",
+        "note": "All plots rented for 2026; unserviced; $39.90/yr.",
+        "address": "Parker Ave between Daniel St and Beaumont St, Winnipeg, MB",
+        "sourceUrl": "https://legacy.winnipeg.ca/publicworks/parksopenspace/CommunityGardens/default.stm"
+      },
+      {
+        "name": "Paulicelli Allotments",
+        "status": "full",
+        "note": "All plots rented for 2026; unserviced; $39.90/yr.",
+        "address": "Robson St at Paul Martin Dr (Paulicelli Park), Winnipeg, MB",
+        "sourceUrl": "https://legacy.winnipeg.ca/publicworks/parksopenspace/CommunityGardens/default.stm"
+      }
+    ]
+  }
+}

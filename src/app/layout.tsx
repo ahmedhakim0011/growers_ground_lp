@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   icons: {
     icon: [
       { url: "/images/logo-48.png", type: "image/png", sizes: "48x48" },
-      { url: siteConfig.markPath, type: "image/png", sizes: "512x512" },
+      { url: siteConfig.logoPath, type: "image/png", sizes: "1200x1200" },
     ],
     apple: [{ url: "/images/apple-icon-180.png", sizes: "180x180", type: "image/png" }],
     shortcut: "/images/logo-48.png",

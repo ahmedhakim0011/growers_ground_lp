@@ -6,23 +6,23 @@ const capabilities = [
   {
     tone: "mint",
     art: "/images/illustrations/onboarding_discover.svg",
-    title: "Map-first discovery",
+    title: "A map of yards near you",
     description:
-      "Ranked pins show the most relevant hosts or gardeners near you, with a clear “why this match” on each. Tap a pin, view a profile, connect.",
+      "Filter shared yards by distance, size and terms. Each yard page shows water, soil, tools, rules and parking, so you know before you ask.",
   },
   {
     tone: "peach",
     art: "/images/illustrations/hub_spots.svg",
-    title: "Community garden spots",
+    title: "Free seeds and community gardens",
     description:
-      "Pin seed swaps, compost sites, water access, and community plots, confirmed by local growers. Kept apart from private host listings.",
+      "Share or request seeds from gardeners nearby, always free. Community gardens, seed swaps and plots sit on their own map, apart from private yards.",
   },
   {
     tone: "sky",
     art: "/images/illustrations/intent_community.svg",
-    title: "Connect and grow together",
+    title: "Grow together, week by week",
     description:
-      "Messaging, season journals, neighborhood groups, events, and local Q&A, all tied to where you actually garden.",
+      "Chat with your host, keep a shared garden log, and join local groups, events and Q&A, all tied to where you actually garden.",
   },
 ] as const;
 
@@ -32,7 +32,7 @@ export function CapabilitiesSection() {
       <div className="container">
         <div data-reveal data-motion-y="36">
           <p className="section-kicker">Why Growers Ground</p>
-          <h2 id="capabilities-heading">The map-first way to meet ground</h2>
+          <h2 id="capabilities-heading">The map-first way to find a place to grow</h2>
           <p className="section-lead">
             One calm app for gardeners, hosts, and neighbors, with community
             built in from day one.

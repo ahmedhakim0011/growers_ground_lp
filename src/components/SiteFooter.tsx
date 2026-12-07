@@ -16,8 +16,8 @@ export function SiteFooter() {
         <div className="footer-brand">
           <span className="logo-text">{siteConfig.name}</span>
           <p>
-            Where growers meet ground. Map-first discovery for gardeners and
-            hosts — plus community spots, journals, and local groups. US &amp;
+            Where growers meet ground. A map of shared yards for gardeners and
+            hosts, plus free seeds, community gardens and local groups. US &amp;
             Canada.
           </p>
           <div className="footer-cta-row">
@@ -76,7 +76,7 @@ export function SiteFooter() {
       <div className="container footer-bottom footer-bottom-zernio">
         <p>&copy; {year} {siteConfig.name}. All rights reserved.</p>
         <p className="footer-note">
-          Privacy-first. Your location is only shared when you choose to connect.
+          Privacy-first. A yard's exact address is shared only after the host says yes.
         </p>
       </div>
     </footer>

@@ -63,13 +63,20 @@ export function getMetrosForPicker(): MetroSummary[] {
   );
 }
 
-export function metroSeoTitle(metro: MetroSummary): string {
+export function metroSeoTitle(metro: MetroSummary, hasPlotInfo = false): string {
   if (!isMetroIndexable(metro)) {
     return `Community gardens in ${metro.cityLabel}`;
   }
   // Canadian searchers say "allotment gardens" as often as "community gardens" (GSC, Nov 2026).
   const kind = metro.countryCode === "CA" ? "Community & Allotment Gardens" : "Community Gardens";
   const base = `${metro.gardenCount} ${kind} in ${metro.cityLabel}`;
+  // With researched program info the page answers "plot availability" searches directly.
+  if (hasPlotInfo) {
+    const plots = `${metro.cityLabel} Community Garden Plots: Waitlists & How to Apply`;
+    if (plots.length <= 60) return plots;
+    const shortPlots = `${metro.cityLabel} Garden Plots: Waitlists & How to Apply`;
+    if (shortPlots.length <= 60) return shortPlots;
+  }
   // "How to get a plot" matches plot-availability searches (GSC, Nov 2026); fall back when it runs long.
   const full = `${base}: Map & How to Get a Plot`;
   if (full.length <= 60) return full;

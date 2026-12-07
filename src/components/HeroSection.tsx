@@ -23,9 +23,9 @@ export function HeroSection() {
           </h1>
           <p className="hero-cal-lead">
             Want to grow vegetables but don&apos;t have a yard? Growers Ground
-            is a yard sharing app that maps hosts with unused backyard space and gardeners looking for a
-            place to grow, plus community gardens and seed swaps near you.
-            Browse profiles and message before you commit.
+            is a yard sharing app that maps unused backyards near you, plus
+            community gardens and free seed sharing. See the water, soil and
+            tools before you ask, and the host says yes or no.
           </p>
 
           <div className="hero-cal-download" id="download">
@@ -85,7 +85,7 @@ export function HeroSection() {
                 pointer="left"
               >
                 <span className="hero-float-status-dot" aria-hidden />
-                Hosts &amp; gardeners nearby
+                Yards near you
               </HeroFloatingChip>
             </div>
           </div>

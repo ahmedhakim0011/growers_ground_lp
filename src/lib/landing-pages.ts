@@ -83,7 +83,7 @@ export const landingPages: LandingPage[] = [
       {
         title: "Find a backyard to garden in",
         body:
-          "Gardening in someone else's backyard is often the fastest way to get real in-ground beds. A yard share is a private agreement: a homeowner (the host) lets a gardener grow in part of their yard. Hosts are often people who like the idea of a garden but lack the time, mobility or know-how to keep one. In return they might get a share of the harvest, help with upkeep, or simply a tidy, productive yard.\n\nHow can you find someone with a backyard to share? Ask neighbors directly, post on a neighborhood board, or ask at a local gardening club; many homeowners have backyard space for gardening they would happily lend. Growers Ground is being built to make this easier: hosts mark roughly where their space is and what it offers (size, sun, water access), and gardeners browse a map of nearby yards, read profiles and message before anyone commits. Read [how yard sharing works](/guides/how-yard-sharing-works) for the full picture.",
+          "Gardening in someone else's backyard is often the fastest way to get real in-ground beds. A yard share is a private agreement: a homeowner (the host) lets a gardener grow in part of their yard. Hosts are often people who like the idea of a garden but lack the time, mobility or know-how to keep one. In return they might get a share of the harvest, help with upkeep, or simply a tidy, productive yard.\n\nHow can you find someone with a backyard to share? Ask neighbors directly, post on a neighborhood board, or ask at a local gardening club; many homeowners have backyard space for gardening they would happily lend. Growers Ground makes this easier: hosts list their yard with an approximate pin and what it offers (size, sun, water, soil, tools, rules and parking), and gardeners browse a map of nearby yards, read each yard page and send a request. The host says yes or no. Read [how yard sharing works](/guides/how-yard-sharing-works) for the full picture.",
       },
       {
         title: "Find land for gardening on a larger scale",
@@ -113,7 +113,7 @@ export const landingPages: LandingPage[] = [
       {
         title: "How Growers Ground helps you find garden space",
         body:
-          "Growers Ground is a map-first garden sharing app. The Discover layer shows hosts with unused yards and gardeners looking for ground, each with a profile. Exact addresses stay hidden until both people choose to connect. The Community layer shows public places to grow and swap, such as seed swaps, tool libraries and compost drops.\n\n" +
+          "Growers Ground is a map-first garden sharing app. The Yards layer shows unused yards that hosts share, each with photos, terms and details. Exact addresses stay hidden until the host accepts your request. The Community layer shows public places to grow and swap, such as community gardens, seed swaps, tool libraries and compost drops, and neighbors share seeds for free.\n\n" +
           appStatus,
       },
     ],
@@ -200,7 +200,7 @@ export const landingPages: LandingPage[] = [
       {
         title: "Can I rent out my backyard for gardening?",
         body:
-          "You can rent out garden space, and some hosts do charge a seasonal rent for their garden space. Others prefer a harvest share or barter, and plenty ask for nothing. Whatever you choose, agree on it up front and write it down. Growers Ground does not process payments for plots: hosts and gardeners set and settle their own terms. If you plan to charge, check local rules and talk to your insurer about someone working on your property.",
+          "You can rent out garden space, and some hosts do charge a seasonal rent for their garden space. Others prefer a harvest share or barter, and plenty ask for nothing. Whatever you choose, show it on your listing and write it down. Growers Ground does not process payments for plots: the host sets the terms and any payment goes directly between the two of you. If you plan to charge, check local rules and talk to your insurer about someone working on your property.",
       },
       {
         title: "Write a simple garden-sharing agreement",
@@ -222,7 +222,7 @@ export const landingPages: LandingPage[] = [
       {
         title: "How to find gardeners for your yard",
         body:
-          "Want to let someone garden in your yard, or find someone to maintain your garden in exchange for growing space? That is garden hosting: you offer garden space for others to use, and a gardener does the work. Neighbors, local gardening clubs, community garden waitlists and master gardener programs are all good places to ask; people on a community garden waitlist are often looking for space right now. On Growers Ground, you create a host profile with an approximate pin, the size of your space, sun and water details. Gardeners nearby find you on the map and message you, so you can share your yard with gardeners you have spoken to first and share land with gardeners on your terms. Your exact address stays private until you choose to connect.\n\n" +
+          "Want to let someone garden in your yard, or find someone to maintain your garden in exchange for growing space? That is garden hosting: you offer garden space for others to use, and a gardener does the work. Neighbors, local gardening clubs, community garden waitlists and master gardener programs are all good places to ask; people on a community garden waitlist are often looking for space right now. On Growers Ground, listing a yard is free: add photos, an approximate pin, the size of your space, and details like sun, water, soil, tools, rules and parking. Gardeners nearby find your yard on the map and send a request, and you say yes or no to each one, so you share land with gardeners on your terms. Your exact address stays private until you accept a request.\n\n" +
           appStatus,
       },
     ],
@@ -237,7 +237,7 @@ export const landingPages: LandingPage[] = [
       },
       {
         q: "Can I earn money from unused garden space?",
-        a: "Some hosts charge seasonal rent for garden space, but most yard shares run on a harvest share or barter. Growers Ground does not handle payments; you and the gardener agree on and settle any rent yourselves.",
+        a: "Some hosts set a price per season, but most yard shares are free or run on a harvest share. You choose the terms on your listing. Growers Ground does not handle payments; any rent goes directly between you and the gardener.",
       },
       {
         q: "How do I share my yard with gardeners?",
@@ -245,7 +245,7 @@ export const landingPages: LandingPage[] = [
       },
       {
         q: "Is it safe to let someone garden in my yard?",
-        a: "With sensible steps, yes: message first, meet in daylight, agree access days and hours, and keep your address private until you connect. Check that your home insurance covers a visitor working on your property.",
+        a: "With sensible steps, yes: you approve every request, chat first, meet in daylight, agree access days and hours, and your address stays private until you say yes. Check that your home insurance covers a visitor working on your property.",
       },
       {
         q: "Can I share unused yard space if I don't garden myself?",
@@ -265,7 +265,7 @@ export const landingPages: LandingPage[] = [
       },
       {
         q: "Will strangers know my address?",
-        a: "Not from Growers Ground. Host locations show as approximate areas on the map until you choose to connect with a specific gardener.",
+        a: "Not from Growers Ground. Yards show as approximate pins on the map; the exact address appears only to a gardener whose request you accept.",
       },
     ],
     related: ["how-it-works", "find-garden-space", "local-gardeners", "garden-space-for-rent"],
@@ -291,7 +291,7 @@ export const landingPages: LandingPage[] = [
     metaDescription:
       "How garden sharing works: hosts list unused yard space, gardeners find it on a map, and both agree terms before planting. See the Growers Ground yard sharing app step by step.",
     answer:
-      "Garden sharing (also called yard sharing or land sharing) pairs a homeowner who has unused yard space with a gardener who needs somewhere to grow. On Growers Ground, hosts and gardeners create profiles, find each other on a map, message to agree terms, and then garden together. The host keeps their address private until they choose to connect.",
+      "Garden sharing (also called yard sharing or land sharing) pairs a homeowner who has unused yard space with a gardener who needs somewhere to grow. On Growers Ground, hosts list yards for free, gardeners find them on a map and send a request, the host says yes or no, and then they garden together. The host's exact address stays private until they say yes.",
     lead:
       "Garden sharing is an old idea, neighbors sharing gardens and lending a patch of ground, made easier with a map. Growers Ground is a garden sharing platform for both sides: people with yards and people who want to grow. You may also hear it called garden space sharing, backyard sharing, private garden sharing or land sharing for gardening; they all describe the same thing.",
     sections: [
@@ -301,17 +301,17 @@ export const landingPages: LandingPage[] = [
         visual: {
           type: "steps",
           items: [
-            { title: "Create a profile", text: "Say whether you are a host, a gardener or both. Hosts describe their space: rough size, sun, water access. Gardeners describe what they want to grow and how often they can come." },
-            { title: "Browse the map", text: "The Discover layer shows hosts and gardeners near you as approximate pins. Open a profile to see photos and details." },
-            { title: "Message before you commit", text: "Ask questions, meet at the space, and agree on access, water and what the host gets in return." },
-            { title: "Grow together", text: "Plant, share the harvest and keep in touch in the app. Either side can end the arrangement as agreed." },
+            { title: "List or browse", text: "Hosts list a yard for free: photos, size, terms, and details like water, soil, tools, rules and parking. Gardeners open the map of yards near them." },
+            { title: "Send a request", text: "Gardeners filter by distance, size and terms, open a yard page and ask to grow there. A request uses one credit, and the credit comes back if the host says no." },
+            { title: "The host says yes or no", text: "On a yes, the exact address and a chat open. Meet at the space and agree on access, water and an end date." },
+            { title: "Grow together", text: "Plant, keep a shared garden log, share the harvest and keep in touch in the app. Either side can end the arrangement as agreed." },
           ],
         },
       },
       {
-        title: "Two map layers: people and places",
+        title: "Two map layers: yards and community places",
         body:
-          "Shared garden space is only half of it; a backyard gardening community grows around it. The Discover layer is for people: hosts with garden space and gardeners looking for it. The Community layer is for places: seed swaps, tool libraries, compost drops, pollinator gardens and community events. Together they answer the question the app is named for: where can I grow, and who can I grow with?",
+          "Shared garden space is only half of it; a backyard gardening community grows around it. The Yards layer is for private space: yards that hosts share for a season. The Community layer is for public places: community gardens, seed swaps, tool libraries, compost drops and community events. Free seed sharing, groups and a shared garden log sit alongside. Together they answer the question the app is named for: where can I grow, and who can I grow with?",
       },
       {
         title: "Yard sharing compared with a community garden",
@@ -323,9 +323,9 @@ export const landingPages: LandingPage[] = [
           columns: ["Yard share (Growers Ground)", "Community garden plot"],
           rows: [
             { label: "Who runs it", cells: ["You and the host", "A city, nonprofit or garden association"] },
-            { label: "Rules", cells: ["Set by the two of you", "Fixed garden rules"] },
-            { label: "Wait", cells: ["As soon as you agree", "Often a waitlist"] },
-            { label: "Cost", cells: ["Free, harvest share or agreed rent", "Usually a small yearly fee"] },
+            { label: "Rules", cells: ["Set by the host, shown on the yard page", "Fixed garden rules"] },
+            { label: "Wait", cells: ["As soon as the host says yes", "Often a waitlist"] },
+            { label: "Cost", cells: ["Free, harvest share or a price per season", "Usually a small yearly fee"] },
             { label: "Distance", cells: ["Can be on your street", "Wherever the garden is"] },
           ],
         },
@@ -333,19 +333,19 @@ export const landingPages: LandingPage[] = [
       {
         title: "Privacy and safety",
         body:
-          "Locations on the map are approximate; exact addresses are only shared when both people choose to connect. You can read a profile and message before meeting. Good practice: meet in daylight, bring a friend the first time if you like, and write down the agreement. The [yard sharing guide](/guides/how-yard-sharing-works) covers this in more detail.",
+          "Yards show an approximate pin; the exact address is shared only after the host accepts a request. Hosts approve every request, and you can chat before meeting. Good practice: meet in daylight, bring a friend the first time if you like, and write down the agreement. The [yard sharing guide](/guides/how-yard-sharing-works) covers this in more detail.",
       },
       {
         title: "What Growers Ground does not do",
         body:
-          "It is not a swipe-to-match app, and it is not a paid garden space marketplace or garden space exchange that takes a cut. Think of it as neighborhood garden sharing on a map. Hosts and gardeners agree on any rent, harvest share or barter themselves; Growers Ground does not handle payments for plots.\n\n" +
+          "It is not a swipe-to-match app, and it is not a paid garden space marketplace or garden space exchange that takes a cut. Think of it as neighborhood garden sharing on a map. Each host sets the terms (free, a share of the harvest, or a price per season), and any payment goes directly between the two people; Growers Ground does not handle payments for plots.\n\n" +
           appStatus,
       },
     ],
     faqs: [
       {
         q: "What is a garden sharing app?",
-        a: "A garden sharing app connects people who have unused yard or garden space with people who want somewhere to grow. Growers Ground does this on a map, with profiles and messaging.",
+        a: "A garden sharing app connects people who have unused yard or garden space with people who want somewhere to grow. Growers Ground does this on a map of shared yards, with requests the host approves and chat after a yes.",
       },
       {
         q: "What is garden plot sharing?",
@@ -512,7 +512,7 @@ export const landingPages: LandingPage[] = [
       {
         title: "Find an urban gardening community",
         body:
-          "City gardening is easier with people around you, and urban food growing is often a group effort. A city gardening community can be a community garden, a seed library or a neighborhood group. Community gardens, seed swaps and gardening clubs are the classic ways in; see [gardening with neighbors](/guides/gardening-with-neighbors) and [seed swaps](/guides/seed-swaps). The Growers Ground Community layer maps seed swaps, tool libraries, compost drops and garden events near you, and the Discover layer shows local gardeners and hosts.\n\n" +
+          "City gardening is easier with people around you, and urban food growing is often a group effort. A city gardening community can be a community garden, a seed library or a neighborhood group. Community gardens, seed swaps and gardening clubs are the classic ways in; see [gardening with neighbors](/guides/gardening-with-neighbors) and [seed swaps](/guides/seed-swaps). The Growers Ground Community layer maps community gardens, seed swaps, tool libraries, compost drops and garden events near you, and neighbors share seeds for free.\n\n" +
           appStatus,
       },
     ],
@@ -584,16 +584,16 @@ export const landingPages: LandingPage[] = [
           "Seed swaps, a local seed exchange or seed library, and tool libraries are low-pressure ways to meet growers. Community compost locations are another place to meet neighbors who garden. Our guide to [seed swaps](/guides/seed-swaps) explains how they work. In the Growers Ground app, the Community layer maps seed swaps, tool libraries, compost drops, pollinator gardens and garden events, and anyone can add an event.",
       },
       {
-        title: "Meet gardeners on the Growers Ground map",
+        title: "Meet gardeners through Growers Ground",
         body:
-          "The Discover layer shows gardeners and hosts near you as approximate pins. Profiles say what people grow, what they are looking for and how much time they have. You message first and meet when you are ready; exact locations stay private until both people connect. It is not a swipe app, more like a neighborhood gardening community notice board on a map.\n\n" +
+          "Free seed sharing is the easiest way in: offer extra seeds or ask for some, then chat to arrange the handoff. Local groups, events and Q&A connect you with growers nearby, and shared yards pair hosts with gardeners. Exact locations stay private until both people agree. It is not a swipe app, more like a neighborhood gardening community notice board on a map.\n\n" +
           appStatus,
       },
     ],
     faqs: [
       {
         q: "How do I connect with local gardeners?",
-        a: "Join a community garden or gardening club, go to seed swaps and plant sales, ask neighbors, and use a map-based app like Growers Ground to see gardeners near you.",
+        a: "Join a community garden or gardening club, go to seed swaps and plant sales, ask neighbors, and use a map-based app like Growers Ground for local groups, events and free seed sharing.",
       },
       {
         q: "How do I find people to garden with?",
@@ -661,9 +661,9 @@ export const landingPages: LandingPage[] = [
           rows: [
             { label: "Community gardens", cells: ["Yes", "Yes"] },
             { label: "Private backyards to share", cells: ["No", "Yes, from local hosts"] },
-            { label: "Local gardeners and profiles", cells: ["No", "Yes"] },
+            { label: "Free seed sharing with neighbors", cells: ["No", "Yes"] },
             { label: "Seed swaps, tool libraries, compost drops", cells: ["Sometimes", "Yes, on the Community layer"] },
-            { label: "Message before you visit", cells: ["Rarely", "Yes"] },
+            { label: "Yard details before you ask", cells: ["Rarely", "Yes: water, soil, tools, rules"] },
           ],
         },
       },
@@ -772,7 +772,7 @@ export const landingPages: LandingPage[] = [
       },
       {
         q: "How do I find garden plots for rent near me?",
-        a: "Start with your city's community garden program, listed on this page with its official link, then browse the garden map for your city. For private space, look for a homeowner who will share a yard; Growers Ground maps hosts and gardeners near you.",
+        a: "Start with your city's community garden program, listed on this page with its official link, then browse the garden map for your city. For private space, look for a homeowner who will share a yard; Growers Ground maps shared yards near you.",
       },
       {
         q: "Is an allotment the same as a community garden plot?",
@@ -840,7 +840,7 @@ export const landingPages: LandingPage[] = [
       {
         title: "If the waitlist is long",
         body:
-          "Waitlists in big Canadian cities can run long. A [yard share](/guides/how-yard-sharing-works) with a neighbour who has unused space is a good backup, and so is [gardening without a backyard](/gardening-without-a-backyard) in containers. Growers Ground maps hosts and gardeners near you; the Android app is [on Google Play](https://play.google.com/store/apps/details?id=com.growersground.app) and the iPhone app is coming soon.",
+          "Waitlists in big Canadian cities can run long. A [yard share](/guides/how-yard-sharing-works) with a neighbour who has unused space is a good backup, and so is [gardening without a backyard](/gardening-without-a-backyard) in containers. Growers Ground maps shared yards near you; the Android app is [on Google Play](https://play.google.com/store/apps/details?id=com.growersground.app) and the iPhone app is coming soon.",
       },
     ],
     faqs: [

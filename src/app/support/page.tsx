@@ -20,7 +20,7 @@ export default function SupportPage() {
   return (
     <LegalPageShell
       title="Support"
-      lastUpdated="September 11, 2026"
+      lastUpdated="December 7, 2026"
       eyebrow="Help"
     >
       <p>

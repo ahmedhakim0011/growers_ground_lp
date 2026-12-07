@@ -29,19 +29,19 @@ export const siteConfig = {
     github: "https://github.com/ahmedhakim0011",
   },
   description:
-    "Growers Ground is a garden sharing app: find garden space near you, or share your unused backyard with a local gardener. Map-first yard sharing across the US & Canada.",
+    "Growers Ground is a garden sharing app: find a shared yard near you, or list your unused backyard for free. Yard sharing and free seeds, US & Canada.",
   ogDescription:
-    "No yard? Find garden space near you. Have a yard? Share it with a local gardener. Hosts, gardeners, community gardens and seed swaps on one map.",
+    "No yard? Find a shared yard near you. Have a yard? List it free and say yes or no to each gardener. Shared yards, free seeds and community gardens on one map.",
   themeColor: "#fcfaf6",
 } as const;
 
 /** Routes included in sitemap.xml for search indexing. */
 export const indexableRoutes = [
-  { path: "/", lastModified: "2026-11-14", changeFrequency: "weekly" as const, priority: 1 },
-  { path: "/privacy", lastModified: "2026-09-11", changeFrequency: "monthly" as const, priority: 0.5 },
-  { path: "/terms", lastModified: "2026-09-11", changeFrequency: "monthly" as const, priority: 0.5 },
-  { path: "/about", lastModified: "2026-11-05", changeFrequency: "monthly" as const, priority: 0.8 },
-  { path: "/support", lastModified: "2026-09-11", changeFrequency: "monthly" as const, priority: 0.6 },
+  { path: "/", lastModified: "2026-12-07", changeFrequency: "weekly" as const, priority: 1 },
+  { path: "/privacy", lastModified: "2026-12-07", changeFrequency: "monthly" as const, priority: 0.5 },
+  { path: "/terms", lastModified: "2026-12-07", changeFrequency: "monthly" as const, priority: 0.5 },
+  { path: "/about", lastModified: "2026-12-07", changeFrequency: "monthly" as const, priority: 0.8 },
+  { path: "/support", lastModified: "2026-12-07", changeFrequency: "monthly" as const, priority: 0.6 },
   { path: "/delete-account", lastModified: "2026-09-11", changeFrequency: "yearly" as const, priority: 0.3 },
 ] as const;
 
@@ -56,7 +56,7 @@ export const navLinks = {
   dropdown: [
     { href: "/find-garden-space", label: "Find garden space" },
     { href: "/share-your-yard", label: "Share your yard" },
-    { href: "/#discover", label: "Browse profiles" },
+    { href: "/#discover", label: "Host & gardener profiles" },
     { href: "/#app-screenshots", label: "Community layer" },
     { href: "/#waitlist", label: "Early access" },
   ],

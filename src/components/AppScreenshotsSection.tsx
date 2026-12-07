@@ -7,45 +7,14 @@ import {
   useState,
 } from "react";
 import { AppFeatureScreenshot } from "./AppFeatureScreenshot";
-import { AppDiscoverMapFlow } from "./AppDiscoverMapFlow";
 
 const features = [
-  {
-    id: "discover-map",
-    tab: "Discover map",
-    title: "Browse hosts and gardeners on one map",
-    description:
-      "Photo pins for the people near you, ranked for you by distance, interests and garden fit. Tap a pin, preview a profile, and message before you commit.",
-    slot: "discover-map",
-    label: "Discover map",
-    screenshot: {
-      src: "/images/app/discover-map.jpg",
-      width: 506,
-      height: 1100,
-      alt: "Discover map of San Francisco with gardener photo pins and a ranked list",
-    },
-  },
-  {
-    id: "first-season",
-    tab: "Your first season",
-    title: "Tell it what you want, get a plan",
-    description:
-      "Pick grow, share, or community. Growers Ground builds a first-season plan for your zone: what to plant this month, hosts nearby, and events coming up.",
-    slot: "first-season",
-    label: "First-season plan",
-    screenshot: {
-      src: "/images/app/first-season.jpg",
-      width: 506,
-      height: 1100,
-      alt: "Your first-season plan: what's worth planting this month in your zone, 14 hosts nearby, and 2 events coming up",
-    },
-  },
   {
     id: "community-hub",
     tab: "Community hub",
     title: "What's growing near you, every time you open it",
     description:
-      "A seasonal planting guide tuned to your zone, then one tap to pin a garden spot, ask a question, log growth, or host an event. Community is free for everyone.",
+      "A seasonal planting guide tuned to your zone, community gardens and seed swaps nearby, and one tap to ask a question or host an event. Community is free for everyone.",
     slot: "community-hub",
     label: "Community hub",
     screenshot: {
@@ -57,10 +26,10 @@ const features = [
   },
   {
     id: "journals-groups",
-    tab: "Journals & groups",
-    title: "Log your season, follow your neighbors'",
+    tab: "Garden log & groups",
+    title: "Log your season, together",
     description:
-      "Season logs with progress and photo timelines, plus neighborhood groups, events, and Q&A tied to where you actually garden.",
+      "Keep a shared garden log with your host or friends: weekly tips, photos and harvest counts. Plus neighborhood groups, events and Q&A.",
     slot: "journals-groups",
     label: "Journals",
     screenshot: {
@@ -72,12 +41,9 @@ const features = [
   },
 ] as const;
 
-const dualPhoneTabs = new Set<(typeof features)[number]["id"]>([
-  "discover-map",
-]);
+const dualPhoneTabs = new Set<string>([]);
 
 const tiltedDeviceTabs = new Set<(typeof features)[number]["id"]>([
-  "first-season",
   "community-hub",
   "journals-groups",
 ]);
@@ -144,8 +110,8 @@ export function AppScreenshotsSection() {
       <div className="container app-screens-header" data-reveal data-motion-y="36">
         <h2 id="app-screens-heading">What&apos;s inside Growers Ground?</h2>
         <p className="section-lead app-screens-lead">
-          Real screens from the app: the map, your first-season plan, the
-          community hub, and season journals.
+          Shared yards, free seeds, community gardens and a garden log you
+          keep with friends. A look at the community side of the app.
         </p>
       </div>
 
@@ -205,17 +171,13 @@ export function AppScreenshotsSection() {
           </a>
         </div>
         <div key={`device-${active}`} className="app-screens-device app-screens-enter-device">
-          {active === "discover-map" ? (
-            <AppDiscoverMapFlow />
-          ) : (
-            <AppFeatureScreenshot
-              screenshot={panel.screenshot}
-              slot={panel.slot}
-              priority={false}
-              framed
-              className={`app-screens-device-shot${tiltedDeviceTabs.has(active) ? " app-screens-device-shot--tilt" : ""}`}
-            />
-          )}
+          <AppFeatureScreenshot
+            screenshot={panel.screenshot}
+            slot={panel.slot}
+            priority={false}
+            framed
+            className={`app-screens-device-shot${tiltedDeviceTabs.has(active) ? " app-screens-device-shot--tilt" : ""}`}
+          />
         </div>
       </div>
     </section>
